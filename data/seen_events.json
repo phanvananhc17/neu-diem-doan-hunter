@@ -8,6 +8,13 @@
       "status": "too_old",
       "title": "20 năm đồng hành cùng các đối tác quốc tế, kiến tạo giáo dục toàn cầu tại Đại học Kinh tế Quốc dân"
     },
+    "https://aep.neu.edu.vn/chuong-trinh-dao-tao": {
+      "first_seen": "2026-12-06T01:14:08.783953+07:00",
+      "source_name": "Viện Đào tạo Tiên tiến, CLC & POHE (AEP NEU)",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Chương trình đào tạo"
+    },
     "https://aep.neu.edu.vn/dinh-huong-hoc-tap-va-nghe-nghiep-cho-sinh-vien-bao-hiem-chat-luong-cao-tich-hop-chung-chi-anziif-khoa-68-tai-dai-hoc-kinh-te-quoc-dan": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Viện Đào tạo Tiên tiến, CLC & POHE (AEP NEU)",
@@ -723,6 +730,6 @@
       "title": "Mượn giảng đường"
     }
   },
-  "updated_at": "2026-12-05T21:45:47.213953+07:00",
+  "updated_at": "2026-12-06T01:14:08.783953+07:00",
   "version": 1
 }
