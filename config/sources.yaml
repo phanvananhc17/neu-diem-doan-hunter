@@ -1,0 +1,253 @@
+# ==============================================================================
+# Cau hinh nguon du lieu cho NEU Diem Doan Hunter
+# Ban co the tu do them/bot Fanpage LCD Khoa/CLB, tu khoa tim kiem hoac Website
+# ==============================================================================
+
+apify:
+  # Bat/tat quet Facebook qua Apify (can APIFY_API_TOKEN)
+  enabled: true
+  timeout_seconds: 240
+  poll_interval_seconds: 5
+
+  # 1. Quet bai dang tu cac Fanpage Facebook chinh thuc cua NEU & Doan - Hoi
+  pages_scraper:
+    enabled: true
+    actor_id: "apify/facebook-posts-scraper"
+    results_limit_per_page: 8
+    only_posts_newer_than: "2 days"
+    pages:
+      - name: "Đoàn Thanh niên Đại học Kinh tế Quốc dân"
+        url: "https://www.facebook.com/YouthNEU/"
+        priority: high
+      - name: "Hội Sinh viên Đại học Kinh tế Quốc dân"
+        url: "https://www.facebook.com/HoiSinhVienNeu/"
+        priority: high
+      - name: "Đại học Kinh tế Quốc dân (NEU)"
+        url: "https://www.facebook.com/ktqdNEU/"
+        priority: normal
+      - name: "Phòng CTCT & QLSV - NEU"
+        url: "https://www.facebook.com/PhongCTCTQLSVDHKTQD/"
+        priority: high
+      # Ban hay them Fanpage Liên chi Đoàn Khoa/Viện hoặc CLB bạn quan tâm ở đây:
+      # - name: "Liên chi Đoàn Khoa CNTT - NEU"
+      #   url: "https://www.facebook.com/<slug-fanpage>/"
+      #   priority: high
+
+  # 2. Quet tim kiem bai viet Facebook theo tu khoa (san su kien tu moi CLB/LCD/Khoa)
+  search_scraper:
+    enabled: true
+    actor_id: "apify/facebook-search-scraper"
+    # Che do payload: "apify_official" (cho apify/facebook-search-scraper)
+    # hoac "query_list" (cho cac actor cong dong dung truong `queries` / `maxItems`)
+    input_mode: "apify_official"
+    search_type: "posts"
+    results_limit: 30
+    locations:
+      - "Hanoi"
+    keywords:
+      - "điểm đoàn NEU"
+      - "cộng điểm đoàn NEU"
+      - "sự kiện điểm đoàn Kinh tế Quốc dân"
+      - "hội thảo NEU cộng điểm đoàn"
+      - "talkshow NEU điểm đoàn"
+      - "workshop NEU điểm đoàn"
+      - "mở đơn đăng ký điểm đoàn NEU"
+
+# 3. Quet RSS & Website chinh thuc cua Doan Thanh nien & cac Khoa/Vien NEU
+# mode:
+#   - "auto": tu dong uu tien feed_url / phat hien RSS, neu khong co thi cao HTML
+#   - "rss" : chi doc RSS/Atom feed
+#   - "html": chi cao trang danh sach HTML
+web_sources:
+  enabled: true
+  max_workers: 8
+  request_timeout_seconds: 20
+  max_items_per_site: 10
+  max_detail_fetches_per_run: 60
+  verify_ssl: true
+  sites:
+    # --- Kenh Doan - Hoi & Cap Dai hoc ---
+    - name: "Đoàn Thanh niên NEU (Trang chủ)"
+      url: "https://youth.neu.edu.vn/"
+      mode: "html"
+      priority: high
+    - name: "Đoàn Thanh niên NEU (Hoạt động Đoàn trường)"
+      url: "https://youth.neu.edu.vn/vi/hoat-dong-doan-truong"
+      mode: "html"
+      priority: high
+    - name: "Cổng thông tin NEU - Đoàn Hội"
+      url: "https://neu.edu.vn/danh-muc/doan-hoi/"
+      feed_url: "https://neu.edu.vn/danh-muc/doan-hoi/feed/"
+      mode: "auto"
+      priority: high
+    - name: "Cổng thông tin NEU - Tin tức chung"
+      url: "https://neu.edu.vn/"
+      feed_url: "https://neu.edu.vn/feed/"
+      mode: "auto"
+      priority: normal
+    - name: "Phòng CTCT & QLSV NEU"
+      url: "https://phongctctqlsv.neu.edu.vn/"
+      mode: "auto"
+      priority: high
+    - name: "Phòng Quản lý Khoa học NEU"
+      url: "https://khoahoc.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+
+    # --- Truong Cong nghe ---
+    - name: "Khoa Công nghệ thông tin (FIT NEU)"
+      url: "https://fit.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+    - name: "Khoa Toán kinh tế (MFE NEU)"
+      url: "https://mfe.neu.edu.vn/"
+      feed_url: "https://mfe.neu.edu.vn/feed/"
+      mode: "auto"
+      priority: normal
+    - name: "Khoa Hệ thống thông tin quản lý (MIS NEU)"
+      url: "https://mis.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+    - name: "Khoa Khoa học dữ liệu & AI (FDA NEU)"
+      url: "https://fda.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+    - name: "Khoa Thống kê NEU"
+      url: "https://khoathongke.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+
+    # --- Truong Kinh doanh & Cac Vien lon ---
+    - name: "Khoa Quản trị kinh doanh (FBM NEU)"
+      url: "https://fbm.neu.edu.vn/"
+      feed_url: "https://fbm.neu.edu.vn/feed/"
+      mode: "auto"
+      priority: normal
+    - name: "Viện Quản trị Kinh doanh (BSNEU)"
+      url: "https://bsneu.neu.edu.vn/"
+      feed_url: "https://bsneu.neu.edu.vn/feed/"
+      mode: "auto"
+      priority: normal
+    - name: "Viện Ngân hàng - Tài chính (NHTC NEU)"
+      url: "https://nhtc.neu.edu.vn/"
+      feed_url: "https://nhtc.neu.edu.vn/feed/"
+      mode: "auto"
+      priority: normal
+    - name: "Viện Kế toán - Kiểm toán (SAA NEU)"
+      url: "https://saa.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+    - name: "Viện Thương mại & Kinh tế Quốc tế (SITIE NEU)"
+      url: "https://vienthuongmaikinhtequocte.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+    - name: "Viện Đào tạo Quốc tế (ISME NEU)"
+      url: "https://isme.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+    - name: "Viện Đào tạo Tiên tiến, CLC & POHE (AEP NEU)"
+      url: "https://aep.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+    - name: "Khoa Marketing NEU"
+      url: "https://khoamarketing.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+    - name: "Khoa Du lịch & Khách sạn NEU"
+      url: "https://dulichkhachsan.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+    - name: "Khoa Kinh tế & QLNNL NEU"
+      url: "https://khoaquanlynguonnhanluc.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+    - name: "Khoa Bảo hiểm NEU"
+      url: "https://khoabaohiem.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+    - name: "Khoa Bất động sản & KTTN NEU"
+      url: "https://khoabatdongsan.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+
+    # --- Truong Kinh te & Quan ly cong ---
+    - name: "Khoa Đầu tư NEU"
+      url: "https://khoadautu.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+    - name: "Khoa Kinh tế học NEU"
+      url: "https://economics.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+    - name: "Khoa Luật NEU"
+      url: "https://khoaluat.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+    - name: "Khoa Khoa học quản lý NEU"
+      url: "https://khql.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+    - name: "Khoa Kế hoạch & Phát triển NEU"
+      url: "https://khoakhpt.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+    - name: "Khoa Môi trường, BĐKH & Đô thị NEU"
+      url: "https://khoamoitruongdothi.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+    - name: "Khoa Ngoại ngữ kinh tế NEU"
+      url: "https://ffl.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
+
+# 4. Cau hinh bo loc so bo (truoc khi gui sang Gemini AI de tiet kiem quota)
+prefilter:
+  enabled: true
+  # Cac tu khoa cho thay bai viet co kha nang la su kien / diem Doan
+  positive_keywords:
+    - "diem doan"
+    - "diem hoat dong doan"
+    - "diem ren luyen"
+    - "cong diem"
+    - "quy doi diem"
+    - "minh chung"
+    - "mo don"
+    - "dang ky tham gia"
+    - "dang ky tham du"
+    - "link dang ky"
+    - "form dang ky"
+    - "hoi thao"
+    - "toa dam"
+    - "talkshow"
+    - "workshop"
+    - "seminar"
+    - "webinar"
+    - "cuoc thi"
+    - "ngay hoi"
+    - "hien mau"
+    - "tinh nguyen"
+    - "chien dich"
+    - "tap huan"
+    - "doan thanh nien"
+    - "hoi sinh vien"
+    - "lien chi doan"
+    - "sinh vien 5 tot"
+    - "career"
+    - "job fair"
+    - "hackathon"
+    - "ideathon"
+    - "trien lam"
+    - "giao luu"
+    - "gala"
+    - "chuoi su kien"
+  # Cac cum tu bao hieu bai viet chi la tin tong ket/qua khu hoac hanh chinh khong phai su kien mo don
+  negative_title_prefixes:
+    - "nhin lai"
+    - "tong ket"
+    - "be mac"
+    - "thong bao tuyen dung giang vien"
+    - "thong bao tra bang"
+    - "lich thi"
+    - "thoi khoa bieu"
+    - "don tiep va lam viec"
+    - "chuc mung"

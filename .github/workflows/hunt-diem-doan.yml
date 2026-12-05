@@ -1,0 +1,110 @@
+name: San Su Kien Diem Doan NEU (Moi 3.5 Tieng)
+
+on:
+  schedule:
+    # Chay tu dong moi 3.5 tieng theo gio Viet Nam (GMT+7):
+    # 07:00, 10:30, 14:00, 17:30, 21:00, 00:30, 04:00 (tuong ung UTC ben duoi)
+    - cron: '0 0,7,14,21 * * *'
+    - cron: '30 3,10,17 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Chạy thử (không gửi Gmail, không lưu lịch sử state)'
+        type: boolean
+        default: false
+      test_email:
+        description: 'Chỉ gửi 1 email mẫu để kiểm tra cấu hình Gmail SMTP'
+        type: boolean
+        default: false
+      skip_facebook:
+        description: 'Tạm bỏ qua quét Facebook (Apify) trong lượt chạy này'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: neu-diem-doan-hunter
+  cancel-in-progress: false
+
+jobs:
+  hunt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+
+      - name: Validate configuration
+        env:
+          APIFY_API_TOKEN: ${{ secrets.APIFY_API_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GMAIL_RECIPIENTS: ${{ secrets.GMAIL_RECIPIENTS }}
+        run: neu-hunter validate-config
+
+      - name: Send Test Email (if requested)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.test_email == true }}
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GMAIL_RECIPIENTS: ${{ secrets.GMAIL_RECIPIENTS }}
+        run: neu-hunter test-email
+
+      - name: Run NEU Diem Doan Hunter
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.test_email == true) }}
+        env:
+          APIFY_API_TOKEN: ${{ secrets.APIFY_API_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GMAIL_RECIPIENTS: ${{ secrets.GMAIL_RECIPIENTS }}
+          MIN_CONFIDENCE: ${{ vars.MIN_CONFIDENCE || '0.65' }}
+          INCLUDE_LIKELY_EVENTS: ${{ vars.INCLUDE_LIKELY_EVENTS || 'true' }}
+          MAX_ITEM_AGE_DAYS: ${{ vars.MAX_ITEM_AGE_DAYS || '14' }}
+        run: |
+          FLAGS="--preview-html output/preview_email.html"
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            FLAGS="$FLAGS --dry-run"
+          fi
+          if [ "${{ inputs.skip_facebook }}" = "true" ]; then
+            FLAGS="$FLAGS --skip-facebook"
+          fi
+          neu-hunter run $FLAGS
+
+      - name: Upload email HTML preview (if generated)
+        if: always() && hashFiles('output/preview_email.html') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: email-preview-${{ github.run_id }}
+          path: output/preview_email.html
+          retention-days: 7
+
+      - name: Persist seen events state
+        if: ${{ !(github.event_name == 'workflow_dispatch' && (inputs.dry_run == true || inputs.test_email == true)) }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/seen_events.json
+          if git diff --staged --quiet; then
+            echo "Không có thay đổi mới trong data/seen_events.json"
+          else
+            git commit -m "chore(state): update seen NEU events [skip ci]"
+            git pull --rebase origin main || true
+            git push origin HEAD:main
+          fi
