@@ -1,6 +1,637 @@
 {
-  "version": 1,
-  "updated_at": null,
-  "seen_urls": {},
-  "seen_events": {}
+  "seen_events": {},
+  "seen_urls": {
+    "https://aep.neu.edu.vn/20-nam-dong-hanh-cung-cac-doi-tac-quoc-te-kien-tao-giao-duc-toan-cau-tai-dai-hoc-kinh-te-quoc-dan": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Đào tạo Tiên tiến, CLC & POHE (AEP NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "20 năm đồng hành cùng các đối tác quốc tế, kiến tạo giáo dục toàn cầu tại Đại học Kinh tế Quốc dân"
+    },
+    "https://aep.neu.edu.vn/dinh-huong-hoc-tap-va-nghe-nghiep-cho-sinh-vien-bao-hiem-chat-luong-cao-tich-hop-chung-chi-anziif-khoa-68-tai-dai-hoc-kinh-te-quoc-dan": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Đào tạo Tiên tiến, CLC & POHE (AEP NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "ĐỊNH HƯỚNG HỌC TẬP VÀ NGHỀ NGHIỆP CHO SINH VIÊN BẢO HIỂM CHẤT LƯỢNG CAO TÍCH HỢP CHỨNG CHỈ ANZIIF KHÓA 68 TẠI ĐẠI HỌC KINH TẾ QUỐC DÂN"
+    },
+    "https://aep.neu.edu.vn/factory-tour-tai-yic-ha-nam-sinh-vien-logistic-va-quan-ly-chuoi-cung-ung-clc-66c-trai-nghiem-thuc-te-doanh-nghiep": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Đào tạo Tiên tiến, CLC & POHE (AEP NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "FACTORY TOUR TẠI YIC HÀ NAM – SINH VIÊN LOGISTIC VÀ QUẢN LÝ CHUỖI CUNG ỨNG CLC 66C TRẢI NGHIỆM THỰC TẾ DOANH NGHIỆP"
+    },
+    "https://aep.neu.edu.vn/gan-ket-dao-tao-tang-kha-nang-thich-ung-nhanh-voi-moi-truong-lam-viec-thuc-te": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Đào tạo Tiên tiến, CLC & POHE (AEP NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Gắn kết đào tạo tăng khả năng thích ứng nhanh với môi trường làm việc thực tế"
+    },
+    "https://aep.neu.edu.vn/giam-doc-dh-kinh-te-quoc-dan-ra-khoi-canh-cong-truong-dai-hoc-se-khong-con-ai-hoi-cac-em-dat-gpa-bao-nhieu": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Đào tạo Tiên tiến, CLC & POHE (AEP NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Giám đốc ĐH Kinh tế Quốc dân: Ra khỏi cánh cổng trường đại học, sẽ không còn ai hỏi các em đạt GPA bao nhiêu"
+    },
+    "https://aep.neu.edu.vn/phat-trien-nhan-luc-vung-dong-bao-dan-toc-thieu-so-qua-goc-nhin-cua-thu-khoa": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Đào tạo Tiên tiến, CLC & POHE (AEP NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Phát triển nhân lực vùng đồng bào dân tộc thiểu số qua góc nhìn của thủ khoa"
+    },
+    "https://aep.neu.edu.vn/sinh-vien-phan-tich-kinh-doanh-tham-quan-thuc-te-va-dinh-huong-nghe-nghiep-tai-rikkeisoft": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Đào tạo Tiên tiến, CLC & POHE (AEP NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Sinh viên Phân tích Kinh doanh tham quan thực tế và định hướng nghề nghiệp tại Rikkeisoft"
+    },
+    "https://aep.neu.edu.vn/stocktrak-phuong-phap-mo-phong-dau-tu-chung-khoan-mang-den-trai-nghiem-hoc-tap-thuc-tien-cho-sinh-vien-aep": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Đào tạo Tiên tiến, CLC & POHE (AEP NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "StockTrak – Phương pháp mô phỏng đầu tư chứng khoán mang đến trải nghiệm học tập thực tiễn cho sinh viên AEP"
+    },
+    "https://aep.neu.edu.vn/tan-cu-nhan-kinh-te-voi-dam-me-cong-hien-cho-vung-cao": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Đào tạo Tiên tiến, CLC & POHE (AEP NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Tân cử nhân Kinh tế với đam mê cống hiến cho vùng cao"
+    },
+    "https://aep.neu.edu.vn/thong-bao-ket-qua-xep-chuong-trinh-tien-tien-chat-luong-cao-nam-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Đào tạo Tiên tiến, CLC & POHE (AEP NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Thông báo kết quả xếp chương trình Tiên tiến, Chất lượng cao năm 2026"
+    },
+    "https://bsneu.neu.edu.vn/giai-nhat-tinh-hoa-goi-ten-vien-quan-tri-kinh-doanh-tai-lien-hoan-van-nghe-sinh-vien-khoa-68": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "GIẢI NHẤT TINH HOA GỌI TÊN VIỆN QUẢN TRỊ KINH DOANH tại Liên hoan Văn nghệ Sinh viên Khóa 68"
+    },
+    "https://bsneu.neu.edu.vn/hoi-thao-khoa-hoc-quoc-gia-phap-luat-kinh-te-viet-nam-trong-ky-nguyen-so-va-chuyen-doi-xanh": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Hội thảo khoa học quốc gia “Pháp luật kinh tế Việt Nam trong kỷ nguyên số và chuyển đổi xanh”"
+    },
+    "https://bsneu.neu.edu.vn/ke-hoach-nghien-cuu-soan-thao-va-xay-dung-thong-tin-tuyen-sinh-dai-hoc-nam-2027": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Kế hoạch nghiên cứu, soạn thảo và xây dựng Thông tin tuyển sinh đại học năm 2027"
+    },
+    "https://bsneu.neu.edu.vn/ke-hoach-trien-khai-cong-tac-tuyen-sinh-dai-hoc-nam-2027": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Kế hoạch triển khai công tác tuyển sinh đại học năm 2027"
+    },
+    "https://bsneu.neu.edu.vn/rang-ngoi-sinh-vien-bsneu-nguyen-vu-quynh-nhi-top-20-neu-glamour-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "RẠNG NGỜI SINH VIÊN BSNEU: NGUYỄN VŨ QUỲNH NHI – TOP 20 NEU GLAMOUR 2026"
+    },
+    "https://bsneu.neu.edu.vn/recap-hoi-trai-tuoi-tre-neu-nhung-ky-niem-kho-quen-tai-gian-trai-vien-quan-tri-kinh-doanh": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "SINH VIÊN VIỆN QUẢN TRỊ KINH DOANH GIÀNH GIẢI NHÌ KÉO CO TẠI PHẦN THI GIAO LƯU THỂ THAO"
+    },
+    "https://bsneu.neu.edu.vn/recap-hoi-trai-tuoi-tre-neu-nhung-ky-niem-kho-quen-tai-gian-trai-vien-quan-tri-kinh-doanh-2": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "[RECAP] HỘI TRẠI TUỔI TRẺ NEU – NHỮNG KỶ NIỆM KHÓ QUÊN TẠI GIAN TRẠI VIỆN QUẢN TRỊ KINH DOANH"
+    },
+    "https://bsneu.neu.edu.vn/sinh-vien-e-bba-e-bdb-trai-nghiem-thuc-te-tai-nha-may-nutricare-khi-ly-thuyet-quan-tri-gap-go-thuc-tien-nganh-dinh-duong-y-hoc": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Sinh viên E-BBA & E-BDB trải nghiệm thực tế tại Nhà máy Nutricare: Khi lý thuyết Quản trị gặp gỡ thực tiễn ngành dinh dưỡng y học"
+    },
+    "https://bsneu.neu.edu.vn/toa-dam-thu-vien-trong-ky-nguyen-ai-co-hoi-va-thach-thuc": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Tọa đàm “Thư viện trong kỷ nguyên AI – Cơ hội và thách thức”"
+    },
+    "https://bsneu.neu.edu.vn/tu-giang-duong-den-nha-may-nutricaresinh-vien-bsneu-trai-nghiem-thuc-tien-quan-tri-doanh-nghiep": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "TỪ GIẢNG ĐƯỜNG ĐẾN NHÀ MÁY NUTRICARE:SINH VIÊN BSNEU TRẢI NGHIỆM THỰC TIỄN QUẢN TRỊ DOANH NGHIỆP"
+    },
+    "https://economics.neu.edu.vn/dai-hoc-kinh-te-quoc-dan-tiep-va-lam-viec-voi-dai-hoc-east-anglia-vuong-quoc-anh-thuc-day-hop-tac-dao-tao-va-nghien-cuu-khoa-hoc": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Kinh tế học NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Đại học Kinh tế Quốc dân tiếp và làm việc với Đại học East Anglia (Vương quốc Anh), thúc đẩy hợp tác đào tạo và nghiên cứu khoa học"
+    },
+    "https://economics.neu.edu.vn/hoi-nghi-trien-khai-ke-hoach-tang-cuong-phong-chong-gian-lan-thi-cu-kiem-tra-danh-gia-trong-giao-duc-va-dao-tao": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Kinh tế học NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Hội nghị triển khai Kế hoạch tăng cường phòng, chống gian lận thi cử, kiểm tra, đánh giá trong giáo dục và đào tạo"
+    },
+    "https://economics.neu.edu.vn/ke-hoach-ra-soat-cap-nhat-va-hoan-thien-de-cuong-chi-tiet-hoc-phan-thuoc-cac-ctdt-tieng-anh-trinh-do-dai-hoc-cua-dai-hoc-kinh-te-quoc-dan-nam-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Kinh tế học NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Kế hoạch Rà soát, cập nhật và hoàn thiện đề cương chi tiết học phần thuộc các CTĐT tiếng Anh, trình độ đại học của Đại học Kinh tế Quốc dân năm 2026"
+    },
+    "https://economics.neu.edu.vn/ke-hoach-to-chuc-trao-doi-sinh-vien-trong-nuoc-tai-dai-hoc-kinh-te-quoc-dan-nam-2027": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Kinh tế học NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Kế hoạch tổ chức trao đổi sinh viên trong nước tại Đại học Kinh tế quốc dân năm 2027"
+    },
+    "https://economics.neu.edu.vn/sinh-vien-dai-hoc-kinh-te-quoc-dan-chien-thang-tai-cuoc-tuyen-chon-nghien-cuu-toan-cau-viahr-2026-trinh-bay-nghien-cuu-tai-tru-so-lien-hop-quoc": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Kinh tế học NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Sinh viên Đại học Kinh tế Quốc dân chiến thắng tại cuộc tuyển chọn nghiên cứu toàn cầu VIAHR 2026, trình bày nghiên cứu tại Trụ sở Liên hợp quốc"
+    },
+    "https://economics.neu.edu.vn/sinh-vien-khoa-kinh-te-hoc-neu-trai-nghiem-kien-tap-tai-mbs": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Kinh tế học NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "SINH VIÊN KHOA KINH TẾ HỌC – NEU TRẢI NGHIỆM KIẾN TẬP TẠI MBS"
+    },
+    "https://economics.neu.edu.vn/thong-bao-ve-viec-dang-ky-bien-soan-lua-chon-giao-trinh-va-tai-lieu-hoc-tap-nam-2027": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Kinh tế học NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Thông báo về việc đăng ký biên soạn, lựa chọn giáo trình và tài liệu học tập năm 2027"
+    },
+    "https://economics.neu.edu.vn/thong-bao-ve-viec-tuyen-dung-nguoi-lao-dong-nam-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Kinh tế học NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Thông báo về việc tuyển dụng người lao động năm 2026."
+    },
+    "https://fbm.neu.edu.vn/emqi-er-ghi-dau-an-cung-google-student-ambassador-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "EMQI-er ghi dấu ấn cùng Google Student Ambassador 2026"
+    },
+    "https://fbm.neu.edu.vn/esomers-gui-trao-yeu-thuong-tri-an-nguoi-lai-do-nhan-ngay-20-11": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Esomers gửi trao yêu thương tri ân người lái đò nhân ngày 20-11"
+    },
+    "https://fbm.neu.edu.vn/hoc-tu-thuc-tien-doanh-nghiep-sinh-vien-khoa-quan-tri-kinh-doanh-neu-trai-nghiem-chuoi-cung-ung-tinh-dau-xuat-khau-tai-techvina": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Học từ thực tiễn doanh nghiệp: Sinh viên Khoa Quản trị Kinh doanh (NEU) trải nghiệm chuỗi cung ứng tinh dầu xuất khẩu tại TECHVINA"
+    },
+    "https://fbm.neu.edu.vn/mot-ngay-dac-biet-danh-cho-nhung-chang-trai-esom": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Một ngày đặc biệt dành cho những chàng trai ESOM"
+    },
+    "https://fbm.neu.edu.vn/recap-emqi-field-trip-2026-phan-1-kham-pha-lang-gom-bat-trang": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Recap EMQI Field Trip 2026 Phần 1: Khám phá làng gốm Bát Tràng"
+    },
+    "https://fbm.neu.edu.vn/sinh-vien-esom-tham-quan-thuc-te-tai-tong-cong-ty-may-duc-giang-dugarco": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Sinh viên ESOM tham quan thực tế tại Tổng Công ty Đức Giang (DUGARCO)"
+    },
+    "https://fbm.neu.edu.vn/thay-va-tro-khoa-quan-tri-kinh-doanh-neu-giai-ma-suc-hut-va-co-hoi-viec-lam-nganh-quan-tri-tren-song-truyen-hinh-quoc-gia": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Thầy và trò Khoa Quản trị Kinh doanh (NEU) giải mã sức hút và cơ hội việc làm ngành Quản trị trên sóng truyền hình quốc gia"
+    },
+    "https://fda.neu.edu.vn/doi-tuyen-neu-xep-thu-5-tai-icpc-asia-jakarta-regional-2026-ca-3-thanh-vien-deu-la-sinh-vien-fda": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Khoa học dữ liệu & AI (FDA NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Đội tuyển NEU xếp thứ 5 tại ICPC Asia Jakarta Regional 2026, cả 3 thành viên đều là sinh viên FDA"
+    },
+    "https://fda.neu.edu.vn/first-meeting-k68-cuoc-gap-dau-tien-cua-tan-sinh-vien-khoa-khoa-hoc-du-lieu-va-tri-tue-nhan-tao": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Khoa học dữ liệu & AI (FDA NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "FIRST MEETING K68 – Cuộc gặp đầu tiên của tân sinh viên Khoa Khoa học Dữ liệu và Trí tuệ Nhân tạo"
+    },
+    "https://fda.neu.edu.vn/first-meeting-k68-diem-khoi-dau-hanh-trinh-dai-hoc-tai-khoa-khoa-hoc-du-lieu-va-tri-tue-nhan-tao": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Khoa học dữ liệu & AI (FDA NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "FIRST MEETING K68 – Điểm khởi đầu hành trình đại học tại Khoa Khoa học Dữ liệu và Trí tuệ Nhân tạo"
+    },
+    "https://fda.neu.edu.vn/khoa-fda-tap-huan-ung-dung-tri-tue-nhan-tao-trong-giang-day-tai-truong-thpt-bac-dong-quan": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Khoa học dữ liệu & AI (FDA NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Khoa FDA tập huấn ứng dụng trí tuệ nhân tạo trong giảng dạy tại Trường THPT Bắc Đông Quan"
+    },
+    "https://fda.neu.edu.vn/khoa-khoa-hoc-du-lieu-va-tri-tue-nhan-tao-don-tiep-giao-su-damminda-alahakoon-tu-dai-hoc-la-trobe-australia": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Khoa học dữ liệu & AI (FDA NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Khoa Khoa học Dữ liệu và Trí tuệ Nhân tạo đón tiếp Giáo sư Damminda Alahakoon từ Đại học La Trobe, Australia"
+    },
+    "https://fda.neu.edu.vn/neu-va-xa-quang-trung-hop-tac-dua-cong-nghe-so-vao-phat-trien-nong-san-dia-phuong": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Khoa học dữ liệu & AI (FDA NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "NEU và xã Quang Trung hợp tác đưa công nghệ số vào phát triển nông sản địa phương"
+    },
+    "https://fda.neu.edu.vn/sinh-vien-fda-ghi-dau-tai-asean-future-challenge-o-malaysia": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Khoa học dữ liệu & AI (FDA NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Sinh viên FDA ghi dấu tại ASEAN Future Challenge ở Malaysia"
+    },
+    "https://fda.neu.edu.vn/sinh-vien-fda-gianh-huy-chuong-vang-lot-top-6-khoi-dai-hoc-tai-icpc-national-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Khoa học dữ liệu & AI (FDA NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Sinh viên FDA giành Huy chương Vàng, lọt Top 6 khối đại học tại ICPC National 2026"
+    },
+    "https://fda.neu.edu.vn/sinh-vien-fda-gop-phan-dua-neu-gianh-giai-nhi-icpc-mien-bac-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Khoa học dữ liệu & AI (FDA NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Sinh viên FDA góp phần đưa NEU giành giải Nhì ICPC miền Bắc 2026"
+    },
+    "https://fda.neu.edu.vn/vnpt-ai-dong-hanh-cung-chuong-trinh-chao-tan-sinh-vien-k68-cua-khoa-khoa-hoc-du-lieu-va-tri-tue-nhan-tao": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Khoa học dữ liệu & AI (FDA NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "VNPT AI đồng hành cùng chương trình chào tân sinh viên K68 của Khoa Khoa học Dữ liệu và Trí tuệ Nhân tạo"
+    },
+    "https://fit.neu.edu.vn/calendar": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Lịch hoạt động FIT"
+    },
+    "https://fit.neu.edu.vn/cheatsheets/an-toan-thong-tin": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "SV An toàn thông tin"
+    },
+    "https://fit.neu.edu.vn/cheatsheets/cong-nghe-thong-tin": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "SV Công nghệ thông tin"
+    },
+    "https://fit.neu.edu.vn/cheatsheets/khoa-hoc-may-tinh": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "SV Khoa học máy tính"
+    },
+    "https://fit.neu.edu.vn/cheatsheets/ky-thuat-phan-mem": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "SV Kỹ thuật phần mềm"
+    },
+    "https://fit.neu.edu.vn/events/bao-ve-khoa-luan-tot-nghiep-hk1-2026-2027": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Bảo vệ khoá luận tốt nghiệp"
+    },
+    "https://fit.neu.edu.vn/events/hoi-nghi-huong-dan-khoa-luan-tot-nghiep-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Hội nghị hướng dẫn khoá luận"
+    },
+    "https://fit.neu.edu.vn/lecturer": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Đội ngũ giảng viên Giảng viên giàu kinh nghiệm, được đào tạo bài bản tại các trường danh tiếng trên thế giới."
+    },
+    "https://fit.neu.edu.vn/post/so-tay-sinh-vien": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "SV Kinh tế quốc dân"
+    },
+    "https://isme.neu.edu.vn/chuoi-hoat-dong-guest-speaker-tai-vien-dao-tao-quoc-te-neu-ket-noi-kien-thuc-hoc-thuat-voi-thuc-tien-doanh-nghiep": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Chuỗi hoạt động Guest Speaker tại Viện Đào tạo Quốc tế – NEU: Kết nối kiến thức học thuật với thực tiễn doanh nghiệp"
+    },
+    "https://isme.neu.edu.vn/hoc-vien-thac-si-quoc-te-imdneu-tham-quan-thuc-te-tai-cong-vien-logistics-viettel-lang-son": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Học viên Thạc sĩ Quốc tế IMD@NEU tham quan thực tế tại Công viên Logistics Viettel Lạng Sơn"
+    },
+    "https://isme.neu.edu.vn/imp-mua-thu-2026-kham-pha-cong-nghe-tim-hieu-tu-duy-doi-moi-tai-panasonic-vietnam": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "IMP mùa Thu 2026 – Khám phá công nghệ, tìm hiểu tư duy đổi mới tại Panasonic Vietnam"
+    },
+    "https://isme.neu.edu.vn/le-tong-ket-va-trao-hoc-bong-chuong-trinh-cn-khoi-nghiep-phat-trien-kinh-doanh-nam-hoc-2025-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Lễ tổng kết và trao học bổng Chương trình CN Khởi nghiệp & Phát triển kinh doanh năm học 2025 – 2026"
+    },
+    "https://isme.neu.edu.vn/ngay-hoi-phu-huynh-2026-ibdneu-parents-day-2026-phu-huynh-dong-hanh-sinh-vien-vung-buoc": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Ngày hội Phụ huynh IBD@NEU 2026: Tăng cường kết nối, đồng hành cùng thế hệ sinh viên toàn cầu"
+    },
+    "https://isme.neu.edu.vn/thong-bao-tuyen-mentor-cho-bootcamp-12-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Thông báo tuyển Mentor cho BootCamp 12/2026"
+    },
+    "https://mfe.neu.edu.vn/conference-annoucement-the-rise-of-ai-agents-redefining-enterprise-autonomy-in-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Toán kinh tế (MFE NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Conference Annoucement: The Rise of AI Agents – Redefining Enterprise Autonomy in 2026"
+    },
+    "https://mfe.neu.edu.vn/gap-mat-truyen-thong-ngay-nha-giao-viet-nam-20-11-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Toán kinh tế (MFE NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Gặp mặt truyền thống Ngày Nhà giáo Việt Nam (20.11.2026)"
+    },
+    "https://mfe.neu.edu.vn/giang-vien-khoa-toan-kinh-te-dat-cac-giai-the-thao-11-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Toán kinh tế (MFE NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Giảng viên Khoa Toán Kinh tế đạt các giải Thể thao (11.2026)"
+    },
+    "https://mfe.neu.edu.vn/le-ky-niem-70-nam-dai-hoc-kinh-te-quoc-dan-11-11-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Toán kinh tế (MFE NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Lễ Kỷ niệm 70 năm Đại học Kinh tế Quốc dân (11.11.2026)"
+    },
+    "https://mfe.neu.edu.vn/lich-tuan-khoa-tu-16-11-22-11-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Toán kinh tế (MFE NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Lịch tuần khoa từ 16/11-22/11/2026"
+    },
+    "https://mfe.neu.edu.vn/lich-tuan-khoa-tu-23-11-29-11": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Toán kinh tế (MFE NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Lịch tuần khoa từ 23/11-29/11/2026"
+    },
+    "https://mfe.neu.edu.vn/lich-tuan-khoa-tu-30-11-6-12-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Toán kinh tế (MFE NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Lịch tuần khoa từ 30/11 – 6/12/2026"
+    },
+    "https://mfe.neu.edu.vn/thong-bao-talkshow-shape-your-future-in-actuarial-science-16-11-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Toán kinh tế (MFE NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Thông báo: Talkshow SHAPE YOUR FUTURE IN ACTUARIAL SCIENCE (16.11.2026)"
+    },
+    "https://neu.edu.vn/doan-cong-tac-cua-nha-truong-tham-hoi-dong-vien-va-kiem-tra-tinh-hinh-hoc-tap-cua-sinh-vien-chuong-trinh-tien-tien-chat-luong-cao-va-pohe-tai-trung-tam-giao-duc-quoc-phong-2-tai-xuan-hoa": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Cổng thông tin NEU - Đoàn Hội",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Đoàn công tác của Nhà trường thăm hỏi, động viên và kiểm tra tình hình học tập của sinh viên chương trình tiên tiến, chất lượng cao và POHE tại Trung tâm Giáo d"
+    },
+    "https://neu.edu.vn/doan-thanh-nien-truong-dai-hoc-kinh-te-quoc-dan-to-chuc-thanh-cong-dai-hoi-dai-bieu-doan-tncs-ho-chi-minh-lan-thu-xxxv-nhiem-ky-2020-2022": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Cổng thông tin NEU - Đoàn Hội",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Đoàn Thanh niên Trường Đại học Kinh tế Quốc dân tổ chức thành công Đại hội Đại biểu Đoàn TNCS Hồ Chí Minh lần thứ XXXV, nhiệm kỳ 2020-2022"
+    },
+    "https://neu.edu.vn/ke-hoach-nghien-cuu-xay-dung-de-an-tham-gia-dao-tao-ky-su-tai-nang-thuoc-linh-vuc-stem-cua-dai-hoc-kinh-te-quoc-dan": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Kế hoạch nghiên cứu, xây dựng Đề án tham gia đào tạo kỹ sư tài năng thuộc lĩnh vực STEM của Đại học Kinh tế Quốc dân"
+    },
+    "https://neu.edu.vn/ke-hoach-nghien-cuu-xay-dung-va-phat-trien-cac-chuong-trinh-dao-tao-lien-thong-cac-trinh-do-giao-duc-dai-hoc-cua-dai-hoc-kinh-te-quoc-dan": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Kế hoạch nghiên cứu, xây dựng và phát triển các chương trình đào tạo liên thông các trình độ giáo dục đại học của Đại học Kinh tế Quốc dân"
+    },
+    "https://neu.edu.vn/ket-thuc-vong-2-giai-bong-da-neu-league-2020": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Cổng thông tin NEU - Đoàn Hội",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "​Kết thúc vòng 2 giải bóng đá NEU-League 2020"
+    },
+    "https://neu.edu.vn/lanh-dao-nha-truong-chuc-tet-giang-vien-va-sinh-vien-nhan-dip-dau-xuan-ky-hoi-2019": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Cổng thông tin NEU - Đoàn Hội",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Lãnh đạo Nhà trường chúc Tết giảng viên và sinh viên nhân dịp đầu Xuân Kỷ Hợi 2019"
+    },
+    "https://neu.edu.vn/le-ky-niem-90-nam-ngay-thanh-lap-cong-doan-viet-nam-va-68-nam-ngay-thanh-lap-cong-doan-giao-duc-viet-nam-1": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Cổng thông tin NEU - Đoàn Hội",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Lễ Kỷ niệm 90 năm ngày thành lập Công đoàn Việt Nam và 68 năm ngày thành lập Công đoàn Giáo dục Việt Nam"
+    },
+    "https://neu.edu.vn/le-trao-hoc-bong-chuong-trinh-con-duong-tro-thanh-nha-lanh-dao-chien-luoc-2018-va-phat-dong-chuong-trinh-2019": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Cổng thông tin NEU - Đoàn Hội",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Lễ trao học bổng chương trình: “Con đường trở thành nhà lãnh đạo chiến lược” 2018 và phát động chương trình 2019"
+    },
+    "https://neu.edu.vn/le-trao-hoc-bong-keb-hana-2018-cho-sinh-vien-vien-ngan-hang-tai-chinh": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Cổng thông tin NEU - Đoàn Hội",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Lễ trao học bổng KEB HANA 2018 cho sinh viên Viện Ngân hàng – Tài chính"
+    },
+    "https://neu.edu.vn/quyet-dinh-v-v-ban-hanh-bo-ma-du-lieu-quan-ly-dao-tao-cua-dai-hoc-kinh-te-quoc-dan": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Quyết định v/v ban hành bộ mã dữ liệu quản lý đào tạo của Đại học Kinh tế Quốc dân"
+    },
+    "https://neu.edu.vn/ron-rang-khong-khi-trong-ngay-nhap-hoc-dau-tien-cho-sinh-vien-k61-1": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Cổng thông tin NEU - Đoàn Hội",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Rộn ràng không khí trong ngày nhập học đầu tiên cho sinh viênK61"
+    },
+    "https://neu.edu.vn/soi-dong-chung-ket-cuoc-thi-khoi-nghiep-sinh-vien-kinh-te-quoc-dan-neuron-2018": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Cổng thông tin NEU - Đoàn Hội",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Sôi động chung kết Cuộc thi Khởi nghiệp Sinh viên Kinh tế Quốc dân – NEUrON 2018"
+    },
+    "https://neu.edu.vn/thong-bao-v-v-to-chuc-thuc-tap-phuong-an-phong-chay-chua-chay-va-cuu-nan-cuu-ho-nam-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Thông báo v/v tổ chức thực tập phương án phòng cháy chữa cháy và cứu nạn cứu hộ năm 2026"
+    },
+    "https://neu.edu.vn/thong-bao-y-kien-chi-dao-cua-giam-doc-dai-hoc-v-v-tang-cuong-thuc-hien-quy-dinh-trong-cong-tac-coi-thi-het-hoc-phan-hoc-ky-i-nam-hoc-2026-2027": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Thông báo ý kiến chỉ đạo của Giám đốc Đại học v/v tăng cường thực hiện quy định trong công tác coi thi hết học phần học kỳ I, năm học 2026-2027"
+    },
+    "https://neu.edu.vn/thong-bao-y-kien-chi-dao-cua-giam-doc-dai-hoc-ve-viec-tang-cuong-thuc-hien-quy-dinh-trong-cong-tac-coi-thi-het-hoc-phan-hoc-ky-i-nam-hoc-2026-2027": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Thông báo ý kiến chỉ đạo của Giám đốc Đại học về việc tăng cường thực hiện quy định trong công tác coi thi hết học phần học kỳ I, năm học 2026 -2027"
+    },
+    "https://neu.edu.vn/truong-dai-hoc-kinh-te-quoc-dan-tham-gia-giai-thuong-sinh-vien-nghien-cuu-khoa-hoc-eureka-nam-2018": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Cổng thông tin NEU - Đoàn Hội",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Trường Đại học Kinh tế Quốc dân tham gia Giải thưởng “Sinh viên Nghiên cứu Khoa học Euréka năm 2018”"
+    },
+    "https://nhtc.neu.edu.vn/dhktqd-tang-cuong-hop-tac-hoc-thuat-voi-dai-hoc-hang-khong-vu-tru-nam-kinh-trung-quoc": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Ngân hàng - Tài chính (NHTC NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Đại học Kinh tế Quốc dân tăng cường hợp tác học thuật với Đại học Hàng không Vũ trụ Nam Kinh (Trung Quốc)"
+    },
+    "https://nhtc.neu.edu.vn/dhktqd-va-dai-hoc-dongseo-han-quoc-to-chuc-hoi-thao-khoa-hoc-quoc-te-ve-chuyen-doi-doanh-nghiep-va-chien-luoc-so-dua-tren-ai": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Ngân hàng - Tài chính (NHTC NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "ĐHKTQD và Đại học Dongseo (Hàn Quốc) tổ chức Hội thảo khoa học quốc tế về chuyển đổi doanh nghiệp và chiến lược số dựa trên AI"
+    },
+    "https://nhtc.neu.edu.vn/doi-bong-ro-nam-sbf-ban-ket-neu-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Ngân hàng - Tài chính (NHTC NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Đội bóng rổ nam Viện Ngân hàng – Tài chính tiến vào bán kết Giải Bóng rổ Truyền thống NEU 2026"
+    },
+    "https://nhtc.neu.edu.vn/doi-tuyen-bong-chuyen-nam-sbf-giai-ba-neu-2026": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Ngân hàng - Tài chính (NHTC NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Đội tuyển bóng chuyền nam Viện Ngân hàng – Tài chính xuất sắc giành Giải Ba tại Giải Bóng chuyền Truyền thống NEU 2026"
+    },
+    "https://nhtc.neu.edu.vn/neu-concert-2026-khi-nang-luong-tuoi-tre-cong-huong-thanh-ban-hoa-ca-thanh-xuan-ruc-ro": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Viện Ngân hàng - Tài chính (NHTC NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "NEU Concert 2026: Khi năng lượng tuổi trẻ cộng hưởng thành bản hòa ca thanh xuân rực rỡ"
+    },
+    "https://qlgd.neu.edu.vn/login": {
+      "first_seen": "2026-12-05T11:32:56.995032+07:00",
+      "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Mượn giảng đường"
+    }
+  },
+  "updated_at": "2026-12-05T11:32:56.995032+07:00",
+  "version": 1
 }
