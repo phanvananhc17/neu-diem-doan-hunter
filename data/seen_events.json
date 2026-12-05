@@ -71,6 +71,34 @@
       "status": "too_old",
       "title": "Thông báo kết quả xếp chương trình Tiên tiến, Chất lượng cao năm 2026"
     },
+    "https://bsneu.neu.edu.vn/dai-hoc-kinh-te-quoc-dan-chuan-bi-nguon-luc-cho-muc-tieu-vuon-tam-quoc-te": {
+      "first_seen": "2026-12-05T21:45:47.213953+07:00",
+      "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Đại học Kinh tế Quốc dân chuẩn bị nguồn lực cho mục tiêu vươn tầm quốc tế"
+    },
+    "https://bsneu.neu.edu.vn/dai-hoc-kinh-te-quoc-dan-hanh-trinh-70-nam-kien-tao-va-khat-vong-vuon-tam-the-gioi": {
+      "first_seen": "2026-12-05T21:45:47.213953+07:00",
+      "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Đại học Kinh tế Quốc dân: Hành trình 70 năm kiến tạo và khát vọng vươn tầm thế giới"
+    },
+    "https://bsneu.neu.edu.vn/dai-hoc-kinh-te-quoc-dan-khang-dinh-vi-the-trong-giao-duc-dai-hoc": {
+      "first_seen": "2026-12-05T21:45:47.213953+07:00",
+      "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Đại học Kinh tế Quốc dân khẳng định vị thế trong giáo dục đại học"
+    },
+    "https://bsneu.neu.edu.vn/dai-hoc-kinh-te-quoc-dan-tiep-va-lam-viec-voi-dai-hoc-east-anglia-vuong-quoc-anh-thuc-day-hop-tac-dao-tao-va-nghien-cuu-khoa-hoc": {
+      "first_seen": "2026-12-05T21:45:47.213953+07:00",
+      "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Đại học Kinh tế Quốc dân tiếp và làm việc với Đại học East Anglia (Vương quốc Anh), thúc đẩy hợp tác đào tạo và nghiên cứu khoa học"
+    },
     "https://bsneu.neu.edu.vn/giai-nhat-tinh-hoa-goi-ten-vien-quan-tri-kinh-doanh-tai-lien-hoan-van-nghe-sinh-vien-khoa-68": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
@@ -127,6 +155,27 @@
       "status": "too_old",
       "title": "Sinh viên E-BBA & E-BDB trải nghiệm thực tế tại Nhà máy Nutricare: Khi lý thuyết Quản trị gặp gỡ thực tiễn ngành dinh dưỡng y học"
     },
+    "https://bsneu.neu.edu.vn/thong-bao-ve-viec-tuyen-dung-nguoi-lao-dong-nam-2026": {
+      "first_seen": "2026-12-05T21:45:47.213953+07:00",
+      "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Thông báo về việc tuyển dụng người lao động năm 2026"
+    },
+    "https://bsneu.neu.edu.vn/thong-bao-ve-viec-tuyen-dung-vien-chuc-nam-2026": {
+      "first_seen": "2026-12-05T21:45:47.213953+07:00",
+      "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Thông báo về việc tuyển dụng viên chức năm 2026"
+    },
+    "https://bsneu.neu.edu.vn/thu-cam-on-nhan-dip-le-ky-niem-70-nam-thanh-lap-dai-hoc-kinh-te-quoc-dan-1956-2026": {
+      "first_seen": "2026-12-05T21:45:47.213953+07:00",
+      "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Thư cảm ơn nhân dịp Lễ kỷ niệm 70 năm thành lập Đại học Kinh tế Quốc dân (1956-2026)"
+    },
     "https://bsneu.neu.edu.vn/toa-dam-thu-vien-trong-ky-nguyen-ai-co-hoi-va-thach-thuc": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
@@ -147,6 +196,13 @@
       "source_type": "neu_rss",
       "status": "too_old",
       "title": "Đại học Kinh tế Quốc dân tiếp và làm việc với Đại học East Anglia (Vương quốc Anh), thúc đẩy hợp tác đào tạo và nghiên cứu khoa học"
+    },
+    "https://economics.neu.edu.vn/don-dong-von-xanh-trong-lan-song-dau-tu-moi": {
+      "first_seen": "2026-12-05T21:45:47.213953+07:00",
+      "source_name": "Khoa Kinh tế học NEU",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Đón dòng vốn xanh trong làn sóng đầu tư mới"
     },
     "https://economics.neu.edu.vn/hoi-nghi-trien-khai-ke-hoach-tang-cuong-phong-chong-gian-lan-thi-cu-kiem-tra-danh-gia-trong-giao-duc-va-dao-tao": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
@@ -498,6 +554,13 @@
       "status": "too_old",
       "title": "Thông báo: Talkshow SHAPE YOUR FUTURE IN ACTUARIAL SCIENCE (16.11.2026)"
     },
+    "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-to-chuc-hoi-nghi-cong-gioi-nam-2026-ket-noi-doanh-nghiep-to-chuc-dong-kien-tao-tri-thuc": {
+      "first_seen": "2026-12-05T21:45:47.213953+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Đại học Kinh tế Quốc dân tổ chức Hội nghị Công giới năm 2026: Kết nối doanh nghiệp, tổ chức – Đồng kiến tạo tri thức"
+    },
     "https://neu.edu.vn/doan-cong-tac-cua-nha-truong-tham-hoi-dong-vien-va-kiem-tra-tinh-hinh-hoc-tap-cua-sinh-vien-chuong-trinh-tien-tien-chat-luong-cao-va-pohe-tai-trung-tam-giao-duc-quoc-phong-2-tai-xuan-hoa": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Cổng thông tin NEU - Đoàn Hội",
@@ -610,6 +673,13 @@
       "status": "too_old",
       "title": "Trường Đại học Kinh tế Quốc dân tham gia Giải thưởng “Sinh viên Nghiên cứu Khoa học Euréka năm 2018”"
     },
+    "https://nhtc.neu.edu.vn/dhktqd-sinh-vien-dai-hoc-kinh-te-quoc-dan-chien-thang-cuoc-tuyen-chon-nghien-cuu-toan-cau-viahr-2026-trinh-bay-nghien-cuu-tai-tru-so-lien-hop-quoc": {
+      "first_seen": "2026-12-05T21:45:47.213953+07:00",
+      "source_name": "Viện Ngân hàng - Tài chính (NHTC NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Sinh viên Đại học Kinh tế Quốc dân chiến thắng tại cuộc tuyển chọn nghiên cứu toàn cầu VIAHR 2026, trình bày nghiên cứu tại Trụ sở Liên hợp quốc"
+    },
     "https://nhtc.neu.edu.vn/dhktqd-tang-cuong-hop-tac-hoc-thuat-voi-dai-hoc-hang-khong-vu-tru-nam-kinh-trung-quoc": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Viện Ngân hàng - Tài chính (NHTC NEU)",
@@ -653,6 +723,6 @@
       "title": "Mượn giảng đường"
     }
   },
-  "updated_at": "2026-12-05T18:24:50.534721+07:00",
+  "updated_at": "2026-12-05T21:45:47.213953+07:00",
   "version": 1
 }
