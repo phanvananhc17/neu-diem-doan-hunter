@@ -358,6 +358,13 @@
       "status": "prefilter_skipped",
       "title": "Bảo vệ khoá luận tốt nghiệp"
     },
+    "https://fit.neu.edu.vn/events/hoi-nghi-cong-gioi-dai-hoc-kinh-te-quoc-dan-nam-2026": {
+      "first_seen": "2026-12-05T15:17:28.933815+07:00",
+      "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Hội nghị công giới 2026"
+    },
     "https://fit.neu.edu.vn/events/hoi-nghi-huong-dan-khoa-luan-tot-nghiep-2026": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
@@ -378,6 +385,13 @@
       "source_type": "neu_web",
       "status": "prefilter_skipped",
       "title": "SV Kinh tế quốc dân"
+    },
+    "https://isme.neu.edu.vn/bootcamp-12-2026-danh-sach-chia-don-vi-phong-xe-va-lich-trinh": {
+      "first_seen": "2026-12-05T15:17:28.933815+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "BootCamp 12/2026 – Danh sách chia Đơn vị, Phòng, Xe và Lịch trình"
     },
     "https://isme.neu.edu.vn/chuoi-hoat-dong-guest-speaker-tai-vien-dao-tao-quoc-te-neu-ket-noi-kien-thuc-hoc-thuat-voi-thuc-tien-doanh-nghiep": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
@@ -632,6 +646,6 @@
       "title": "Mượn giảng đường"
     }
   },
-  "updated_at": "2026-12-05T11:32:56.995032+07:00",
+  "updated_at": "2026-12-05T15:17:28.933815+07:00",
   "version": 1
 }
