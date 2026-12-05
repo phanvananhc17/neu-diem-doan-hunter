@@ -169,6 +169,13 @@
       "status": "too_old",
       "title": "Kế hoạch tổ chức trao đổi sinh viên trong nước tại Đại học Kinh tế quốc dân năm 2027"
     },
+    "https://economics.neu.edu.vn/phat-trien-nen-kinh-te-xanh-dong-luc-tang-truong-moi-giai-doan-2026-2045": {
+      "first_seen": "2026-12-05T18:24:50.534721+07:00",
+      "source_name": "Khoa Kinh tế học NEU",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Phát triển nền kinh tế xanh, động lực tăng trưởng mới giai đoạn 2026-2045"
+    },
     "https://economics.neu.edu.vn/sinh-vien-dai-hoc-kinh-te-quoc-dan-chien-thang-tai-cuoc-tuyen-chon-nghien-cuu-toan-cau-viahr-2026-trinh-bay-nghien-cuu-tai-tru-so-lien-hop-quoc": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Kinh tế học NEU",
@@ -646,6 +653,6 @@
       "title": "Mượn giảng đường"
     }
   },
-  "updated_at": "2026-12-05T15:17:28.933815+07:00",
+  "updated_at": "2026-12-05T18:24:50.534721+07:00",
   "version": 1
 }
