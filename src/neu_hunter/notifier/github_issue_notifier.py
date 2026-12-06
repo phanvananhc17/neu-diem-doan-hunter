@@ -52,6 +52,15 @@ def render_github_issue_markdown(
         lines.append(f"{badge}{pts} *(Độ tin cậy AI: {int(round(a.confidence * 100))}%)*")
         lines.append("")
 
+        if ev.auto_reg_status == "registered":
+            field_labels = ", ".join(ev.auto_reg_fields.keys())
+            extra = f" *(Đã điền {len(ev.auto_reg_fields)} mục: {field_labels})*" if field_labels else ""
+            lines.append(f"- 🎉 **Trạng thái tự đăng ký:** **ĐÃ TỰ ĐỘNG ĐIỀN & GỬI FORM THÀNH CÔNG!**{extra}")
+        elif ev.auto_reg_status == "blocked_penalty":
+            lines.append(f"- ⛔ **Trạng thái tự đăng ký:** **ĐÃ CHẶN TỰ ĐĂNG KÝ** — {ev.auto_reg_reason}")
+        elif ev.auto_reg_status in ("needs_manual", "failed", "blocked_not_confirmed_points") and ev.auto_reg_reason:
+            lines.append(f"- ℹ️ **Trạng thái tự đăng ký:** Chưa tự điền ({ev.auto_reg_reason})")
+
         if a.organizer or item.author:
             lines.append(f"- 🏢 **Đơn vị tổ chức:** {a.organizer or item.author}")
         if a.event_time:
@@ -71,7 +80,8 @@ def render_github_issue_markdown(
         src_url = item.url if is_safe_http_url(item.url) else None
 
         if reg_url:
-            lines.append(f"### 👉 [📝 MỞ FORM ĐĂNG KÝ NGAY →]({reg_url})")
+            cta_text = "📝 XEM LẠI FORM ĐÃ ĐĂNG KÝ →" if ev.auto_reg_status == "registered" else "📝 MỞ FORM ĐĂNG KÝ NGAY →"
+            lines.append(f"### 👉 [{cta_text}]({reg_url})")
             if src_url:
                 lines.append(f"🔗 [Xem bài viết gốc]({src_url})")
         elif src_url:

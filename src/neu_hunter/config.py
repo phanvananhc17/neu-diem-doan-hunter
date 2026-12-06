@@ -99,6 +99,10 @@ class AppSettings(BaseSettings):
     github_models_model: str = "openai/gpt-4o-mini"
     enable_github_issue_fallback: bool = True
 
+    # Auto-registration student profile (stored encrypted in GitHub Secret STUDENT_PROFILE_JSON)
+    student_profile_json: str = ""
+    auto_register_enabled: bool = True
+
     min_confidence: float = Field(default=0.65, ge=0.0, le=1.0)
     include_likely_events: bool = True
     max_item_age_days: int = Field(default=14, ge=1, le=365)

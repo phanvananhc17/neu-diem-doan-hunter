@@ -7,6 +7,8 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from neu_hunter.ai.gemini_filter import GeminiEventFilter
+from neu_hunter.autofill.form_filler import EventAutoRegistrar
+from neu_hunter.autofill.profile import StudentProfile
 from neu_hunter.collectors.apify_facebook import ApifyFacebookCollector
 from neu_hunter.collectors.neu_web import NeuWebCollector
 from neu_hunter.config import AppSettings, SourcesConfig
@@ -21,7 +23,7 @@ logger = logging.getLogger(__name__)
 
 
 class DiemDoanHunterPipeline:
-    """Coordinates all collectors, filters, AI analysis, Gmail/GitHub alerts, and deduplication state."""
+    """Coordinates all collectors, filters, AI analysis, auto-registration, alerts, and state."""
 
     def __init__(
         self,
@@ -33,6 +35,7 @@ class DiemDoanHunterPipeline:
         state_store: SeenStateStore | None = None,
         notifier: GmailNotifier | None = None,
         github_notifier: GitHubIssueNotifier | None = None,
+        auto_registrar: EventAutoRegistrar | None = None,
     ) -> None:
         self.settings = settings
         self.sources = sources
@@ -65,6 +68,16 @@ class DiemDoanHunterPipeline:
             github_token=settings.github_token,
             repository=settings.github_repository,
             owner_login=settings.github_repository_owner,
+        )
+        student_profile = None
+        if settings.student_profile_json.strip():
+            try:
+                student_profile = StudentProfile.from_json_secret(settings.student_profile_json)
+            except Exception as exc:
+                logger.error("Không thể đọc STUDENT_PROFILE_JSON: %s", exc)
+        self.auto_registrar = auto_registrar or EventAutoRegistrar(
+            profile=student_profile,
+            enabled=settings.auto_register_enabled,
         )
 
     def run(
@@ -213,8 +226,21 @@ class DiemDoanHunterPipeline:
                 )
             )
 
+        # 4b. Auto-register for events with Điểm Đoàn and ZERO penalty points
+        if discovered and self.auto_registrar.is_ready():
+            for ev in discovered:
+                reg_res = self.auto_registrar.try_register(ev, dry_run=dry_run)
+                ev.auto_reg_status = reg_res.status
+                ev.auto_reg_reason = reg_res.reason
+                ev.auto_reg_fields = reg_res.submitted_fields
+                if reg_res.status == "registered":
+                    stats.auto_registered_events += 1
+                elif reg_res.status == "blocked_penalty":
+                    stats.blocked_penalty_events += 1
+
         discovered.sort(
             key=lambda e: (
+                0 if e.auto_reg_status == "registered" else 1,
                 0 if e.analysis.diem_doan_status == "confirmed" else 1,
                 0 if e.registration_url else 1,
                 -e.analysis.confidence,

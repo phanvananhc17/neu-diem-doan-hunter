@@ -85,6 +85,17 @@ class EventAnalysis(BaseModel):
             "Không tự bịa link; nếu không có link form thì trả về null."
         ),
     )
+    has_penalty_risk: bool = Field(
+        default=False,
+        description=(
+            "True nếu bài viết nêu quy định phạt/trừ điểm Đoàn, trừ điểm rèn luyện, "
+            "cấm/hạn chế đăng ký (blacklist) khi đăng ký mà vắng mặt, hoặc có thu phí/đặt cọc."
+        ),
+    )
+    penalty_note: str | None = Field(
+        default=None,
+        description="Chi tiết quy định điểm phạt / trừ điểm / thu phí nếu có.",
+    )
     summary: str = Field(
         default="",
         description="Tóm tắt 2-3 câu ngắn gọn nội dung sự kiện và quyền lợi cho sinh viên NEU.",
@@ -103,6 +114,9 @@ class DiscoveredEvent(BaseModel):
     analysis: EventAnalysis
     registration_url: str | None = None
     discovered_at: datetime
+    auto_reg_status: str = "disabled"
+    auto_reg_reason: str = ""
+    auto_reg_fields: dict[str, str] = Field(default_factory=dict)
 
 
 class RunStats(BaseModel):
@@ -117,5 +131,7 @@ class RunStats(BaseModel):
     sent_to_gemini: int = 0
     gemini_accepted: int = 0
     deduped_events: int = 0
+    auto_registered_events: int = 0
+    blocked_penalty_events: int = 0
     notified_events: int = 0
     errors: list[str] = Field(default_factory=list)

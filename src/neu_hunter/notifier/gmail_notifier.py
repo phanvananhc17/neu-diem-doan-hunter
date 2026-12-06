@@ -172,6 +172,7 @@ def _render_event_card(event: DiscoveredEvent, index: int) -> str:
         else ""
     )
 
+    autoreg_html = _render_autoreg_banner(event)
     confidence_pct = int(round(a.confidence * 100))
 
     return f"""
@@ -192,6 +193,8 @@ def _render_event_card(event: DiscoveredEvent, index: int) -> str:
         {html.escape(a.event_title)}
       </h2>
 
+      {autoreg_html}
+
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#F8FAFC;border-radius:8px;padding:10px 12px;font-size:13px;">
         {''.join(meta_rows)}
       </table>
@@ -205,6 +208,34 @@ def _render_event_card(event: DiscoveredEvent, index: int) -> str:
     </td>
   </tr>
 </table>"""
+
+
+def _render_autoreg_banner(event: DiscoveredEvent) -> str:
+    st = event.auto_reg_status
+    if st == "registered":
+        field_names = ", ".join(event.auto_reg_fields.keys())
+        detail = f" (Đã điền {len(event.auto_reg_fields)} mục: {field_names})" if field_names else ""
+        return (
+            '<div style="background:#DCFCE7;border:1px solid #22C55E;color:#14532D;'
+            'padding:10px 12px;border-radius:8px;margin-bottom:12px;font-size:13px;">'
+            f"<strong>🎉 ĐÃ TỰ ĐỘNG ĐĂNG KÝ THÀNH CÔNG CHO BẠN!</strong>{html.escape(detail)}"
+            "</div>"
+        )
+    if st == "blocked_penalty":
+        return (
+            '<div style="background:#FEE2E2;border:1px solid #EF4444;color:#7F1D1D;'
+            'padding:10px 12px;border-radius:8px;margin-bottom:12px;font-size:13px;">'
+            f"<strong>⛔ KHÔNG TỰ ĐĂNG KÝ (CÓ ĐIỂM PHẠT / THU PHÍ):</strong> {html.escape(event.auto_reg_reason)}"
+            "</div>"
+        )
+    if st in ("needs_manual", "failed", "blocked_not_confirmed_points") and event.auto_reg_reason:
+        return (
+            '<div style="background:#FEF3C7;border:1px solid #F59E0B;color:#78350F;'
+            'padding:10px 12px;border-radius:8px;margin-bottom:12px;font-size:13px;">'
+            f"<strong>ℹ️ Chưa tự điền Form:</strong> {html.escape(event.auto_reg_reason)}"
+            "</div>"
+        )
+    return ""
 
 
 def _meta_row(label: str, value: str, highlight: bool = False) -> str:

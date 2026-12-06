@@ -36,6 +36,7 @@ Nhiệm vụ của bạn là đọc một bài đăng Facebook hoặc bài viế
 4. TRÍCH XUẤT CHÍNH XÁC:
    - Tên sự kiện ngắn gọn, rõ ràng.
    - Đơn vị tổ chức, số điểm Đoàn (nếu nêu), thời gian diễn ra, hạn đăng ký, địa điểm.
+   - has_penalty_risk: Đặt true nếu bài viết nêu bất kỳ quy định trừ điểm Đoàn, trừ điểm rèn luyện, điểm phạt, cấm đăng ký sự kiện sau nếu vắng mặt không phép, hoặc thu lệ phí/mua vé.
    - registration_url: CHỈ chọn link Form đăng ký trực tiếp (Google Forms, Microsoft Forms, link rút gọn tới form đăng ký...) có thật trong nội dung bài viết hoặc danh sách link đính kèm. TUYỆT ĐỐI KHÔNG tự bịa URL. Nếu không có link form trực tiếp thì trả về null.
 """
 
@@ -52,6 +53,8 @@ Trả về DUY NHẤT 1 JSON object hợp lệ với đúng các trường sau:
   "registration_deadline": string | null,
   "location": string | null,
   "registration_url": string | null,
+  "has_penalty_risk": boolean,
+  "penalty_note": string | null,
   "summary": string,
   "reason": string
 }
