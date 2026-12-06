@@ -51,6 +51,7 @@ class WebSiteTarget(BaseModel):
     feed_url: str | None = None
     mode: Literal["auto", "rss", "html"] = "auto"
     priority: PriorityLevel = "normal"
+    verify_ssl: bool | None = None
 
 
 class WebSourcesConfig(BaseModel):

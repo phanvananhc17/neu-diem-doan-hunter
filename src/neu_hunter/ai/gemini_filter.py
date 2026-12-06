@@ -118,12 +118,56 @@ class GeminiEventFilter:
             raise ValueError("Gemini trả về phản hồi rỗng.")
         return EventAnalysis.model_validate_json(raw_text)
 
+    def analyze_heuristic(self, item: RawItem) -> tuple[EventAnalysis, str | None]:
+        """Rule-based fallback when GEMINI_API_KEY is not configured yet."""
+        from neu_hunter.utils.text import strip_vietnamese_accents
+
+        combined = item.combined_text()
+        norm = strip_vietnamese_accents(combined)
+        validated_reg_url = pick_best_registration_url(
+            ai_url=None,
+            candidate_links=item.extracted_links,
+            text=combined,
+            source_url=item.url,
+        )
+        explicit_points = any(
+            kw in norm
+            for kw in ("diem doan", "diem hoat dong doan", "cong diem doan", "quy doi diem", "tuan le diem doan")
+        )
+        has_open_reg = validated_reg_url is not None or any(
+            kw in norm for kw in ("mo don", "dang ky tham gia", "dang ky tham du", "form dang ky", "link dang ky")
+        )
+        is_event = explicit_points or (
+            has_open_reg
+            and any(
+                kw in norm
+                for kw in ("hoi thao", "talkshow", "workshop", "toa dam", "cuoc thi", "hien mau", "tinh nguyen", "ngay hoi")
+            )
+        )
+        status = "confirmed" if explicit_points else ("likely" if is_event else "unlikely")
+        conf = 0.85 if explicit_points else (0.72 if is_event else 0.2)
+        summary = truncate_text(item.content or item.title, max_chars=260)
+        analysis = EventAnalysis(
+            is_neu_diem_doan_event=is_event,
+            diem_doan_status=status,  # type: ignore[arg-type]
+            confidence=conf,
+            event_title=(item.title or "Sự kiện sinh viên NEU")[:140],
+            organizer=item.author or item.source_name,
+            registration_url=validated_reg_url,
+            summary=summary,
+            reason="Phân tích tự động theo quy tắc từ khóa (chưa đặt GEMINI_API_KEY).",
+        )
+        return analysis, validated_reg_url
+
     def analyze(
         self,
         item: RawItem,
         reference_time: datetime | None = None,
     ) -> tuple[EventAnalysis, str | None]:
         """Analyze one RawItem and return (EventAnalysis, validated_registration_url)."""
+        if not self.api_key and self._client is None:
+            return self.analyze_heuristic(item)
+
         prompt = self.build_prompt(item, reference_time=reference_time)
         analysis = self._call_gemini(prompt)
 

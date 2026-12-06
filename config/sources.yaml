@@ -1,6 +1,5 @@
 # ==============================================================================
-# Cau hinh nguon du lieu cho NEU Diem Doan Hunter
-# Ban co the tu do them/bot Fanpage LCD Khoa/CLB, tu khoa tim kiem hoac Website
+# Cau hinh nguon du lieu cho NEU Diem Doan Hunter (Da tich hop san cac kenh NEU)
 # ==============================================================================
 
 apify:
@@ -9,11 +8,11 @@ apify:
   timeout_seconds: 240
   poll_interval_seconds: 5
 
-  # 1. Quet bai dang tu cac Fanpage Facebook chinh thuc cua NEU & Doan - Hoi
+  # 1. Quet bai dang tu cac Fanpage Facebook chinh thuc cua NEU, Doan - Hoi, LCD & CLB
   pages_scraper:
     enabled: true
     actor_id: "apify/facebook-posts-scraper"
-    results_limit_per_page: 8
+    results_limit_per_page: 6
     only_posts_newer_than: "2 days"
     pages:
       - name: "Đoàn Thanh niên Đại học Kinh tế Quốc dân"
@@ -28,17 +27,26 @@ apify:
       - name: "Phòng CTCT & QLSV - NEU"
         url: "https://www.facebook.com/PhongCTCTQLSVDHKTQD/"
         priority: high
-      # Ban hay them Fanpage Liên chi Đoàn Khoa/Viện hoặc CLB bạn quan tâm ở đây:
-      # - name: "Liên chi Đoàn Khoa CNTT - NEU"
-      #   url: "https://www.facebook.com/<slug-fanpage>/"
-      #   priority: high
+      - name: "Trung tâm Đổi mới sáng tạo & Hướng nghiệp NEU"
+        url: "https://www.facebook.com/cicn.neu/"
+        priority: high
+      - name: "Liên chi Đoàn Khoa Quản trị Kinh doanh - NEU"
+        url: "https://www.facebook.com/QTKD.NEU/"
+        priority: high
+      - name: "Đội SVTN Quản trị Kinh doanh STQ - NEU"
+        url: "https://www.facebook.com/STQ.NEU/"
+        priority: normal
+      - name: "CLB Sinh viên Nghiên cứu Khoa học YES - NEU"
+        url: "https://www.facebook.com/erc.yes.neu/"
+        priority: high
+      - name: "CLB Doanh Nhân Tương Lai CFE - NEU"
+        url: "https://www.facebook.com/CfeClbDoanhNhanTuongLai/"
+        priority: normal
 
-  # 2. Quet tim kiem bai viet Facebook theo tu khoa (san su kien tu moi CLB/LCD/Khoa)
+  # 2. Quet tim kiem bai viet Facebook theo tu khoa (san su kien tu tat ca CLB/LCD/Khoa)
   search_scraper:
     enabled: true
     actor_id: "apify/facebook-search-scraper"
-    # Che do payload: "apify_official" (cho apify/facebook-search-scraper)
-    # hoac "query_list" (cho cac actor cong dong dung truong `queries` / `maxItems`)
     input_mode: "apify_official"
     search_type: "posts"
     results_limit: 30
@@ -52,12 +60,9 @@ apify:
       - "talkshow NEU điểm đoàn"
       - "workshop NEU điểm đoàn"
       - "mở đơn đăng ký điểm đoàn NEU"
+      - "tuần lễ điểm đoàn NEU"
 
-# 3. Quet RSS & Website chinh thuc cua Doan Thanh nien & cac Khoa/Vien NEU
-# mode:
-#   - "auto": tu dong uu tien feed_url / phat hien RSS, neu khong co thi cao HTML
-#   - "rss" : chi doc RSS/Atom feed
-#   - "html": chi cao trang danh sach HTML
+# 3. Quet RSS & Website chinh thuc cua Doan Thanh nien, CLB & 30+ Khoa/Vien NEU
 web_sources:
   enabled: true
   max_workers: 8
@@ -66,7 +71,7 @@ web_sources:
   max_detail_fetches_per_run: 60
   verify_ssl: true
   sites:
-    # --- Kenh Doan - Hoi & Cap Dai hoc ---
+    # --- Kenh Doan - Hoi, Huong nghiep, CLB & Cap Dai hoc ---
     - name: "Đoàn Thanh niên NEU (Trang chủ)"
       url: "https://youth.neu.edu.vn/"
       mode: "html"
@@ -87,6 +92,14 @@ web_sources:
       priority: normal
     - name: "Phòng CTCT & QLSV NEU"
       url: "https://phongctctqlsv.neu.edu.vn/"
+      mode: "auto"
+      priority: high
+    - name: "Cổng Hướng nghiệp & Sự kiện Việc làm NEU"
+      url: "https://jobs.neu.edu.vn/"
+      mode: "auto"
+      priority: high
+    - name: "CLB Sinh viên NCKH YES-NEU"
+      url: "https://yesneu.com/"
       mode: "auto"
       priority: high
     - name: "Phòng Quản lý Khoa học NEU"
@@ -116,6 +129,10 @@ web_sources:
       url: "https://khoathongke.neu.edu.vn/"
       mode: "auto"
       priority: normal
+    - name: "Khoa Khoa học cơ sở (FSF NEU)"
+      url: "https://fsf.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
 
     # --- Truong Kinh doanh & Cac Vien lon ---
     - name: "Khoa Quản trị kinh doanh (FBM NEU)"
@@ -137,6 +154,7 @@ web_sources:
       url: "https://saa.neu.edu.vn/"
       mode: "auto"
       priority: normal
+      verify_ssl: false
     - name: "Viện Thương mại & Kinh tế Quốc tế (SITIE NEU)"
       url: "https://vienthuongmaikinhtequocte.neu.edu.vn/"
       mode: "auto"
@@ -199,11 +217,14 @@ web_sources:
       url: "https://ffl.neu.edu.vn/"
       mode: "auto"
       priority: normal
+    - name: "Khoa Lý luận chính trị NEU"
+      url: "https://khoalyluanchinhtri.neu.edu.vn/"
+      mode: "auto"
+      priority: normal
 
 # 4. Cau hinh bo loc so bo (truoc khi gui sang Gemini AI de tiet kiem quota)
 prefilter:
   enabled: true
-  # Cac tu khoa cho thay bai viet co kha nang la su kien / diem Doan
   positive_keywords:
     - "diem doan"
     - "diem hoat dong doan"
@@ -240,7 +261,6 @@ prefilter:
     - "giao luu"
     - "gala"
     - "chuoi su kien"
-  # Cac cum tu bao hieu bai viet chi la tin tong ket/qua khu hoac hanh chinh khong phai su kien mo don
   negative_title_prefixes:
     - "nhin lai"
     - "tong ket"

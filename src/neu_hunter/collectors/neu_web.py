@@ -23,8 +23,8 @@ logger = logging.getLogger(__name__)
 
 DEFAULT_HEADERS = {
     "User-Agent": (
-        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
-        "(KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 NEU-DiemDoan-Hunter/1.0"
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
     ),
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "vi-VN,vi;q=0.9,en-US;q=0.8,en;q=0.7",
@@ -77,14 +77,15 @@ class NeuWebCollector:
         self.config = config
         self._external_client = http_client
 
-    def _make_client(self) -> httpx.Client:
+    def _make_client(self, verify_ssl: bool | None = None) -> httpx.Client:
         if self._external_client is not None:
             return self._external_client
+        effective_ssl = self.config.verify_ssl if verify_ssl is None else verify_ssl
         return httpx.Client(
             headers=DEFAULT_HEADERS,
             timeout=httpx.Timeout(self.config.request_timeout_seconds, connect=10.0),
             follow_redirects=True,
-            verify=self.config.verify_ssl,
+            verify=effective_ssl,
         )
 
     def collect_all(
@@ -154,7 +155,7 @@ class NeuWebCollector:
         return unique_items, errors
 
     def _collect_single_site(self, site: WebSiteTarget) -> list[RawItem]:
-        client = self._make_client()
+        client = self._make_client(verify_ssl=site.verify_ssl)
         should_close = self._external_client is None
         try:
             if site.mode == "rss":
@@ -332,7 +333,13 @@ class NeuWebCollector:
 
     def _enrich_item_detail(self, item: RawItem) -> None:
         """Fetch an article page to populate full text, publish date, and embedded Form URLs."""
-        client = self._make_client()
+        item_host = urlparse(item.url).netloc.lower()
+        site_ssl: bool | None = None
+        for s in self.config.sites:
+            if urlparse(s.url).netloc.lower() == item_host and s.verify_ssl is not None:
+                site_ssl = s.verify_ssl
+                break
+        client = self._make_client(verify_ssl=site_ssl)
         should_close = self._external_client is None
         try:
             resp = client.get(item.url)
