@@ -150,24 +150,29 @@ class GeminiEventFilter:
         headers = {
             "Authorization": f"Bearer {self.github_token}",
             "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28",
             "Content-Type": "application/json",
         }
         payload = {
             "model": self.github_model,
             "temperature": 0.1,
-            "response_format": {"type": "json_object"},
             "messages": [
                 {"role": "system", "content": SYSTEM_INSTRUCTION + "\n" + GITHUB_MODELS_JSON_HINT},
                 {"role": "user", "content": prompt},
             ],
         }
-        client = self._http_client or httpx.Client(timeout=30.0)
+        client = self._http_client or httpx.Client(timeout=30.0, follow_redirects=True)
         should_close = self._http_client is None
         try:
             resp = client.post(GITHUB_MODELS_URL, json=payload, headers=headers)
-            resp.raise_for_status()
+            if resp.status_code >= 400:
+                raise RuntimeError(f"HTTP {resp.status_code}: {resp.text[:160]}")
             data = resp.json()
-            raw_json = data["choices"][0]["message"]["content"]
+            raw_json = (data["choices"][0]["message"]["content"] or "").strip()
+            if raw_json.startswith("```"):
+                raw_json = raw_json.strip("`")
+                if raw_json.lower().startswith("json"):
+                    raw_json = raw_json[4:].strip()
             return EventAnalysis.model_validate_json(raw_json)
         finally:
             if should_close:
@@ -176,7 +181,34 @@ class GeminiEventFilter:
     def analyze_heuristic(self, item: RawItem) -> tuple[EventAnalysis, str | None]:
         """Rule-based fallback when neither GEMINI_API_KEY nor GitHub Models is available."""
         combined = item.combined_text()
+        norm_title = strip_vietnamese_accents(item.title)
         norm = strip_vietnamese_accents(combined)
+
+        # Reject obvious past recaps, award announcements, and general admissions policy news
+        past_or_admin_markers = (
+            "recap",
+            "nhin lai",
+            "tong ket",
+            "be mac",
+            "vinh danh",
+            "trao giai",
+            "phuong an tuyen sinh",
+            "lich thi",
+            "tra bang",
+        )
+        has_open_title = any(k in norm_title for k in ("mo don", "dang ky", "tuan le diem doan"))
+        if not has_open_title and any(m in norm_title for m in past_or_admin_markers):
+            return (
+                EventAnalysis(
+                    is_neu_diem_doan_event=False,
+                    diem_doan_status="unlikely",
+                    confidence=0.9,
+                    event_title=(item.title or "")[:140],
+                    reason="Bài tổng kết/vinh danh/hành chính đã qua.",
+                ),
+                None,
+            )
+
         validated_reg_url = pick_best_registration_url(
             ai_url=None,
             candidate_links=item.extracted_links,
@@ -193,11 +225,11 @@ class GeminiEventFilter:
                 "tuan le diem doan",
             )
         )
-        has_open_reg = validated_reg_url is not None or any(
+        has_open_reg = validated_reg_url is not None and any(
             kw in norm
-            for kw in ("mo don", "dang ky tham gia", "dang ky tham du", "form dang ky", "link dang ky")
+            for kw in ("mo don", "dang ky tham gia", "dang ky tham du", "form dang ky", "link dang ky", "dong don")
         )
-        is_event = explicit_points or (
+        is_event = (explicit_points and has_open_reg) or (
             has_open_reg
             and any(
                 kw in norm
@@ -210,11 +242,13 @@ class GeminiEventFilter:
                     "hien mau",
                     "tinh nguyen",
                     "ngay hoi",
+                    "dai nhac hoi",
+                    "festival",
                 )
             )
         )
-        status = "confirmed" if explicit_points else ("likely" if is_event else "unlikely")
-        conf = 0.85 if explicit_points else (0.72 if is_event else 0.2)
+        status = "confirmed" if explicit_points and is_event else ("likely" if is_event else "unlikely")
+        conf = 0.88 if status == "confirmed" else (0.78 if is_event else 0.2)
         summary = truncate_text(item.content or item.title, max_chars=260)
         analysis = EventAnalysis(
             is_neu_diem_doan_event=is_event,
