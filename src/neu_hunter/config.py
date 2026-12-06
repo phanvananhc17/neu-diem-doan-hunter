@@ -92,6 +92,13 @@ class AppSettings(BaseSettings):
     gmail_app_password: str = ""
     gmail_recipients: str = ""
 
+    # Built-in GitHub Actions zero-secret fallbacks (automatically populated in Actions)
+    github_token: str = ""
+    github_repository: str = ""
+    github_repository_owner: str = ""
+    github_models_model: str = "openai/gpt-4o-mini"
+    enable_github_issue_fallback: bool = True
+
     min_confidence: float = Field(default=0.65, ge=0.0, le=1.0)
     include_likely_events: bool = True
     max_item_age_days: int = Field(default=14, ge=1, le=365)
@@ -99,6 +106,9 @@ class AppSettings(BaseSettings):
     config_path: str = "config/sources.yaml"
     state_path: str = "data/seen_events.json"
     log_level: str = "INFO"
+
+    def has_gmail_credentials(self) -> bool:
+        return bool(self.gmail_user.strip() and self.gmail_app_password.strip())
 
     def recipient_list(self) -> list[str]:
         """Parse comma-separated Gmail recipients, falling back to gmail_user."""

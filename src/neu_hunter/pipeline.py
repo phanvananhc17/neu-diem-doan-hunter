@@ -1,4 +1,4 @@
-"""End-to-end hunting pipeline: collect -> dedup -> prefilter -> Gemini AI -> notify -> persist."""
+"""End-to-end hunting pipeline: collect -> dedup -> prefilter -> AI -> notify -> persist."""
 
 from __future__ import annotations
 
@@ -12,15 +12,16 @@ from neu_hunter.collectors.neu_web import NeuWebCollector
 from neu_hunter.config import AppSettings, SourcesConfig
 from neu_hunter.filters.prefilter import EventPrefilter
 from neu_hunter.models import DiscoveredEvent, RawItem, RunStats
+from neu_hunter.notifier.github_issue_notifier import GitHubIssueNotifier
 from neu_hunter.notifier.gmail_notifier import GmailNotifier, render_html_email
-from neu_hunter.storage.state_store import SeenStateStore, make_event_fingerprint
+from neu_hunter.storage.state_store import SeenStateStore, make_event_fingerprint, make_item_url_key
 from neu_hunter.utils.text import now_vn
 
 logger = logging.getLogger(__name__)
 
 
 class DiemDoanHunterPipeline:
-    """Coordinates all collectors, filters, AI analysis, Gmail alerts, and deduplication state."""
+    """Coordinates all collectors, filters, AI analysis, Gmail/GitHub alerts, and deduplication state."""
 
     def __init__(
         self,
@@ -31,6 +32,7 @@ class DiemDoanHunterPipeline:
         ai_filter: GeminiEventFilter | None = None,
         state_store: SeenStateStore | None = None,
         notifier: GmailNotifier | None = None,
+        github_notifier: GitHubIssueNotifier | None = None,
     ) -> None:
         self.settings = settings
         self.sources = sources
@@ -46,15 +48,23 @@ class DiemDoanHunterPipeline:
             model=settings.gemini_model,
             min_confidence=settings.min_confidence,
             include_likely=settings.include_likely_events,
+            github_token=settings.github_token,
+            github_model=settings.github_models_model,
         )
         self.state_store = state_store or SeenStateStore(
             path=settings.state_path,
             retention_days=settings.state_retention_days,
         )
+        self._custom_notifier_provided = notifier is not None
         self.notifier = notifier or GmailNotifier(
             gmail_user=settings.gmail_user,
             gmail_app_password=settings.gmail_app_password,
             recipients=settings.recipient_list(),
+        )
+        self.github_notifier = github_notifier or GitHubIssueNotifier(
+            github_token=settings.github_token,
+            repository=settings.github_repository,
+            owner_login=settings.github_repository_owner,
         )
 
     def run(
@@ -127,9 +137,6 @@ class DiemDoanHunterPipeline:
                 stats.skipped_already_seen += 1
                 continue
 
-            # Deduplicate items appearing in both FB Page and FB Search in the same run
-            from neu_hunter.storage.state_store import make_item_url_key
-
             url_key = make_item_url_key(item)
             if url_key in batch_seen_urls:
                 stats.skipped_already_seen += 1
@@ -149,14 +156,14 @@ class DiemDoanHunterPipeline:
             candidates.append(item)
 
         logger.info(
-            "Sau lọc sơ bộ: %d ứng viên gửi tới Gemini AI (đã thấy=%d, quá cũ=%d, loại sơ bộ=%d)",
+            "Sau lọc sơ bộ: %d ứng viên gửi tới AI (đã thấy=%d, quá cũ=%d, loại sơ bộ=%d)",
             len(candidates),
             stats.skipped_already_seen,
             stats.skipped_too_old,
             stats.skipped_prefilter,
         )
 
-        # 4. Classify & extract structured info with Gemini AI
+        # 4. Classify & extract structured info with Gemini AI / GitHub Models
         discovered: list[DiscoveredEvent] = []
         accepted_items_to_mark: list[RawItem] = []
         batch_event_keys: set[str] = set()
@@ -166,15 +173,14 @@ class DiemDoanHunterPipeline:
             try:
                 analysis, validated_reg_url = self.ai_filter.analyze(item, reference_time=run_time)
             except Exception as exc:
-                msg = f"Lỗi Gemini phân tích '{item.title[:60]}' ({item.url}): {exc}"
+                msg = f"Lỗi AI phân tích '{item.title[:60]}' ({item.url}): {exc}"
                 logger.error(msg)
                 stats.errors.append(msg)
-                # Do NOT mark seen so next run can retry transient Gemini errors
                 continue
 
             if not self.ai_filter.should_notify(analysis):
                 logger.debug(
-                    "Gemini loại bỏ '%s' (status=%s, conf=%.2f, reason=%s)",
+                    "AI loại bỏ '%s' (status=%s, conf=%.2f, reason=%s)",
                     item.title[:60],
                     analysis.diem_doan_status,
                     analysis.confidence,
@@ -207,7 +213,6 @@ class DiemDoanHunterPipeline:
                 )
             )
 
-        # Sort discovered events: confirmed first -> has registration Form -> highest confidence
         discovered.sort(
             key=lambda e: (
                 0 if e.analysis.diem_doan_status == "confirmed" else 1,
@@ -216,26 +221,41 @@ class DiemDoanHunterPipeline:
             )
         )
 
-        # Optional HTML preview output
         if preview_html_path and discovered:
             out_path = Path(preview_html_path)
             out_path.parent.mkdir(parents=True, exist_ok=True)
             out_path.write_text(render_html_email(discovered, run_time=run_time), encoding="utf-8")
             logger.info("Đã lưu bản xem trước email HTML tại: %s", out_path)
 
-        # 5. Send Gmail alert (unless dry-run)
+        # 5. Send notification: Gmail SMTP primary, GitHub Issue (@owner -> GitHub email) zero-secret fallback
         notification_succeeded = True
         if discovered and not dry_run:
-            try:
-                self.notifier.send_events(discovered, run_time=run_time)
-                stats.notified_events = len(discovered)
-            except Exception as exc:
+            use_gmail = self._custom_notifier_provided or self.settings.has_gmail_credentials()
+            if use_gmail:
+                try:
+                    self.notifier.send_events(discovered, run_time=run_time)
+                    stats.notified_events = len(discovered)
+                except Exception as exc:
+                    notification_succeeded = False
+                    msg = f"Lỗi gửi Gmail thông báo: {exc}"
+                    logger.error(msg)
+                    stats.errors.append(msg)
+            elif self.settings.enable_github_issue_fallback and self.github_notifier.is_configured():
+                try:
+                    self.github_notifier.send_events(discovered, run_time=run_time)
+                    stats.notified_events = len(discovered)
+                except Exception as exc:
+                    notification_succeeded = False
+                    msg = f"Lỗi gửi thông báo qua GitHub Issue: {exc}"
+                    logger.error(msg)
+                    stats.errors.append(msg)
+            else:
                 notification_succeeded = False
-                msg = f"Lỗi gửi Gmail thông báo: {exc}"
-                logger.error(msg)
+                msg = "Chưa cấu hình Gmail hoặc GITHUB_TOKEN — tạm giữ sự kiện để gửi ở lượt sau."
+                logger.warning(msg)
                 stats.errors.append(msg)
 
-        # 6. Persist deduplication state (never mark accepted events as seen if Gmail sending failed)
+        # 6. Persist deduplication state (never mark accepted events as seen if notification failed)
         if not dry_run:
             for item, reason_status in rejected_to_mark:
                 self.state_store.mark_item_seen(item, status=reason_status, timestamp=run_time)

@@ -9,6 +9,7 @@ import time
 from pathlib import Path
 
 from neu_hunter.config import AppSettings, load_sources_config
+from neu_hunter.notifier.github_issue_notifier import GitHubIssueNotifier
 from neu_hunter.notifier.gmail_notifier import (
     GmailNotifier,
     build_sample_test_event,
@@ -24,7 +25,6 @@ def setup_logging(level: str = "INFO") -> None:
         format="%(asctime)s | %(levelname)-7s | %(name)s | %(message)s",
         datefmt="%Y-%m-%d %H:%M:%S",
     )
-    # Reduce noisy third-party loggers
     logging.getLogger("httpx").setLevel(logging.WARNING)
     logging.getLogger("httpcore").setLevel(logging.WARNING)
 
@@ -55,9 +55,9 @@ def cmd_run(args: argparse.Namespace) -> int:
     print(f"• Website / RSS NEU : {stats.web_fetched} bài")
     print(f"• Bỏ qua đã quét    : {stats.skipped_already_seen}")
     print(f"• Bỏ qua sơ bộ/cũ   : {stats.skipped_prefilter + stats.skipped_too_old}")
-    print(f"• Gửi Gemini AI     : {stats.sent_to_gemini}")
+    print(f"• Gửi tới AI        : {stats.sent_to_gemini}")
     print(f"• Sự kiện mới đạt   : {len(events)} (trùng sự kiện: {stats.deduped_events})")
-    print(f"• Đã gửi qua Gmail  : {stats.notified_events}")
+    print(f"• Đã gửi thông báo  : {stats.notified_events}")
     if stats.errors:
         print(f"• Cảnh báo / Lỗi    : {len(stats.errors)}")
         for err in stats.errors[:10]:
@@ -75,9 +75,8 @@ def cmd_run(args: argparse.Namespace) -> int:
     else:
         print("\nℹ️ Không phát hiện sự kiện Điểm Đoàn mới nào trong lượt quét này.")
 
-    # Fail exit code only if Gmail notification itself failed
-    gmail_failed = any("Lỗi gửi Gmail" in e for e in stats.errors)
-    return 1 if gmail_failed else 0
+    notif_failed = any("Lỗi gửi Gmail" in e or "Lỗi gửi thông báo qua GitHub" in e for e in stats.errors)
+    return 1 if notif_failed else 0
 
 
 def cmd_test_email(args: argparse.Namespace) -> int:
@@ -92,29 +91,60 @@ def cmd_test_email(args: argparse.Namespace) -> int:
         print(f"✅ Đã xuất file xem trước HTML tại: {out_path}")
         return 0
 
-    notifier = GmailNotifier(
-        gmail_user=settings.gmail_user,
-        gmail_app_password=settings.gmail_app_password,
-        recipients=settings.recipient_list(),
+    if settings.has_gmail_credentials():
+        notifier = GmailNotifier(
+            gmail_user=settings.gmail_user,
+            gmail_app_password=settings.gmail_app_password,
+            recipients=settings.recipient_list(),
+        )
+        notifier.send_events(sample, is_test=True)
+        print(f"✅ Đã gửi email kiểm thử qua Gmail SMTP tới: {', '.join(settings.recipient_list())}")
+        return 0
+
+    gh_notifier = GitHubIssueNotifier(
+        github_token=settings.github_token,
+        repository=settings.github_repository,
+        owner_login=settings.github_repository_owner,
     )
-    notifier.send_events(sample, is_test=True)
-    print(f"✅ Đã gửi email kiểm thử thành công tới: {', '.join(settings.recipient_list())}")
-    return 0
+    if gh_notifier.is_configured():
+        issue_url = gh_notifier.send_events(sample, is_test=True)
+        print(f"✅ Đã gửi thông báo kiểm thử Zero-Secret qua GitHub (gửi về email GitHub của bạn): {issue_url}")
+        return 0
+
+    raise RuntimeError("Cần cấu hình Gmail SMTP hoặc chạy trong GitHub Actions (có sẵn GITHUB_TOKEN).")
 
 
 def cmd_validate_config(args: argparse.Namespace) -> int:
     settings = AppSettings()
     config_path = args.config or settings.config_path
     sources = load_sources_config(config_path)
+
+    ai_mode = (
+        f"Google Gemini ({settings.gemini_model})"
+        if settings.gemini_api_key
+        else (
+            f"GitHub Models Zero-Secret ({settings.github_models_model})"
+            if settings.github_token
+            else "Bộ lọc quy tắc tự động"
+        )
+    )
+    notif_mode = (
+        f"Gmail SMTP ({', '.join(settings.recipient_list())})"
+        if settings.has_gmail_credentials()
+        else (
+            f"GitHub Email Notification -> @{settings.github_repository_owner or settings.github_repository}"
+            if (settings.github_token and settings.github_repository)
+            else "Chưa đặt (chỉ lưu local)"
+        )
+    )
+
     print(f"✅ File cấu hình hợp lệ: {config_path}")
     print(f"   - Facebook Fanpages : {len(sources.apify.pages_scraper.pages)}")
     print(f"   - Từ khóa FB Search : {len(sources.apify.search_scraper.keywords)}")
     print(f"   - Website / RSS NEU : {len(sources.web_sources.sites)}")
-    print(f"   - APIFY_API_TOKEN   : {'Đã cấu hình' if settings.apify_api_token else 'Chưa đặt'}")
-    print(f"   - GEMINI_API_KEY    : {'Đã cấu hình' if settings.gemini_api_key else 'Chưa đặt'}")
-    print(
-        f"   - GMAIL SMTP        : {'Đã cấu hình' if (settings.gmail_user and settings.gmail_app_password) else 'Chưa đặt'}"
-    )
+    print(f"   - Chế độ lọc AI     : {ai_mode}")
+    print(f"   - Kênh nhận thông báo: {notif_mode}")
+    print(f"   - APIFY_API_TOKEN   : {'Đã cấu hình' if settings.apify_api_token else 'Tạm bỏ qua (vẫn quét 34 trang NEU)'}")
     return 0
 
 
@@ -124,7 +154,11 @@ def cmd_daemon(args: argparse.Namespace) -> int:
     interval_minutes = args.interval_minutes
     interval_seconds = int(interval_minutes * 60)
     logger = logging.getLogger(__name__)
-    logger.info("Khởi chạy chế độ daemon — tự động săn sự kiện mỗi %.1f phút (%.2f giờ).", interval_minutes, interval_minutes / 60)
+    logger.info(
+        "Khởi chạy chế độ daemon — tự động săn sự kiện mỗi %.1f phút (%.2f giờ).",
+        interval_minutes,
+        interval_minutes / 60,
+    )
 
     while True:
         logger.info("Bắt đầu lượt quét lúc %s", now_vn().strftime("%Y-%m-%d %H:%M:%S GMT+7"))
@@ -146,24 +180,29 @@ def build_parser() -> argparse.ArgumentParser:
 
     sub = parser.add_subparsers(dest="command", required=True)
 
-    p_run = sub.add_parser("run", help="Chạy 1 lượt quét đầy đủ (Apify FB + Web/RSS NEU + Gemini + Gmail)")
-    p_run.add_argument("--dry-run", action="store_true", help="Chạy thử: không gửi Gmail, không ghi state")
+    p_run = sub.add_parser("run", help="Chạy 1 lượt quét đầy đủ")
+    p_run.add_argument("--dry-run", action="store_true", help="Chạy thử: không gửi thông báo, không ghi state")
     p_run.add_argument("--skip-facebook", action="store_true", help="Bỏ qua quét Facebook qua Apify")
     p_run.add_argument("--skip-web", action="store_true", help="Bỏ qua quét Website/RSS Khoa/Viện NEU")
     p_run.add_argument("--preview-html", help="Đường dẫn lưu bản xem trước email HTML")
     p_run.set_defaults(func=cmd_run)
 
-    p_test = sub.add_parser("test-email", help="Gửi email mẫu kiểm tra kết nối Gmail SMTP & nút Form")
-    p_test.add_argument("--preview-only", action="store_true", help="Chỉ xuất file HTML mẫu, không gửi Gmail")
+    p_test = sub.add_parser("test-email", help="Gửi thông báo mẫu kiểm tra Gmail / GitHub Email")
+    p_test.add_argument("--preview-only", action="store_true", help="Chỉ xuất file HTML mẫu, không gửi")
     p_test.add_argument("--preview-html", help="Đường dẫn lưu file HTML mẫu")
     p_test.set_defaults(func=cmd_test_email)
 
-    p_val = sub.add_parser("validate-config", help="Kiểm tra tính hợp lệ của config/sources.yaml và biến môi trường")
+    p_val = sub.add_parser("validate-config", help="Kiểm tra tính hợp lệ của config/sources.yaml và chế độ chạy")
     p_val.set_defaults(func=cmd_validate_config)
 
     p_daemon = sub.add_parser("daemon", help="Chạy lặp liên tục trên VPS/Docker (mặc định 210 phút = 3.5 tiếng)")
-    p_daemon.add_argument("--interval-minutes", type=float, default=210.0, help="Chu kỳ quét tính bằng phút (mặc định 210 = 3.5h)")
-    p_daemon.add_argument("--dry-run", action="store_true", help="Chạy thử không gửi Gmail")
+    p_daemon.add_argument(
+        "--interval-minutes",
+        type=float,
+        default=210.0,
+        help="Chu kỳ quét tính bằng phút (mặc định 210 = 3.5h)",
+    )
+    p_daemon.add_argument("--dry-run", action="store_true", help="Chạy thử không gửi thông báo")
     p_daemon.add_argument("--skip-facebook", action="store_true", help="Bỏ qua quét Facebook")
     p_daemon.add_argument("--skip-web", action="store_true", help="Bỏ qua quét Website/RSS")
     p_daemon.add_argument("--preview-html", help="Đường dẫn lưu bản xem trước email HTML")

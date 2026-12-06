@@ -9,11 +9,11 @@ on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: 'Chạy thử (không gửi Gmail, không lưu lịch sử state)'
+        description: 'Chạy thử (không gửi thông báo, không lưu lịch sử state)'
         type: boolean
         default: false
       test_email:
-        description: 'Chỉ gửi 1 email mẫu để kiểm tra cấu hình Gmail SMTP'
+        description: 'Chỉ gửi 1 thông báo mẫu để kiểm tra nhận mail'
         type: boolean
         default: false
       skip_facebook:
@@ -23,6 +23,8 @@ on:
 
 permissions:
   contents: write
+  issues: write
+  models: read
 
 concurrency:
   group: neu-diem-doan-hunter
@@ -55,14 +57,20 @@ jobs:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           GMAIL_RECIPIENTS: ${{ secrets.GMAIL_RECIPIENTS }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
         run: neu-hunter validate-config
 
-      - name: Send Test Email (if requested)
+      - name: Send Test Notification (if requested)
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.test_email == true }}
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           GMAIL_RECIPIENTS: ${{ secrets.GMAIL_RECIPIENTS }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
         run: neu-hunter test-email
 
       - name: Run NEU Diem Doan Hunter
@@ -74,6 +82,9 @@ jobs:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           GMAIL_RECIPIENTS: ${{ secrets.GMAIL_RECIPIENTS }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
           MIN_CONFIDENCE: ${{ vars.MIN_CONFIDENCE || '0.65' }}
           INCLUDE_LIKELY_EVENTS: ${{ vars.INCLUDE_LIKELY_EVENTS || 'true' }}
           MAX_ITEM_AGE_DAYS: ${{ vars.MAX_ITEM_AGE_DAYS || '14' }}

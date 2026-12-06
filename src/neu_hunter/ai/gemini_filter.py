@@ -1,4 +1,4 @@
-"""Gemini AI filter & structured extractor for NEU Diem Doan events."""
+"""Gemini AI filter (with built-in GitHub Models & heuristic fallbacks) for NEU Diem Doan events."""
 
 from __future__ import annotations
 
@@ -6,15 +6,18 @@ import logging
 from datetime import datetime
 from typing import Any
 
+import httpx
 from google import genai
 from google.genai import types
 from tenacity import retry, retry_if_exception_type, stop_after_attempt, wait_exponential
 
 from neu_hunter.models import EventAnalysis, RawItem
 from neu_hunter.utils.links import pick_best_registration_url, rank_registration_links
-from neu_hunter.utils.text import now_vn, truncate_text
+from neu_hunter.utils.text import now_vn, strip_vietnamese_accents, truncate_text
 
 logger = logging.getLogger(__name__)
+
+GITHUB_MODELS_URL = "https://models.github.ai/inference/chat/completions"
 
 SYSTEM_INSTRUCTION = """Bạn là trợ lý AI chuyên săn sự kiện cộng Điểm Đoàn / Điểm hoạt động Đoàn cho sinh viên Đại học Kinh tế Quốc dân (NEU - National Economics University).
 
@@ -36,9 +39,27 @@ Nhiệm vụ của bạn là đọc một bài đăng Facebook hoặc bài viế
    - registration_url: CHỈ chọn link Form đăng ký trực tiếp (Google Forms, Microsoft Forms, link rút gọn tới form đăng ký...) có thật trong nội dung bài viết hoặc danh sách link đính kèm. TUYỆT ĐỐI KHÔNG tự bịa URL. Nếu không có link form trực tiếp thì trả về null.
 """
 
+GITHUB_MODELS_JSON_HINT = """
+Trả về DUY NHẤT 1 JSON object hợp lệ với đúng các trường sau:
+{
+  "is_neu_diem_doan_event": boolean,
+  "diem_doan_status": "confirmed" | "likely" | "unlikely",
+  "confidence": float (0.0 -> 1.0),
+  "event_title": string,
+  "organizer": string,
+  "points_info": string | null,
+  "event_time": string | null,
+  "registration_deadline": string | null,
+  "location": string | null,
+  "registration_url": string | null,
+  "summary": string,
+  "reason": string
+}
+"""
+
 
 class GeminiEventFilter:
-    """Classifies candidate items and extracts structured NEU event fields using Google GenAI."""
+    """Classifies candidate items using Google Gemini, falling back to GitHub Models or heuristics."""
 
     def __init__(
         self,
@@ -46,13 +67,19 @@ class GeminiEventFilter:
         model: str = "gemini-2.5-flash",
         min_confidence: float = 0.65,
         include_likely: bool = True,
+        github_token: str = "",
+        github_model: str = "openai/gpt-4o-mini",
         client: Any | None = None,
+        http_client: httpx.Client | None = None,
     ) -> None:
         self.api_key = api_key.strip()
         self.model = model
         self.min_confidence = min_confidence
         self.include_likely = include_likely
+        self.github_token = github_token.strip()
+        self.github_model = github_model
         self._client = client
+        self._http_client = http_client
 
     def _get_client(self) -> Any:
         if self._client is None:
@@ -118,10 +145,36 @@ class GeminiEventFilter:
             raise ValueError("Gemini trả về phản hồi rỗng.")
         return EventAnalysis.model_validate_json(raw_text)
 
-    def analyze_heuristic(self, item: RawItem) -> tuple[EventAnalysis, str | None]:
-        """Rule-based fallback when GEMINI_API_KEY is not configured yet."""
-        from neu_hunter.utils.text import strip_vietnamese_accents
+    def _call_github_models(self, prompt: str) -> EventAnalysis:
+        """Zero-secret AI inference via GitHub Models using built-in GITHUB_TOKEN."""
+        headers = {
+            "Authorization": f"Bearer {self.github_token}",
+            "Accept": "application/vnd.github+json",
+            "Content-Type": "application/json",
+        }
+        payload = {
+            "model": self.github_model,
+            "temperature": 0.1,
+            "response_format": {"type": "json_object"},
+            "messages": [
+                {"role": "system", "content": SYSTEM_INSTRUCTION + "\n" + GITHUB_MODELS_JSON_HINT},
+                {"role": "user", "content": prompt},
+            ],
+        }
+        client = self._http_client or httpx.Client(timeout=30.0)
+        should_close = self._http_client is None
+        try:
+            resp = client.post(GITHUB_MODELS_URL, json=payload, headers=headers)
+            resp.raise_for_status()
+            data = resp.json()
+            raw_json = data["choices"][0]["message"]["content"]
+            return EventAnalysis.model_validate_json(raw_json)
+        finally:
+            if should_close:
+                client.close()
 
+    def analyze_heuristic(self, item: RawItem) -> tuple[EventAnalysis, str | None]:
+        """Rule-based fallback when neither GEMINI_API_KEY nor GitHub Models is available."""
         combined = item.combined_text()
         norm = strip_vietnamese_accents(combined)
         validated_reg_url = pick_best_registration_url(
@@ -132,16 +185,32 @@ class GeminiEventFilter:
         )
         explicit_points = any(
             kw in norm
-            for kw in ("diem doan", "diem hoat dong doan", "cong diem doan", "quy doi diem", "tuan le diem doan")
+            for kw in (
+                "diem doan",
+                "diem hoat dong doan",
+                "cong diem doan",
+                "quy doi diem",
+                "tuan le diem doan",
+            )
         )
         has_open_reg = validated_reg_url is not None or any(
-            kw in norm for kw in ("mo don", "dang ky tham gia", "dang ky tham du", "form dang ky", "link dang ky")
+            kw in norm
+            for kw in ("mo don", "dang ky tham gia", "dang ky tham du", "form dang ky", "link dang ky")
         )
         is_event = explicit_points or (
             has_open_reg
             and any(
                 kw in norm
-                for kw in ("hoi thao", "talkshow", "workshop", "toa dam", "cuoc thi", "hien mau", "tinh nguyen", "ngay hoi")
+                for kw in (
+                    "hoi thao",
+                    "talkshow",
+                    "workshop",
+                    "toa dam",
+                    "cuoc thi",
+                    "hien mau",
+                    "tinh nguyen",
+                    "ngay hoi",
+                )
             )
         )
         status = "confirmed" if explicit_points else ("likely" if is_event else "unlikely")
@@ -155,7 +224,7 @@ class GeminiEventFilter:
             organizer=item.author or item.source_name,
             registration_url=validated_reg_url,
             summary=summary,
-            reason="Phân tích tự động theo quy tắc từ khóa (chưa đặt GEMINI_API_KEY).",
+            reason="Phân tích tự động theo quy tắc từ khóa.",
         )
         return analysis, validated_reg_url
 
@@ -164,12 +233,19 @@ class GeminiEventFilter:
         item: RawItem,
         reference_time: datetime | None = None,
     ) -> tuple[EventAnalysis, str | None]:
-        """Analyze one RawItem and return (EventAnalysis, validated_registration_url)."""
-        if not self.api_key and self._client is None:
-            return self.analyze_heuristic(item)
-
+        """Analyze one RawItem via Gemini -> GitHub Models (zero-secret) -> Heuristic fallback."""
         prompt = self.build_prompt(item, reference_time=reference_time)
-        analysis = self._call_gemini(prompt)
+
+        if self.api_key or self._client is not None:
+            analysis = self._call_gemini(prompt)
+        elif self.github_token:
+            try:
+                analysis = self._call_github_models(prompt)
+            except Exception as exc:
+                logger.warning("GitHub Models không khả dụng (%s), chuyển sang bộ lọc quy tắc.", exc)
+                return self.analyze_heuristic(item)
+        else:
+            return self.analyze_heuristic(item)
 
         validated_reg_url = pick_best_registration_url(
             ai_url=analysis.registration_url,
@@ -177,7 +253,6 @@ class GeminiEventFilter:
             text=item.combined_text(),
             source_url=item.url,
         )
-        # Keep model field consistent with validated URL
         analysis.registration_url = validated_reg_url
         return analysis, validated_reg_url
 
