@@ -173,10 +173,12 @@ def _match_choice_question(
     # 4. Faculty / Institute dropdown or radio
     if any(k in norm_q for k in ("khoa", "vien", "nganh")) and profile.faculty.strip():
         target_fac = strip_vietnamese_accents(profile.faculty)
-        # Strip prefixes like "khoa ", "vien " for core matching
         core_fac = re.sub(r"^(khoa|vien|truong)\s+", "", target_fac).strip()
+        is_aep = any(tok in target_fac for tok in ("aep", "tien tien", "pohe", "dttt"))
         for orig, no in norm_opts:
-            if core_fac and (core_fac in no or no in target_fac):
+            if core_fac and (core_fac in no or (len(no) >= 4 and no in target_fac)):
+                return _wrap(orig)
+            if is_aep and any(tok in no for tok in ("aep", "tien tien", "pohe", "dttt")):
                 return _wrap(orig)
 
     # 5. Role / Attendance mode (prefer offline/audience)
