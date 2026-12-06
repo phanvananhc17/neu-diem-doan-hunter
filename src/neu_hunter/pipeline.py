@@ -17,6 +17,7 @@ from neu_hunter.models import DiscoveredEvent, RawItem, RunStats
 from neu_hunter.notifier.github_issue_notifier import GitHubIssueNotifier
 from neu_hunter.notifier.gmail_notifier import GmailNotifier, render_html_email
 from neu_hunter.storage.state_store import SeenStateStore, make_event_fingerprint, make_item_url_key
+from neu_hunter.utils.links import verify_live_form_url
 from neu_hunter.utils.text import now_vn
 
 logger = logging.getLogger(__name__)
@@ -203,6 +204,10 @@ class DiemDoanHunterPipeline:
                 continue
 
             stats.gemini_accepted += 1
+            if validated_reg_url and not dry_run:
+                validated_reg_url = verify_live_form_url(validated_reg_url)
+                analysis.registration_url = validated_reg_url
+
             event_key = make_event_fingerprint(
                 event_title=analysis.event_title,
                 registration_url=validated_reg_url,

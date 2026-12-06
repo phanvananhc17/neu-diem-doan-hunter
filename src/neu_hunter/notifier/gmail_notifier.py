@@ -323,7 +323,7 @@ def build_sample_test_event() -> DiscoveredEvent:
         content="Sự kiện mẫu kiểm thử hệ thống gửi email NEU Điểm Đoàn Hunter.",
         author="Đoàn Thanh niên NEU",
         published_at=now,
-        extracted_links=["https://docs.google.com/forms/d/e/1FAIpQLSe_NEU_TEST_FORM/viewform"],
+        extracted_links=["https://youth.neu.edu.vn/"],
         priority="high",
     )
     analysis = EventAnalysis(
@@ -336,7 +336,7 @@ def build_sample_test_event() -> DiscoveredEvent:
         event_time="18h00 Thứ Năm tuần này",
         registration_deadline="23h59 trước ngày diễn ra sự kiện",
         location="Hội trường A2, Đại học Kinh tế Quốc dân",
-        registration_url="https://docs.google.com/forms/d/e/1FAIpQLSe_NEU_TEST_FORM/viewform",
+        registration_url="https://youth.neu.edu.vn/",
         summary=(
             "Đây là sự kiện mẫu dùng để kiểm tra định dạng email HTML, kết nối Gmail App Password "
             "và nút mở Form đăng ký nhanh của bộ công cụ NEU Điểm Đoàn Hunter."

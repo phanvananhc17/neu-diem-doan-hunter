@@ -309,3 +309,41 @@ def pick_best_registration_url(
         if item.score >= 55:
             return item.url
     return None
+
+
+_DEAD_PAGE_MARKERS = (
+    "sorry, the file you have requested does not exist",
+    "make sure that you have the correct url and the file exists",
+    "tệp bạn yêu cầu không tồn tại",
+    "không tìm thấy trang",
+)
+
+
+def verify_live_form_url(url: str | None, timeout: float = 12.0) -> str | None:
+    """Return resolved live URL if reachable and not a deleted Google Drive/Form 404 page, else None."""
+    if not url or not is_safe_http_url(url):
+        return None
+
+    import httpx
+
+    try:
+        with httpx.Client(
+            follow_redirects=True,
+            timeout=httpx.Timeout(timeout, connect=6.0),
+            headers={
+                "User-Agent": (
+                    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                )
+            },
+        ) as client:
+            resp = client.get(url)
+            if resp.status_code in (404, 410):
+                return None
+            lower_snippet = resp.text[:12000].lower()
+            if any(marker in lower_snippet for marker in _DEAD_PAGE_MARKERS):
+                return None
+            return url
+    except Exception:
+        # Keep original URL on transient network hiccup rather than dropping valid forms offline
+        return url
