@@ -786,6 +786,13 @@
       "status": "prefilter_skipped",
       "title": "Kế hoạch nghiên cứu, xây dựng và phát triển các chương trình đào tạo liên thông các trình độ giáo dục đại học của Đại học Kinh tế Quốc dân"
     },
+    "https://neu.edu.vn/ke-hoach-tu-van-tuyen-sinh-dai-hoc-chinh-quy-nam-2027": {
+      "first_seen": "2026-12-07T15:40:26.862914+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Kế hoạch Tư vấn tuyển sinh đại học chính quy năm 2027"
+    },
     "https://neu.edu.vn/ket-thuc-vong-2-giai-bong-da-neu-league-2020": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Cổng thông tin NEU - Đoàn Hội",
@@ -1130,6 +1137,6 @@
       "title": "YESNEWS BÁO YESNEWS - SỐ 95. CHỦ ĐỀ: GAMIFICATION SỐ BÁO THÁNG 04 NĂM 2025 YES Club 07/06/2025"
     }
   },
-  "updated_at": "2026-12-07T11:47:16.805826+07:00",
+  "updated_at": "2026-12-07T15:40:26.862914+07:00",
   "version": 1
 }
