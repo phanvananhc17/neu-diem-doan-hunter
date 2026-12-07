@@ -730,6 +730,13 @@
       "status": "prefilter_skipped",
       "title": "Lịch tuần khoa từ 30/11 – 6/12/2026"
     },
+    "https://mfe.neu.edu.vn/lich-tuan-khoa-tu-7-12-13-12-2026": {
+      "first_seen": "2026-12-07T18:34:06.796868+07:00",
+      "source_name": "Khoa Toán kinh tế (MFE NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Lịch tuần khoa từ 7/12-13/12/2026"
+    },
     "https://mfe.neu.edu.vn/thong-bao-talkshow-shape-your-future-in-actuarial-science-16-11-2026": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Toán kinh tế (MFE NEU)",
@@ -1137,6 +1144,6 @@
       "title": "YESNEWS BÁO YESNEWS - SỐ 95. CHỦ ĐỀ: GAMIFICATION SỐ BÁO THÁNG 04 NĂM 2025 YES Club 07/06/2025"
     }
   },
-  "updated_at": "2026-12-07T15:40:26.862914+07:00",
+  "updated_at": "2026-12-07T18:34:06.796868+07:00",
   "version": 1
 }
