@@ -807,6 +807,34 @@
       "status": "prefilter_skipped",
       "title": "Kế hoạch Rà soát kết quả học tập, cảnh báo học tập, thôi học đối với sinh viên đại học chính quy năm 2027"
     },
+    "https://neu.edu.vn/ke-hoach-to-chuc-hoi-nghi-so-ket-cong-tac-dao-tao-quan-ly-dao-tao-hoc-ky-thu-nam-2026-va-trien-khai-ke-hoach-dao-tao-ky-xuan-nam-2027": {
+      "first_seen": "2026-12-08T18:28:22.217448+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Kế hoạch Tổ chức Hội nghị sơ kết công tác đào tạo, quản lý đào tạo học kỳ Thu năm 2026 và triển khai Kế hoạch đào tạo kỳ Xuân năm 2027"
+    },
+    "https://neu.edu.vn/ke-hoach-to-chuc-trao-doi-sinh-vien-nuoc-ngoai-tai-cac-chuong-trinh-dao-tao-bang-tieng-anh-ep-tai-dai-hoc-kinh-te-quoc-dan-nam-2027": {
+      "first_seen": "2026-12-08T18:28:22.217448+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Kế hoạch Tổ chức trao đổi sinh viên nước ngoài tại các chương trình đào tạo bằng tiếng Anh (EP) tại Đại học Kinh tế Quốc dân năm 2027"
+    },
+    "https://neu.edu.vn/ke-hoach-trien-khai-de-an-phat-trien-tieng-anh-tro-thanh-ngon-ngu-thu-hai-tai-dai-hoc-kinh-te-quoc-dan-nam-2027": {
+      "first_seen": "2026-12-08T18:28:22.217448+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Kế hoạch Triển khai Đề án Phát triển tiếng Anh trở thành ngôn ngữ thứ hai tại Đại học Kinh tế Quốc dân – Năm 2027"
+    },
+    "https://neu.edu.vn/ke-hoach-trien-khai-hoat-dong-truyen-thong-ve-cong-tac-quan-ly-dao-tao-va-cac-hoat-dong-dao-tao-tai-dai-hoc-kinh-te-quoc-dan-nam-2027": {
+      "first_seen": "2026-12-08T18:28:22.217448+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Kế hoạch Triển khai hoạt động truyền thông về công tác quản lý đào tạo và các hoạt động đào tạo tại Đại học Kinh tế Quốc dân năm 2027"
+    },
     "https://neu.edu.vn/ke-hoach-tu-van-tuyen-sinh-dai-hoc-chinh-quy-nam-2027": {
       "first_seen": "2026-12-07T15:40:26.862914+07:00",
       "source_name": "Cổng thông tin NEU - Tin tức chung",
@@ -1186,6 +1214,6 @@
       "title": "YESNEWS BÁO YESNEWS - SỐ 95. CHỦ ĐỀ: GAMIFICATION SỐ BÁO THÁNG 04 NĂM 2025 YES Club 07/06/2025"
     }
   },
-  "updated_at": "2026-12-08T15:28:49.958183+07:00",
+  "updated_at": "2026-12-08T18:28:22.217448+07:00",
   "version": 1
 }
