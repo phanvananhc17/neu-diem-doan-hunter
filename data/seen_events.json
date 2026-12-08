@@ -926,6 +926,13 @@
       "status": "ai_rejected",
       "title": "Thông tin báo chí về Hội thảo Khoa học Quốc tế lần thứ 9 “Các vấn đề đương đại trong Kinh tế, Quản trị và Kinh doanh” (Contemporary Issues in Economics, Managem"
     },
+    "https://neu.edu.vn/toa-dam-ket-noi-mang-luoi-chuyen-gia-nhan-su-va-nang-cao-kha-nang-co-viec-lam-cua-sinh-vien": {
+      "first_seen": "2026-12-08T15:28:49.958183+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Tọa đàm kết nối mạng lưới chuyên gia nhân sự và nâng cao khả năng có việc làm của sinh viên"
+    },
     "https://neu.edu.vn/truong-dai-hoc-kinh-te-quoc-dan-tham-gia-giai-thuong-sinh-vien-nghien-cuu-khoa-hoc-eureka-nam-2018": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Cổng thông tin NEU - Đoàn Hội",
@@ -1179,6 +1186,6 @@
       "title": "YESNEWS BÁO YESNEWS - SỐ 95. CHỦ ĐỀ: GAMIFICATION SỐ BÁO THÁNG 04 NĂM 2025 YES Club 07/06/2025"
     }
   },
-  "updated_at": "2026-12-08T11:35:55.367819+07:00",
+  "updated_at": "2026-12-08T15:28:49.958183+07:00",
   "version": 1
 }
