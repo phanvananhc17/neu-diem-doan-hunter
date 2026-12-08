@@ -541,6 +541,13 @@
       "status": "prefilter_skipped",
       "title": "Hội nghị hướng dẫn khoá luận"
     },
+    "https://fit.neu.edu.vn/facilities": {
+      "first_seen": "2026-12-08T11:35:55.367819+07:00",
+      "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Cơ sở vật chất Phòng thực hành hiện đại, được đầu tư nâng cấp thường xuyên, đáp ứng yêu cầu học tập."
+    },
     "https://fit.neu.edu.vn/lecturer": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
@@ -793,12 +800,33 @@
       "status": "prefilter_skipped",
       "title": "Kế hoạch nghiên cứu, xây dựng và phát triển các chương trình đào tạo liên thông các trình độ giáo dục đại học của Đại học Kinh tế Quốc dân"
     },
+    "https://neu.edu.vn/ke-hoach-ra-soat-ket-qua-hoc-tap-canh-bao-hoc-tap-thoi-hoc-doi-voi-sinh-vien-dai-hoc-chinh-quy-nam-2027": {
+      "first_seen": "2026-12-08T11:35:55.367819+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Kế hoạch Rà soát kết quả học tập, cảnh báo học tập, thôi học đối với sinh viên đại học chính quy năm 2027"
+    },
     "https://neu.edu.vn/ke-hoach-tu-van-tuyen-sinh-dai-hoc-chinh-quy-nam-2027": {
       "first_seen": "2026-12-07T15:40:26.862914+07:00",
       "source_name": "Cổng thông tin NEU - Tin tức chung",
       "source_type": "neu_rss",
       "status": "prefilter_skipped",
       "title": "Kế hoạch Tư vấn tuyển sinh đại học chính quy năm 2027"
+    },
+    "https://neu.edu.vn/ke-hoach-xet-cong-nhan-chuan-dau-ra-cong-nhan-ket-qua-hoc-tap-va-chuyen-doi-tin-chi-doi-voi-sinh-vien-dai-hoc-chinh-quy-nam-2027": {
+      "first_seen": "2026-12-08T11:35:55.367819+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Kế hoạch Xét công nhận chuẩn đầu ra, công nhận kết quả học tập và chuyển đổi tín chỉ đối với sinh viên đại học chính quy năm 2027"
+    },
+    "https://neu.edu.vn/ke-hoach-xet-cong-nhan-tot-nghiep-doi-voi-sinh-vien-chinh-quy-nam-2027": {
+      "first_seen": "2026-12-08T11:35:55.367819+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Kế hoạch Xét công nhận tốt nghiệp đối với sinh viên chính quy năm 2027"
     },
     "https://neu.edu.vn/ket-thuc-vong-2-giai-bong-da-neu-league-2020": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
@@ -820,6 +848,13 @@
       "source_type": "neu_rss",
       "status": "too_old",
       "title": "Lễ Kỷ niệm 90 năm ngày thành lập Công đoàn Việt Nam và 68 năm ngày thành lập Công đoàn Giáo dục Việt Nam"
+    },
+    "https://neu.edu.vn/le-tot-nghiep-iphdneu-khoa-1-va-imdneu-khoa-5-tu-giang-duong-den-nhung-hanh-trinh-vuon-xa": {
+      "first_seen": "2026-12-08T11:35:55.367819+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Lễ Tốt nghiệp iPhD@NEU khóa 1 và IMD@NEU khóa 5: Từ giảng đường đến những hành trình vươn xa"
     },
     "https://neu.edu.vn/le-trao-hoc-bong-chuong-trinh-con-duong-tro-thanh-nha-lanh-dao-chien-luoc-2018-va-phat-dong-chuong-trinh-2019": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
@@ -1144,6 +1179,6 @@
       "title": "YESNEWS BÁO YESNEWS - SỐ 95. CHỦ ĐỀ: GAMIFICATION SỐ BÁO THÁNG 04 NĂM 2025 YES Club 07/06/2025"
     }
   },
-  "updated_at": "2026-12-08T08:02:07.712625+07:00",
+  "updated_at": "2026-12-08T11:35:55.367819+07:00",
   "version": 1
 }
