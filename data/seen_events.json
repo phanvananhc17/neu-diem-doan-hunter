@@ -1752,6 +1752,13 @@
       "status": "too_old",
       "title": "Đoàn Thanh niên Trường Đại học Kinh tế Quốc dân tổ chức thành công Đại hội Đại biểu Đoàn TNCS Hồ Chí Minh lần thứ XXXV, nhiệm kỳ 2020-2022"
     },
+    "https://neu.edu.vn/gs-ts-to-trung-thanh-kinh-te-so-phai-tao-ra-dong-luc-tang-truong-moi": {
+      "first_seen": "2026-12-09T16:02:19.980292+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "GS.TS Tô Trung Thành: Kinh tế số phải tạo ra động lực tăng trưởng mới"
+    },
     "https://neu.edu.vn/hoi-thao-quoc-te-ciemb-2026-gan-ket-nghien-cuu-hoc-thuat-voi-hoach-dinh-chinh-sach-kinh-te": {
       "first_seen": "2026-12-06T09:40:16.779470+07:00",
       "source_name": "Cổng thông tin NEU - Tin tức chung",
@@ -1786,6 +1793,13 @@
       "source_type": "neu_rss",
       "status": "prefilter_skipped",
       "title": "Kế hoạch Tổ chức Hội nghị sơ kết công tác đào tạo, quản lý đào tạo học kỳ Thu năm 2026 và triển khai Kế hoạch đào tạo kỳ Xuân năm 2027"
+    },
+    "https://neu.edu.vn/ke-hoach-to-chuc-toa-dam-ket-noi-va-thuc-day-hop-tac-trao-doi-sinh-vien-giua-cac-truong-dai-hoc-khoi-kinh-te": {
+      "first_seen": "2026-12-09T16:02:19.980292+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Kế hoạch tổ chức tọa đàm :” Kết nối và thúc đẩy hợp tác trao đổi sinh viên giữa các trường Đại học khối Kinh tế”"
     },
     "https://neu.edu.vn/ke-hoach-to-chuc-trao-doi-sinh-vien-nuoc-ngoai-tai-cac-chuong-trinh-dao-tao-bang-tieng-anh-ep-tai-dai-hoc-kinh-te-quoc-dan-nam-2027": {
       "first_seen": "2026-12-08T18:28:22.217448+07:00",
@@ -2467,6 +2481,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-09T12:00:55.684170+07:00",
+  "updated_at": "2026-12-09T16:02:19.980292+07:00",
   "version": 1
 }
