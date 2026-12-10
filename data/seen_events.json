@@ -1885,6 +1885,13 @@
       "status": "too_old",
       "title": "Lễ trao học bổng KEB HANA 2018 cho sinh viên Viện Ngân hàng – Tài chính"
     },
+    "https://neu.edu.vn/neu-strengthens-education-and-research-cooperation-with-cuhk-and-eduhk": {
+      "first_seen": "2026-12-10T12:17:30.378070+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "NEU Strengthens Education and Research Cooperation with CUHK and EdUHK"
+    },
     "https://neu.edu.vn/ngan-hang-shb-tiep-tuc-ban-giao-o-to-cho-dai-hoc-kinh-te-quoc-dan": {
       "first_seen": "2026-12-06T09:40:16.779470+07:00",
       "source_name": "Cổng thông tin NEU - Tin tức chung",
@@ -1912,6 +1919,13 @@
       "source_type": "neu_rss",
       "status": "too_old",
       "title": "Sôi động chung kết Cuộc thi Khởi nghiệp Sinh viên Kinh tế Quốc dân – NEUrON 2018"
+    },
+    "https://neu.edu.vn/thong-bao-v-v-canh-bao-tinh-trang-gia-mao-thong-tin-dai-hoc-kinh-te-quoc-dan-trong-cong-tac-tuyen-dung-vien-chuc-va-nguoi-lao-dong-nam-2026": {
+      "first_seen": "2026-12-10T12:17:30.378070+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Thông báo v/v cảnh báo tình trạng giả mạo thông tin Đại học Kinh tế Quốc dân trong công tác tuyển dụng viên chức và người lao động năm 2026"
     },
     "https://neu.edu.vn/thong-bao-v-v-to-chuc-thuc-tap-phuong-an-phong-chay-chua-chay-va-cuu-nan-cuu-ho-nam-2026": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
@@ -2481,6 +2495,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-10T08:27:39.405279+07:00",
+  "updated_at": "2026-12-10T12:17:30.378070+07:00",
   "version": 1
 }
