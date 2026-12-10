@@ -744,6 +744,13 @@
       "status": "too_old",
       "title": "IMP mùa Thu 2026 – Khám phá công nghệ, tìm hiểu tư duy đổi mới tại Panasonic Vietnam"
     },
+    "https://isme.neu.edu.vn/khai-mac-giai-bong-da-isme-cup-2026-khoi-dong-mua-giai-moi-voi-12-doi-tranh-tai": {
+      "first_seen": "2026-12-10T16:08:34.565533+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Khai mạc Giải bóng đá ISME Cup 2026: Khởi động mùa giải mới với 12 đội tranh tài"
+    },
     "https://isme.neu.edu.vn/le-tong-ket-va-trao-hoc-bong-chuong-trinh-cn-khoi-nghiep-phat-trien-kinh-doanh-nam-hoc-2025-2026": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
@@ -813,6 +820,13 @@
       "source_type": "neu_web",
       "status": "ai_rejected",
       "title": "Những con số ấn tượng của Cổng thông tin Việc làm năm 2025"
+    },
+    "https://jobs.neu.edu.vn/posts/toa-dam-ket-noi-mang-luoi-chuyen-gia-nhan-su-va-nang-cao-kha-nang-co-viec-lam-cua-sinh-vien-202612081736": {
+      "first_seen": "2026-12-10T16:08:34.565533+07:00",
+      "source_name": "Cổng Hướng nghiệp & Sự kiện Việc làm NEU",
+      "source_type": "neu_web",
+      "status": "ai_rejected",
+      "title": "Tọa đàm kết nối mạng lưới chuyên gia nhân sự và nâng cao khả năng có việc làm của sinh viên"
     },
     "https://jobs.neu.edu.vn/posts/tuan-nghe-nghiep-va-viec-lam-2026-202603181324": {
       "first_seen": "2026-12-06T09:40:16.779470+07:00",
@@ -1731,6 +1745,13 @@
       "status": "ai_rejected",
       "title": "Tọa đàm: Shape Your Future in Actuarial Science (16.11.2026)"
     },
+    "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-thuc-day-hop-tac-dao-tao-nghien-cuu-voi-dai-hoc-trung-van-hong-kong-va-dai-hoc-giao-duc-hong-kong": {
+      "first_seen": "2026-12-10T16:08:34.565533+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Đại học Kinh tế Quốc dân thúc đẩy hợp tác đào tạo, nghiên cứu với Đại học Trung văn Hồng Kông và Đại học Giáo dục Hồng Kông"
+    },
     "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-to-chuc-hoi-nghi-cong-gioi-nam-2026-ket-noi-doanh-nghiep-to-chuc-dong-kien-tao-tri-thuc": {
       "first_seen": "2026-12-05T21:45:47.213953+07:00",
       "source_name": "Cổng thông tin NEU - Tin tức chung",
@@ -2495,6 +2516,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-10T12:17:30.378070+07:00",
+  "updated_at": "2026-12-10T16:08:34.565533+07:00",
   "version": 1
 }
