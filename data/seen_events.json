@@ -807,6 +807,13 @@
       "status": "prefilter_skipped",
       "title": "Thông báo tuyển Mentor cho BootCamp 12/2026"
     },
+    "https://isme.neu.edu.vn/tong-ket-hanh-trinh-5-du-an-quoc-te-tai-viet-nam-giua-sinh-vien-isme-va-hoc-vien-executive-mba-dh-boise-state": {
+      "first_seen": "2026-12-11T12:10:59.582171+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Tổng kết hành trình 5 dự án quốc tế tại Việt Nam giữa sinh viên ISME và học viên Executive MBA, ĐH Boise State"
+    },
     "https://jobs.neu.edu.vn/posts/mot-so-kinh-nghiem-danh-cho-nguoi-moi-di-lam-202511211031": {
       "first_seen": "2026-12-06T09:40:16.779470+07:00",
       "source_name": "Cổng Hướng nghiệp & Sự kiện Việc làm NEU",
@@ -1668,6 +1675,13 @@
       "status": "prefilter_skipped",
       "title": "Ngành Quản lý công - Mã tuyển sinh: 7340403"
     },
+    "https://mfe.neu.edu.vn/bao-ve-khoa-luan-tot-nghiep-k65-dot-1-10-12-2026": {
+      "first_seen": "2026-12-11T12:10:59.582171+07:00",
+      "source_name": "Khoa Toán kinh tế (MFE NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Bảo vệ Khóa luận tốt nghiệp K65 – đợt 1 (10.12.2026)"
+    },
     "https://mfe.neu.edu.vn/conference-annoucement-the-rise-of-ai-agents-redefining-enterprise-autonomy-in-2026": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Toán kinh tế (MFE NEU)",
@@ -2516,6 +2530,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-11T08:23:04.047435+07:00",
+  "updated_at": "2026-12-11T12:10:59.582171+07:00",
   "version": 1
 }
