@@ -695,6 +695,27 @@
       "status": "prefilter_skipped",
       "title": "Đội ngũ giảng viên Giảng viên giàu kinh nghiệm, được đào tạo bài bản tại các trường danh tiếng trên thế giới."
     },
+    "https://fit.neu.edu.vn/major/cong-nghe-thong-tin-7480201": {
+      "first_seen": "2026-12-12T11:57:47.308069+07:00",
+      "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Công nghệ thông tin"
+    },
+    "https://fit.neu.edu.vn/major/khoa-hoc-may-tinh-7480101": {
+      "first_seen": "2026-12-12T11:57:47.308069+07:00",
+      "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Khoa học máy tính"
+    },
+    "https://fit.neu.edu.vn/major/ky-thuat-phan-mem-EP17": {
+      "first_seen": "2026-12-12T11:57:47.308069+07:00",
+      "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Kỹ thuật phần mềm"
+    },
     "https://fit.neu.edu.vn/post/so-tay-sinh-vien": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
@@ -1766,6 +1787,13 @@
       "status": "ai_rejected",
       "title": "Đại học Kinh tế Quốc dân thúc đẩy hợp tác đào tạo, nghiên cứu với Đại học Trung văn Hồng Kông và Đại học Giáo dục Hồng Kông"
     },
+    "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-thuc-day-hop-tac-nghien-cuu-va-ket-noi-hoc-thuat-tai-nam-phi": {
+      "first_seen": "2026-12-12T11:57:47.308069+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Đại học Kinh tế Quốc dân thúc đẩy hợp tác nghiên cứu và kết nối học thuật tại Nam Phi"
+    },
     "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-to-chuc-hoi-nghi-cong-gioi-nam-2026-ket-noi-doanh-nghiep-to-chuc-dong-kien-tao-tri-thuc": {
       "first_seen": "2026-12-05T21:45:47.213953+07:00",
       "source_name": "Cổng thông tin NEU - Tin tức chung",
@@ -2530,6 +2558,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-12T08:20:50.856644+07:00",
+  "updated_at": "2026-12-12T11:57:47.308069+07:00",
   "version": 1
 }
