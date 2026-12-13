@@ -541,6 +541,13 @@
       "status": "too_old",
       "title": "FIRST MEETING K68 – Điểm khởi đầu hành trình đại học tại Khoa Khoa học Dữ liệu và Trí tuệ Nhân tạo"
     },
+    "https://fda.neu.edu.vn/gs-brigitte-jaumard-dai-hoc-concordia-canada-tham-gia-seminar-ve-toi-uu-hoa-va-hoc-may-tai-neu": {
+      "first_seen": "2026-12-13T18:45:04.719203+07:00",
+      "source_name": "Khoa Khoa học dữ liệu & AI (FDA NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "GS. Brigitte Jaumard (Đại học Concordia, Canada) tham gia seminar về tối ưu hóa và học máy tại NEU"
+    },
     "https://fda.neu.edu.vn/khoa-fda-tap-huan-ung-dung-tri-tue-nhan-tao-trong-giang-day-tai-truong-thpt-bac-dong-quan": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Khoa học dữ liệu & AI (FDA NEU)",
@@ -1738,6 +1745,13 @@
       "status": "too_old",
       "title": "Lễ Kỷ niệm 70 năm Đại học Kinh tế Quốc dân (11.11.2026)"
     },
+    "https://mfe.neu.edu.vn/lich-tuan-khoa-tu-14-12-20-12-2026": {
+      "first_seen": "2026-12-13T18:45:04.719203+07:00",
+      "source_name": "Khoa Toán kinh tế (MFE NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Lịch tuần khoa từ 14/12-20/12/2026"
+    },
     "https://mfe.neu.edu.vn/lich-tuan-khoa-tu-16-11-22-11-2026": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Toán kinh tế (MFE NEU)",
@@ -2558,6 +2572,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-13T15:57:01.729742+07:00",
+  "updated_at": "2026-12-13T18:45:04.719203+07:00",
   "version": 1
 }
