@@ -282,6 +282,76 @@
       "status": "too_old",
       "title": "TỪ GIẢNG ĐƯỜNG ĐẾN NHÀ MÁY NUTRICARE:SINH VIÊN BSNEU TRẢI NGHIỆM THỰC TIỄN QUẢN TRỊ DOANH NGHIỆP"
     },
+    "https://dulichkhachsan.neu.edu.vn/che-do-chinh-sach": {
+      "first_seen": "2026-12-14T12:21:17.780717+07:00",
+      "source_name": "Khoa Du lịch & Khách sạn NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "che do chinh sach"
+    },
+    "https://dulichkhachsan.neu.edu.vn/cong-van-so-2529-dhktqd-qldt-ve-viec-phoi-hop-trong-cong-tac-xay-dung-thoi-khoa-bieu-va-quan-ly-su-dung-giang-duong": {
+      "first_seen": "2026-12-14T12:21:17.780717+07:00",
+      "source_name": "Khoa Du lịch & Khách sạn NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Công văn số 2529/ĐHKTQD-QLDT về việc phối hợp trong công tác xây dựng thời khóa biểu và quản lý sử dụng giảng đường"
+    },
+    "https://dulichkhachsan.neu.edu.vn/khai-mac-chuong-trinh-overseas-immersion-program-lan-thu-9-hop-tac-giua-dai-hoc-kinh-te-quoc-dan-va-ngee-ann-polytechnic-singapore-dau-moc-hop-tac-ben-vung-va-phat-trien": {
+      "first_seen": "2026-12-14T12:21:17.780717+07:00",
+      "source_name": "Khoa Du lịch & Khách sạn NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Khai mạc chương trình Overseas Immersion Program lần thứ 9 hợp tác giữa Đại học Kinh tế Quốc dân và Ngee Ann Polytechnic, Singapore: Dấu mốc hợp tác bền vững và"
+    },
+    "https://dulichkhachsan.neu.edu.vn/tap-huan": {
+      "first_seen": "2026-12-14T12:21:17.780717+07:00",
+      "source_name": "Khoa Du lịch & Khách sạn NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Tập huấn"
+    },
+    "https://dulichkhachsan.neu.edu.vn/tap-huan-web-cap-2-demo-ndt": {
+      "first_seen": "2026-12-14T12:21:17.780717+07:00",
+      "source_name": "Khoa Du lịch & Khách sạn NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Tập huấn web cấp 2 – demo – ndt"
+    },
+    "https://dulichkhachsan.neu.edu.vn/tap-huan-web-cap-2-ngay-5-11-2025": {
+      "first_seen": "2026-12-14T12:21:17.780717+07:00",
+      "source_name": "Khoa Du lịch & Khách sạn NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Tập huấn Web cấp 2 ngày 5/11/2025"
+    },
+    "https://dulichkhachsan.neu.edu.vn/tap-huan-web-cap-2-ngay-5-11-3": {
+      "first_seen": "2026-12-14T12:21:17.780717+07:00",
+      "source_name": "Khoa Du lịch & Khách sạn NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Tập huấn web cấp 2 ngày 5-11"
+    },
+    "https://dulichkhachsan.neu.edu.vn/thong-bao": {
+      "first_seen": "2026-12-14T12:21:17.780717+07:00",
+      "source_name": "Khoa Du lịch & Khách sạn NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Thông báo"
+    },
+    "https://dulichkhachsan.neu.edu.vn/tri-an-ban-chap-hanh-lien-chi-doan-khoa-khoa-hoc-quan-ly-nhiem-ky-2023-2025": {
+      "first_seen": "2026-12-14T12:21:17.780717+07:00",
+      "source_name": "Khoa Du lịch & Khách sạn NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "TRI ÂN BAN CHẤP HÀNH LIÊN CHI ĐOÀN KHOA KHOA HỌC QUẢN LÝ NHIỆM KỲ 2023 – 2025"
+    },
+    "https://dulichkhachsan.neu.edu.vn/ung-pho-bien-doi-khi-hau-can-hanh-dong-som-va-co-he-thong": {
+      "first_seen": "2026-12-14T12:21:17.780717+07:00",
+      "source_name": "Khoa Du lịch & Khách sạn NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Ứng phó biến đổi khí hậu: Cần hành động sớm và có hệ thống"
+    },
     "https://dulichkhachsan.neu.edu.vn/vi/du-lich-thong-minh/du-lich-quoc-te-phuc-hoi-manh-me-nam-2025-va-du-bao-nam-2026": {
       "first_seen": "2026-12-09T08:11:50.632539+07:00",
       "source_name": "Khoa Du lịch & Khách sạn NEU",
@@ -820,6 +890,13 @@
       "source_type": "neu_rss",
       "status": "ai_rejected",
       "title": "Sinh viên IBD trải nghiệm thực tế tại Khách sạn 5 sao Meliá Hanoi"
+    },
+    "https://isme.neu.edu.vn/sinh-vien-isme-dong-hanh-cung-5-du-an-kinh-doanh-quoc-te-voi-hoc-vien-executive-mba-dh-boise-state": {
+      "first_seen": "2026-12-14T12:21:17.780717+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Sinh viên ISME đồng hành cùng 5 dự án kinh doanh quốc tế với học viên Executive MBA, ĐH Boise State"
     },
     "https://isme.neu.edu.vn/thong-bao-to-chuc-tuan-le-trai-nghiem-quan-truong-2026-cho-sinh-vien-ibdneu-2": {
       "first_seen": "2026-12-06T09:40:16.779470+07:00",
@@ -2572,6 +2649,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-14T08:24:53.772978+07:00",
+  "updated_at": "2026-12-14T12:21:17.780717+07:00",
   "version": 1
 }
