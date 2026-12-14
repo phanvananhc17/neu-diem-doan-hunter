@@ -1,4 +1,4 @@
-"""Gmail IMAP confirmation watcher & automatic Google Calendar (.ics + Calendar Invite) sync."""
+"""Gmail IMAP confirmation watcher & Zero-Password Google Calendar (.ics + 1-click link) sync."""
 
 from __future__ import annotations
 
@@ -8,13 +8,14 @@ import imaplib
 import logging
 import re
 import smtplib
-from datetime import datetime, timedelta
+from datetime import UTC, datetime, timedelta
 from email.header import Header, decode_header
 from email.mime.base import MIMEBase
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlencode
 
 from neu_hunter.utils.text import VN_TZ, now_vn, strip_vietnamese_accents
 
@@ -87,7 +88,7 @@ def parse_event_datetime_window(
     fallback_time_str: str | None = None,
     reference_year: int | None = None,
 ) -> tuple[datetime, datetime] | None:
-    """Extract event (start_dt, end_dt) in GMT+7 from confirmation mail or stored event_time."""
+    """Extract event (start_dt, end_dt) in GMT+7 from confirmation mail, summary, or event_time."""
     combined = f"{text}\n{fallback_time_str or ''}"
     norm = strip_vietnamese_accents(combined)
     year = reference_year or now_vn().year
@@ -122,6 +123,28 @@ def parse_event_datetime_window(
     return start_dt, end_dt
 
 
+def build_google_calendar_quick_url(
+    title: str,
+    start_dt: datetime,
+    end_dt: datetime,
+    location: str = "",
+    details: str = "",
+) -> str:
+    """Build a zero-password 1-click Google Calendar event template URL."""
+    dates_param = (
+        f"{start_dt.astimezone(UTC).strftime('%Y%m%dT%H%M%SZ')}/"
+        f"{end_dt.astimezone(UTC).strftime('%Y%m%dT%H%M%SZ')}"
+    )
+    params = {
+        "action": "TEMPLATE",
+        "text": f"[Điểm Đoàn NEU] {title}",
+        "dates": dates_param,
+        "location": location or "Đại học Kinh tế Quốc dân (NEU)",
+        "details": details[:600],
+    }
+    return f"https://calendar.google.com/calendar/render?{urlencode(params)}"
+
+
 def _escape_ics_text(value: str) -> str:
     return (
         value.replace("\\", "\\\\")
@@ -143,8 +166,6 @@ def build_ics_event_block(
     attendee_email: str = "",
 ) -> str:
     """Build a single VEVENT block with 2-hour and 30-minute VALARM reminders."""
-    from datetime import UTC
-
     dtstamp = now_vn().astimezone(UTC).strftime("%Y%m%dT%H%M%SZ")
     dtstart = start_dt.astimezone(UTC).strftime("%Y%m%dT%H%M%SZ")
     dtend = end_dt.astimezone(UTC).strftime("%Y%m%dT%H%M%SZ")
@@ -166,7 +187,6 @@ def build_ics_event_block(
         lines.append(
             f"ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;CN={attendee_email}:mailto:{attendee_email}"
         )
-    # 2-hour & 30-minute popup alarms
     for mins in (120, 30):
         lines.extend(
             [
@@ -189,11 +209,10 @@ def build_full_ics_calendar(vevent_blocks: list[str], method: str = "PUBLISH") -
         "PRODID:-//NEU Diem Doan Hunter//Confirmed Events//VI",
         "CALSCALE:GREGORIAN",
         f"METHOD:{method}",
-        "X-WR-CALNAME:Sự Kiện Điểm Đoàn NEU (Đã Xác Nhận)",
+        "X-WR-CALNAME:Sự Kiện Điểm Đoàn NEU (Đã Đăng Ký)",
         "X-WR-TIMEZONE:Asia/Ho_Chi_Minh",
     ]
-    body = "\r\n".join(header + vevent_blocks + ["END:VCALENDAR", ""])
-    return body
+    return "\r\n".join(header + vevent_blocks + ["END:VCALENDAR", ""])
 
 
 def does_email_confirm_event(
@@ -240,7 +259,7 @@ def does_email_confirm_event(
 
 
 class GmailCalendarConfirmationSync:
-    """Checks Gmail Inbox for confirmation emails of registered NEU events and adds them to Google Calendar."""
+    """Syncs confirmed NEU events to Google Calendar (IMAP mode with password, or Zero-Password .ics feed mode)."""
 
     def __init__(
         self,
@@ -291,11 +310,32 @@ class GmailCalendarConfirmationSync:
         return messages
 
     def sync_confirmed_events(self, seen_events: dict[str, dict[str, Any]]) -> int:
-        """Scan Gmail for confirmation mails matching registered events and push to Google Calendar."""
-        self._write_published_ics(seen_events)
-        if not self.is_configured():
-            return 0
+        """Sync confirmed events to Google Calendar (IMAP mail verification if password set, else Zero-Password form-confirmed mode)."""
+        newly_synced = 0
 
+        if not self.is_configured():
+            # ZERO-PASSWORD MODE: Auto-sync events where Google Forms confirmed submission ("registered")
+            for _key, meta in seen_events.items():
+                if meta.get("calendar_synced") or meta.get("auto_reg_status") != "registered":
+                    continue
+                window = parse_event_datetime_window(
+                    str(meta.get("summary") or ""),
+                    fallback_time_str=meta.get("event_time"),
+                )
+                if not window:
+                    continue
+                start_dt, end_dt = window
+                meta["calendar_synced"] = True
+                meta["calendar_synced_at"] = now_vn().isoformat()
+                meta["confirmed_start"] = start_dt.isoformat()
+                meta["confirmed_end"] = end_dt.isoformat()
+                meta["confirmed_location"] = str(meta.get("location") or "Đại học Kinh tế Quốc dân (NEU)")
+                newly_synced += 1
+
+            self._write_published_ics(seen_events)
+            return newly_synced
+
+        # IMAP MODE: Verify incoming confirmation email in Gmail Inbox before syncing
         pending_keys = [
             k
             for k, meta in seen_events.items()
@@ -304,15 +344,16 @@ class GmailCalendarConfirmationSync:
             and meta.get("event_title")
         ]
         if not pending_keys:
+            self._write_published_ics(seen_events)
             return 0
 
         try:
             inbox_msgs = self.fetch_recent_inbox_messages()
         except Exception as exc:
             logger.warning("Không thể đọc hộp thư Gmail IMAP để kiểm tra mail xác nhận: %s", exc)
+            self._write_published_ics(seen_events)
             return 0
 
-        newly_synced = 0
         for key in pending_keys:
             meta = seen_events[key]
             title = str(meta.get("event_title") or "").strip()
@@ -358,8 +399,7 @@ class GmailCalendarConfirmationSync:
             newly_synced += 1
             logger.info("Đã tự động thêm sự kiện đã xác nhận vào Google Calendar: %s", title)
 
-        if newly_synced:
-            self._write_published_ics(seen_events)
+        self._write_published_ics(seen_events)
         return newly_synced
 
     def _send_calendar_invite_email(

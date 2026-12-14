@@ -3,6 +3,6 @@ VERSION:2.0
 PRODID:-//NEU Diem Doan Hunter//Confirmed Events//VI
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Sự Kiện Điểm Đoàn NEU (Đã Xác Nhận)
+X-WR-CALNAME:Sự Kiện Điểm Đoàn NEU (Đã Đăng Ký)
 X-WR-TIMEZONE:Asia/Ho_Chi_Minh
 END:VCALENDAR

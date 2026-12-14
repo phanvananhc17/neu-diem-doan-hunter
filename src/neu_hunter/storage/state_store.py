@@ -107,6 +107,7 @@ class SeenStateStore:
             "auto_reg_status": event.auto_reg_status,
             "event_time": event.analysis.event_time,
             "location": event.analysis.location,
+            "summary": event.analysis.summary,
         }
 
     def prune(self, reference_time: datetime | None = None) -> int:

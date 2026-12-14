@@ -88,6 +88,25 @@ def render_github_issue_markdown(
             lines.append(f"### 👉 [🔗 MỞ BÀI VIẾT GỐC ĐỂ ĐĂNG KÝ →]({src_url})")
             lines.append("*(Link Form có thể nằm trong mã QR trên ảnh hoặc bình luận bài viết gốc)*")
 
+        from neu_hunter.calendar_sync import (
+            build_google_calendar_quick_url,
+            parse_event_datetime_window,
+        )
+
+        cal_window = parse_event_datetime_window(
+            f"{a.summary}\n{item.content[:600]}",
+            fallback_time_str=a.event_time,
+        )
+        if cal_window:
+            gcal_url = build_google_calendar_quick_url(
+                title=a.event_title,
+                start_dt=cal_window[0],
+                end_dt=cal_window[1],
+                location=a.location or "Đại học Kinh tế Quốc dân (NEU)",
+                details=f"Nguồn: {src_url or ''}\nForm: {reg_url or ''}",
+            )
+            lines.append(f"📅 [Thêm nhanh vào Google Calendar (1 chạm)]({gcal_url})")
+
         lines.append("")
         lines.append("---")
 
