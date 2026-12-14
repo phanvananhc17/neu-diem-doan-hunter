@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import logging
+import re
 from datetime import datetime
 from typing import Any
 
@@ -186,6 +187,20 @@ class GeminiEventFilter:
         combined = item.combined_text()
         norm_title = strip_vietnamese_accents(item.title)
         norm = strip_vietnamese_accents(combined)
+
+        # For external media/RSS sources outside neu.edu.vn/yesneu.com, require explicit NEU mention
+        if not any(d in item.url.lower() for d in ("neu.edu.vn", "yesneu.com")):
+            if "kinh te quoc dan" not in norm and not re.search(r"\bneu\b", norm):
+                return (
+                    EventAnalysis(
+                        is_neu_diem_doan_event=False,
+                        diem_doan_status="unlikely",
+                        confidence=0.95,
+                        event_title=(item.title or "")[:140],
+                        reason="Sự kiện không thuộc Đại học Kinh tế Quốc dân (NEU).",
+                    ),
+                    None,
+                )
 
         # Reject obvious past recaps, award announcements, and general admissions policy news
         past_or_admin_markers = (
