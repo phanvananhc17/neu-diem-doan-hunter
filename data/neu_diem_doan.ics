@@ -5,4 +5,24 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Sự Kiện Điểm Đoàn NEU (Đã Đăng Ký)
 X-WR-TIMEZONE:Asia/Ho_Chi_Minh
+BEGIN:VEVENT
+UID:bb9729e01c51d33f3b6dd34b@neu-hunter
+DTSTAMP:20261214T162051Z
+DTSTART:20261212T063000Z
+DTEND:20261212T090000Z
+SUMMARY:[Điểm Đoàn NEU] MỞ ĐƠN ĐĂNG KÝ THAM DỰ ĐẠI NHẠC HỘI BSNEU MUSIC FESTIVAL 2026: NEVELUDE
+LOCATION:Hội trường A2\, Đại học Kinh tế Quốc dân
+DESCRIPTION:Nguồn: https://bsneu.neu.edu.vn/mo-don-dang-ky-tham-du-dai-nhac-hoi-bsneu-music-festival-2026-nevelude/?utm_source=rss&utm_medium=rss&utm_campaign=mo-don-dang-ky-tham-du-dai-nhac-hoi-bsneu-music-festival-2026-nevelude
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT120M
+ACTION:DISPLAY
+DESCRIPTION:Sắp diễn ra sự kiện Điểm Đoàn NEU: [Điểm Đoàn NEU] MỞ ĐƠN ĐĂNG KÝ THAM DỰ ĐẠI NHẠC HỘI BSNEU MUSIC FESTIVAL 2026: NEVELUDE
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Sắp diễn ra sự kiện Điểm Đoàn NEU: [Điểm Đoàn NEU] MỞ ĐƠN ĐĂNG KÝ THAM DỰ ĐẠI NHẠC HỘI BSNEU MUSIC FESTIVAL 2026: NEVELUDE
+END:VALARM
+END:VEVENT
 END:VCALENDAR
