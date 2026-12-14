@@ -297,6 +297,20 @@ class DiemDoanHunterPipeline:
                 for event in discovered:
                     self.state_store.mark_event_notified(event, timestamp=run_time)
 
+            # 7. Check Gmail Inbox for confirmation emails of registered events -> push to Google Calendar
+            try:
+                from neu_hunter.calendar_sync import GmailCalendarConfirmationSync
+
+                cal_sync = GmailCalendarConfirmationSync(
+                    gmail_user=self.settings.gmail_user,
+                    gmail_app_password=self.settings.gmail_app_password,
+                )
+                synced_count = cal_sync.sync_confirmed_events(self.state_store.seen_events)
+                if synced_count:
+                    logger.info("Đã đồng bộ %d sự kiện có mail xác nhận vào Google Calendar!", synced_count)
+            except Exception as exc:
+                logger.warning("Bỏ qua bước đồng bộ Google Calendar: %s", exc)
+
             self.state_store.save(reference_time=run_time)
             logger.info("Đã cập nhật trạng thái chống trùng tại %s", self.state_store.path)
 

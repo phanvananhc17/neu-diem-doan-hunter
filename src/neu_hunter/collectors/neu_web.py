@@ -360,6 +360,9 @@ class NeuWebCollector:
                 ".article-content",
                 ".content-detail",
                 ".detail-content",
+                ".detail-news",
+                "#dnn_ContentPane",
+                ".DNNModuleContent",
                 "main",
             ):
                 node = soup.select_one(selector)
@@ -369,7 +372,10 @@ class NeuWebCollector:
             if content_node is None:
                 content_node = soup.body or soup
 
-            extracted_text = clean_whitespace(content_node.get_text("\n", strip=True))
+            raw_text = content_node.get_text("\n", strip=True)
+            for junk in ("##LOC[OK]##", "##LOC[Cancel]##", "{1}", "Some text in the modal."):
+                raw_text = raw_text.replace(junk, "")
+            extracted_text = clean_whitespace(raw_text)
             links: list[str] = list(item.extracted_links)
 
             for a in content_node.find_all("a", href=True):

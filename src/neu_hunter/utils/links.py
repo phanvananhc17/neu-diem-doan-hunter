@@ -218,6 +218,10 @@ def score_registration_link(
     if host in _NON_FORM_DOMAINS or host_no_www in _NON_FORM_DOMAINS:
         return RankedLink(url=cleaned, score=0, reason="social_url")
 
+    # Reject internal NEU news/announcement article URLs (they are articles, NOT registration forms)
+    if (host == "neu.edu.vn" or host.endswith(".neu.edu.vn")) and host_no_www != "go.neu.edu.vn":
+        return RankedLink(url=cleaned, score=0, reason="internal_neu_article")
+
     norm_context = strip_vietnamese_accents(context_text)
     has_reg_context = any(hint in norm_context for hint in _REGISTRATION_HINTS)
 
@@ -316,6 +320,9 @@ _DEAD_PAGE_MARKERS = (
     "make sure that you have the correct url and the file exists",
     "tệp bạn yêu cầu không tồn tại",
     "không tìm thấy trang",
+    "no longer accepting responses",
+    "không còn chấp nhận phản hồi",
+    "biểu mẫu này đã đóng",
 )
 
 

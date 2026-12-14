@@ -132,10 +132,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/seen_events.json
+          [ -f data/neu_diem_doan.ics ] && git add data/neu_diem_doan.ics || true
           if git diff --staged --quiet; then
-            echo "Không có thay đổi mới trong data/seen_events.json"
+            echo "Không có thay đổi mới trong data/"
           else
-            git commit -m "chore(state): update seen NEU events [skip ci]"
+            git commit -m "chore(state): update seen NEU events & confirmed calendar [skip ci]"
             git pull --rebase origin main || true
             git push origin HEAD:main
           fi

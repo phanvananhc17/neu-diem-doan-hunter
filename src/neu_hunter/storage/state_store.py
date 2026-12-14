@@ -96,12 +96,17 @@ class SeenStateStore:
         timestamp: datetime | None = None,
     ) -> None:
         ts = (timestamp or now_vn()).isoformat()
+        existing = self.seen_events.get(event.event_key, {})
         self.seen_events[event.event_key] = {
+            **existing,
             "notified_at": ts,
             "event_title": event.analysis.event_title,
             "registration_url": event.registration_url,
             "source_url": event.item.url,
             "diem_doan_status": event.analysis.diem_doan_status,
+            "auto_reg_status": event.auto_reg_status,
+            "event_time": event.analysis.event_time,
+            "location": event.analysis.location,
         }
 
     def prune(self, reference_time: datetime | None = None) -> int:
