@@ -842,6 +842,13 @@
       "status": "too_old",
       "title": "IMP mùa Thu 2026 – Khám phá công nghệ, tìm hiểu tư duy đổi mới tại Panasonic Vietnam"
     },
+    "https://isme.neu.edu.vn/ket-noi-van-hoa-chia-se-tri-thuc-giua-sinh-vien-isme-va-hoc-vien-executive-mba-dh-boise-state": {
+      "first_seen": "2026-12-14T19:15:26.886602+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Kết nối văn hóa, chia sẻ tri thức giữa sinh viên ISME và học viên Executive MBA, ĐH Boise State"
+    },
     "https://isme.neu.edu.vn/khai-mac-giai-bong-da-isme-cup-2026-khoi-dong-mua-giai-moi-voi-12-doi-tranh-tai": {
       "first_seen": "2026-12-10T16:08:34.565533+07:00",
       "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
@@ -2649,6 +2656,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-14T16:34:23.438620+07:00",
+  "updated_at": "2026-12-14T19:15:26.886602+07:00",
   "version": 1
 }
