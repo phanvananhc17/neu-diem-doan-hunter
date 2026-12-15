@@ -948,6 +948,13 @@
       "status": "ai_rejected",
       "title": "Lễ Tốt nghiệp Chương trình Tiến sĩ Quốc tế iPhD@NEU và Chương trình Thạc sĩ Quốc tế IMD@NEU"
     },
+    "https://isme.neu.edu.vn/le-tot-nghiep-iphdneu-khoa-1-va-imdneu-khoa-5-tu-giang-duong-den-nhung-hanh-trinh-vuon-xa": {
+      "first_seen": "2026-12-15T15:57:55.201932+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Lễ Tốt nghiệp iPhD@NEU khóa 1 và IMD@NEU khóa 5: Từ giảng đường đến những hành trình vươn xa"
+    },
     "https://isme.neu.edu.vn/mid-term-review-imp-thu-2026-hanh-trinh-dong-hanh-cham-soc-than-tam-tri-de-phat-trien-ben-vung": {
       "first_seen": "2026-12-06T09:40:16.779470+07:00",
       "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
@@ -968,6 +975,13 @@
       "source_type": "neu_rss",
       "status": "too_old",
       "title": "Ngày hội Phụ huynh IBD@NEU 2026: Tăng cường kết nối, đồng hành cùng thế hệ sinh viên toàn cầu"
+    },
+    "https://isme.neu.edu.vn/sinh-vien-ibd-san-sang-cho-ngay-le-xuat-quan-cua-hoat-dong-trai-nghiem-quan-truong-bootcamp-2026": {
+      "first_seen": "2026-12-15T15:57:55.201932+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Lễ xuất quân Bootcamp 2026: Sinh viên IBD sẵn sàng cho hành trình rèn luyện tại quân trường"
     },
     "https://isme.neu.edu.vn/sinh-vien-ibd-trai-nghiem-thuc-te-tai-khach-san-5-sao-melia-hanoi": {
       "first_seen": "2026-12-06T09:40:16.779470+07:00",
@@ -2825,6 +2839,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-15T12:12:36.982070+07:00",
+  "updated_at": "2026-12-15T15:57:55.201932+07:00",
   "version": 1
 }
