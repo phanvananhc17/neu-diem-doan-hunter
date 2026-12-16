@@ -675,6 +675,13 @@
       "status": "prefilter_skipped",
       "title": "Đội tuyển NEU xếp thứ 5 tại ICPC Asia Jakarta Regional 2026, cả 3 thành viên đều là sinh viên FDA"
     },
+    "https://fda.neu.edu.vn/fda-phat-dong-hoat-dong-nghien-cuu-khoa-hoc-sinh-vien-nam-hoc-2026-2027": {
+      "first_seen": "2026-12-17T01:01:01.393960+07:00",
+      "source_name": "Khoa Khoa học dữ liệu & AI (FDA NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "FDA phát động hoạt động nghiên cứu khoa học sinh viên năm học 2026–2027"
+    },
     "https://fda.neu.edu.vn/first-meeting-k68-cuoc-gap-dau-tien-cua-tan-sinh-vien-khoa-khoa-hoc-du-lieu-va-tri-tue-nhan-tao": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Khoa học dữ liệu & AI (FDA NEU)",
@@ -2853,6 +2860,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-16T21:45:48.728143+07:00",
+  "updated_at": "2026-12-17T01:01:01.393960+07:00",
   "version": 1
 }
