@@ -822,6 +822,13 @@
       "status": "prefilter_skipped",
       "title": "Bảo vệ khoá luận tốt nghiệp"
     },
+    "https://fit.neu.edu.vn/events/chung-ket-fit-innovation-2026": {
+      "first_seen": "2026-12-16T11:11:17.157111+07:00",
+      "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "FIT Innovation 2026"
+    },
     "https://fit.neu.edu.vn/events/hoi-nghi-cong-gioi-dai-hoc-kinh-te-quoc-dan-nam-2026": {
       "first_seen": "2026-12-05T15:17:28.933815+07:00",
       "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
@@ -2839,6 +2846,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-16T08:00:47.306497+07:00",
+  "updated_at": "2026-12-16T11:11:17.157111+07:00",
   "version": 1
 }
