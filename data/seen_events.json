@@ -1004,6 +1004,13 @@
       "status": "ai_rejected",
       "title": "Sinh viên ISME đồng hành cùng 5 dự án kinh doanh quốc tế với học viên Executive MBA, ĐH Boise State"
     },
+    "https://isme.neu.edu.vn/soi-dong-hanh-trinh-trai-nghiem-neu-cua-gan-600-hoc-sinh-thpt-tran-nguyen-han-cung-ismeneu": {
+      "first_seen": "2026-12-16T14:53:10.728061+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Sôi động hành trình trải nghiệm NEU của gần 600 học sinh THPT Trần Nguyên Hãn cùng ISME@NEU"
+    },
     "https://isme.neu.edu.vn/thong-bao-to-chuc-tuan-le-trai-nghiem-quan-truong-2026-cho-sinh-vien-ibdneu-2": {
       "first_seen": "2026-12-06T09:40:16.779470+07:00",
       "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
@@ -2846,6 +2853,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-16T11:11:17.157111+07:00",
+  "updated_at": "2026-12-16T14:53:10.728061+07:00",
   "version": 1
 }
