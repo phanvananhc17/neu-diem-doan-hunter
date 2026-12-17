@@ -2173,6 +2173,13 @@
       "status": "ai_rejected",
       "title": "Hội thảo: The Rise of AI Agents – Redefining Enterprise Autonomy in 2026 (28.11.2026)"
     },
+    "https://mfe.neu.edu.vn/ke-hoach-hoat-dong-2027": {
+      "first_seen": "2026-12-18T01:00:37.597212+07:00",
+      "source_name": "Khoa Toán kinh tế (MFE NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Kế hoạch hoạt động năm 2027"
+    },
     "https://mfe.neu.edu.vn/le-ky-niem-70-nam-dai-hoc-kinh-te-quoc-dan-11-11-2026": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Toán kinh tế (MFE NEU)",
@@ -3140,6 +3147,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-17T21:42:51.347161+07:00",
+  "updated_at": "2026-12-18T01:00:37.597212+07:00",
   "version": 1
 }
