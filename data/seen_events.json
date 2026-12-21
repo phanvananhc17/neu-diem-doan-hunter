@@ -2775,6 +2775,13 @@
       "status": "too_old",
       "title": "Sắp diễn ra Talkshow \"Đổi mới tuyển sinh đại học: Công bằng, thực chất và lộ trình dài hạn\" - Báo Đại biểu Nhân dân"
     },
+    "https://nhtc.neu.edu.vn/24108-2": {
+      "first_seen": "2026-12-21T15:22:58.566580+07:00",
+      "source_name": "Viện Ngân hàng - Tài chính (NHTC NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "MỘT NƠI ĐỂ TRỞ VỀ – GẶP MẶT CÁC THẾ HỆ CÁN BỘ LIÊN CHI ĐOÀN NHÂN KỶ NIỆM 70 NĂM THÀNH LẬP VIỆN NGÂN HÀNG – TÀI CHÍNH"
+    },
     "https://nhtc.neu.edu.vn/dhktqd-doi-tuyen-dai-hoc-kinh-te-quoc-dan-xuat-sac-xep-thu-5-tai-ky-thi-icpc-asia-jakarta-regional-2026": {
       "first_seen": "2026-12-06T09:40:16.779470+07:00",
       "source_name": "Viện Ngân hàng - Tài chính (NHTC NEU)",
@@ -3343,6 +3350,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-21T11:26:31.136732+07:00",
+  "updated_at": "2026-12-21T15:22:58.566580+07:00",
   "version": 1
 }
