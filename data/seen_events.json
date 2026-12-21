@@ -2383,6 +2383,13 @@
       "status": "prefilter_skipped",
       "title": "Đại học Kinh tế Quốc dân tổ chức Hội nghị Công giới năm 2026: Kết nối doanh nghiệp, tổ chức – Đồng kiến tạo tri thức"
     },
+    "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-to-chuc-hoi-thao-quoc-te-ve-chuyen-doi-so-va-ngon-ngu-trong-kinh-doanh-kinh-te": {
+      "first_seen": "2026-12-21T21:47:44.598293+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Đại học Kinh tế Quốc dân tổ chức Hội thảo quốc tế về chuyển đổi số và ngôn ngữ đối với lĩnh vực kinh doanh, kinh tế trong bối cảnh mới"
+    },
     "https://neu.edu.vn/doan-cong-tac-cua-nha-truong-tham-hoi-dong-vien-va-kiem-tra-tinh-hinh-hoc-tap-cua-sinh-vien-chuong-trinh-tien-tien-chat-luong-cao-va-pohe-tai-trung-tam-giao-duc-quoc-phong-2-tai-xuan-hoa": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Cổng thông tin NEU - Đoàn Hội",
@@ -2403,6 +2410,13 @@
       "source_type": "neu_rss",
       "status": "prefilter_skipped",
       "title": "GS.TS Tô Trung Thành: Kinh tế số phải tạo ra động lực tăng trưởng mới"
+    },
+    "https://neu.edu.vn/hoi-thao-khoa-hoc-quoc-te-riarf-2026-ke-toan-quan-tri-va-phat-trien-ben-vung-tai-cac-nen-kinh-te-moi-noi": {
+      "first_seen": "2026-12-21T21:47:44.598293+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Hội thảo khoa học quốc tế RIARF 2026: Kế toán, quản trị và phát triển bền vững tại các nền kinh tế mới nổi"
     },
     "https://neu.edu.vn/hoi-thao-khoa-hoc-quoc-te-the-regional-international-accounting-research-forum-riarf-accounting-governance-and-sustainable-development-in-emerging-economies-evidence-from-vietnam-and-the-region": {
       "first_seen": "2026-12-21T11:26:31.136732+07:00",
@@ -2781,6 +2795,13 @@
       "source_type": "neu_rss",
       "status": "ai_rejected",
       "title": "MỘT NƠI ĐỂ TRỞ VỀ – GẶP MẶT CÁC THẾ HỆ CÁN BỘ LIÊN CHI ĐOÀN NHÂN KỶ NIỆM 70 NĂM THÀNH LẬP VIỆN NGÂN HÀNG – TÀI CHÍNH"
+    },
+    "https://nhtc.neu.edu.vn/24135-2": {
+      "first_seen": "2026-12-21T21:47:44.598293+07:00",
+      "source_name": "Viện Ngân hàng - Tài chính (NHTC NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Đội tuyển bóng rổ Viện Ngân hàng – Tài chính xuất sắc giành giải Nhì tại Giải bóng rổ truyền thống Đại học Kinh tế Quốc dân năm 2026"
     },
     "https://nhtc.neu.edu.vn/dhktqd-doi-tuyen-dai-hoc-kinh-te-quoc-dan-xuat-sac-xep-thu-5-tai-ky-thi-icpc-asia-jakarta-regional-2026": {
       "first_seen": "2026-12-06T09:40:16.779470+07:00",
@@ -3350,6 +3371,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-21T18:17:31.237986+07:00",
+  "updated_at": "2026-12-21T21:47:44.598293+07:00",
   "version": 1
 }
