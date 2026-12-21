@@ -2341,6 +2341,27 @@
       "status": "ai_rejected",
       "title": "Tọa đàm: Shape Your Future in Actuarial Science (16.11.2026)"
     },
+    "https://neu.edu.vn/70-nam-vien-ngan-hang-tai-chinh-ban-linh-tien-phong-khat-vong-doi-moi-va-dan-dat": {
+      "first_seen": "2026-12-21T11:26:31.136732+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "70 năm Viện Ngân hàng – Tài chính: Bản lĩnh tiên phong, khát vọng đổi mới và dẫn dắt"
+    },
+    "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-day-manh-hop-tac-voi-dai-hoc-khoa-hoc-ung-dung-koblenz-duc": {
+      "first_seen": "2026-12-21T11:26:31.136732+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Đại học Kinh tế Quốc dân đẩy mạnh hợp tác với Đại học Khoa học Ứng dụng Koblenz, Đức"
+    },
+    "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-gap-mat-va-tri-an-cac-vien-chuc-nguoi-lao-dong-nghi-huu-nam-2026": {
+      "first_seen": "2026-12-21T11:26:31.136732+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Đại học Kinh tế Quốc dân gặp mặt và tri ân các viên chức, người lao động nghỉ hưu năm 2026"
+    },
     "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-thuc-day-hop-tac-dao-tao-nghien-cuu-voi-dai-hoc-trung-van-hong-kong-va-dai-hoc-giao-duc-hong-kong": {
       "first_seen": "2026-12-10T16:08:34.565533+07:00",
       "source_name": "Cổng thông tin NEU - Tin tức chung",
@@ -2382,6 +2403,20 @@
       "source_type": "neu_rss",
       "status": "prefilter_skipped",
       "title": "GS.TS Tô Trung Thành: Kinh tế số phải tạo ra động lực tăng trưởng mới"
+    },
+    "https://neu.edu.vn/hoi-thao-khoa-hoc-quoc-te-the-regional-international-accounting-research-forum-riarf-accounting-governance-and-sustainable-development-in-emerging-economies-evidence-from-vietnam-and-the-region": {
+      "first_seen": "2026-12-21T11:26:31.136732+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Hội thảo Khoa học Quốc tế: The Regional International Accounting Research Forum (RIARF): Accounting, Governance and Sustainable Development in Emerging Economie"
+    },
+    "https://neu.edu.vn/hoi-thao-khoa-hoc-xu-the-phat-trien-nhan-luc-cac-nganh-ve-thuong-mai-va-kinh-te-quoc-te": {
+      "first_seen": "2026-12-21T11:26:31.136732+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Hội thảo khoa học “Xu thế phát triển nhân lực các ngành về thương mại và kinh tế quốc tế”"
     },
     "https://neu.edu.vn/hoi-thao-quoc-te-ciemb-2026-gan-ket-nghien-cuu-hoc-thuat-voi-hoach-dinh-chinh-sach-kinh-te": {
       "first_seen": "2026-12-06T09:40:16.779470+07:00",
@@ -2474,12 +2509,33 @@
       "status": "too_old",
       "title": "​Kết thúc vòng 2 giải bóng đá NEU-League 2020"
     },
+    "https://neu.edu.vn/khoa-marketing-neu-tang-cuong-ket-noi-hoc-thuat-voi-nova-sbe-va-iseg-lisbon-bo-dao-nha": {
+      "first_seen": "2026-12-21T11:26:31.136732+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Khoa Marketing NEU tăng cường kết nối học thuật với NOVA SBE và ISEG, Lisbon, Bồ Đào Nha"
+    },
+    "https://neu.edu.vn/ky-niem-82-nam-ngay-thanh-lap-quan-doi-nhan-dan-viet-nam-va-tong-ket-cong-tac-hoi-cuu-chien-binh-dai-hoc-kinh-te-quoc-dan-nam-2026": {
+      "first_seen": "2026-12-21T11:26:31.136732+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Kỷ niệm 82 năm Ngày thành lập Quân đội nhân dân Việt Nam và tổng kết công tác Hội Cựu chiến binh Đại học Kinh tế Quốc dân năm 2026"
+    },
     "https://neu.edu.vn/lanh-dao-nha-truong-chuc-tet-giang-vien-va-sinh-vien-nhan-dip-dau-xuan-ky-hoi-2019": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Cổng thông tin NEU - Đoàn Hội",
       "source_type": "neu_rss",
       "status": "too_old",
       "title": "Lãnh đạo Nhà trường chúc Tết giảng viên và sinh viên nhân dịp đầu Xuân Kỷ Hợi 2019"
+    },
+    "https://neu.edu.vn/le-khai-giang-va-trao-bang-thac-si-chuong-trinh-thac-si-dieu-hanh-cao-cap-executive-mba-nam-2026": {
+      "first_seen": "2026-12-21T11:26:31.136732+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Lễ khai giảng và trao bằng thạc sĩ Chương trình Thạc sĩ điều hành cao cấp Executive MBA năm 2026"
     },
     "https://neu.edu.vn/le-ky-niem-90-nam-ngay-thanh-lap-cong-doan-viet-nam-va-68-nam-ngay-thanh-lap-cong-doan-giao-duc-viet-nam-1": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
@@ -2530,6 +2586,13 @@
       "status": "prefilter_skipped",
       "title": "Quyết định v/v ban hành bộ mã dữ liệu quản lý đào tạo của Đại học Kinh tế Quốc dân"
     },
+    "https://neu.edu.vn/quyet-dinh-ve-viec-ban-hanh-danh-muc-nganh-dao-tao-trinh-do-dai-hoccua-dai-hoc-kinh-te-quoc-dan-theo-thong-tu-so-74-2026-tt-bgddt-ngay-28-8-2026": {
+      "first_seen": "2026-12-21T11:26:31.136732+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Quyết định về việc ban hành Danh mục ngành đào tạo trình độ đại học của Đại học Kinh tế Quốc dân theo Thông tư số 74/2026/TT-BGDĐT ngày 28/8/2026"
+    },
     "https://neu.edu.vn/ron-rang-khong-khi-trong-ngay-nhap-hoc-dau-tien-cho-sinh-vien-k61-1": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Cổng thông tin NEU - Đoàn Hội",
@@ -2550,6 +2613,13 @@
       "source_type": "neu_rss",
       "status": "prefilter_skipped",
       "title": "Thông báo v/v cảnh báo tình trạng giả mạo thông tin Đại học Kinh tế Quốc dân trong công tác tuyển dụng viên chức và người lao động năm 2026"
+    },
+    "https://neu.edu.vn/thong-bao-v-v-gop-y-du-thao-quy-che-tuyen-sinh-va-dao-tao-trinh-do-tien-si-cua-dai-hoc-kinh-te-quoc-dan": {
+      "first_seen": "2026-12-21T11:26:31.136732+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Thông báo v/v Góp ý Dự thảo quy chế tuyển sinh và đào tạo trình độ tiến sĩ của Đại học Kinh tế Quốc dân"
     },
     "https://neu.edu.vn/thong-bao-v-v-to-chuc-thuc-tap-phuong-an-phong-chay-chua-chay-va-cuu-nan-cuu-ho-nam-2026": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
@@ -3273,6 +3343,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-21T08:09:27.945012+07:00",
+  "updated_at": "2026-12-21T11:26:31.136732+07:00",
   "version": 1
 }
