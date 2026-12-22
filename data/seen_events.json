@@ -2593,6 +2593,13 @@
       "status": "ai_rejected",
       "title": "Ngân hàng SHB bàn giao xe ô tô cho Đại học Kinh tế Quốc dân"
     },
+    "https://neu.edu.vn/quy-mitsubishi-ufj-trao-hoc-bong-tri-gia-7-200-usd-cho-sinh-vien-dai-hoc-kinh-te-quoc-dan": {
+      "first_seen": "2026-12-22T11:20:14.591233+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Quỹ Mitsubishi UFJ trao học bổng trị giá 7.200 USD cho sinh viên Đại học Kinh tế Quốc dân"
+    },
     "https://neu.edu.vn/quyet-dinh-v-v-ban-hanh-bo-ma-du-lieu-quan-ly-dao-tao-cua-dai-hoc-kinh-te-quoc-dan": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Cổng thông tin NEU - Tin tức chung",
@@ -3371,6 +3378,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-22T07:48:00.221934+07:00",
+  "updated_at": "2026-12-22T11:20:14.591233+07:00",
   "version": 1
 }
