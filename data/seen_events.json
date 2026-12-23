@@ -2397,6 +2397,13 @@
       "status": "ai_rejected",
       "title": "Đại học Kinh tế Quốc dân tổ chức Hội thảo quốc tế về chuyển đổi số và ngôn ngữ đối với lĩnh vực kinh doanh, kinh tế trong bối cảnh mới"
     },
+    "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-tong-ket-cong-tac-truyen-thong-nam-2026-va-trien-khai-nhiem-vu-nam-2027": {
+      "first_seen": "2026-12-24T01:08:38.381633+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Đại học Kinh tế Quốc dân tổng kết công tác truyền thông năm 2026, định hướng nhiệm vụ năm 2027"
+    },
     "https://neu.edu.vn/doan-cong-tac-cua-nha-truong-tham-hoi-dong-vien-va-kiem-tra-tinh-hinh-hoc-tap-cua-sinh-vien-chuong-trinh-tien-tien-chat-luong-cao-va-pohe-tai-trung-tam-giao-duc-quoc-phong-2-tai-xuan-hoa": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Cổng thông tin NEU - Đoàn Hội",
@@ -3420,6 +3427,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-23T21:46:22.826483+07:00",
+  "updated_at": "2026-12-24T01:08:38.381633+07:00",
   "version": 1
 }
