@@ -2677,6 +2677,13 @@
       "status": "prefilter_skipped",
       "title": "Thông báo v/v tổ chức thực tập phương án phòng cháy chữa cháy và cứu nạn cứu hộ năm 2026"
     },
+    "https://neu.edu.vn/thong-bao-ve-ket-qua-tham-dinh-ho-so-ung-vien-tuyen-dung-lao-dong-nam-2026-va-to-chuc-gap-go-ung-vien-dat-yeu-cau-du-tuyen": {
+      "first_seen": "2026-12-23T18:12:42.604694+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Thông báo về kết quả thẩm định hồ sơ ứng viên tuyển dụng lao động năm 2026 và tổ chức gặp gỡ ứng viên đạt yêu cầu dự tuyển"
+    },
     "https://neu.edu.vn/thong-bao-y-kien-chi-dao-cua-giam-doc-dai-hoc-v-v-tang-cuong-thuc-hien-quy-dinh-trong-cong-tac-coi-thi-het-hoc-phan-hoc-ky-i-nam-hoc-2026-2027": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Cổng thông tin NEU - Tin tức chung",
@@ -3413,6 +3420,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-23T14:59:37.352961+07:00",
+  "updated_at": "2026-12-23T18:12:42.604694+07:00",
   "version": 1
 }
