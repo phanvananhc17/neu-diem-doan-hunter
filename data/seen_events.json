@@ -2306,6 +2306,13 @@
       "status": "too_old",
       "title": "Lịch tuần khoa từ 16/11-22/11/2026"
     },
+    "https://mfe.neu.edu.vn/lich-tuan-khoa-tu-21-12-27-12": {
+      "first_seen": "2026-12-24T11:22:38.692346+07:00",
+      "source_name": "Khoa Toán kinh tế (MFE NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Lịch tuần khoa từ 21/12 – 27/12/2026"
+    },
     "https://mfe.neu.edu.vn/lich-tuan-khoa-tu-23-11-29-11": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Toán kinh tế (MFE NEU)",
@@ -2396,6 +2403,13 @@
       "source_type": "neu_rss",
       "status": "ai_rejected",
       "title": "Đại học Kinh tế Quốc dân tổ chức Hội thảo quốc tế về chuyển đổi số và ngôn ngữ đối với lĩnh vực kinh doanh, kinh tế trong bối cảnh mới"
+    },
+    "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-to-chuc-toa-dam-cong-tac-xuat-ban-sach-giao-trinh-dai-hoc-trong-boi-canh-chuyen-doi-so-va-ai": {
+      "first_seen": "2026-12-24T11:22:38.692346+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Đại học Kinh tế Quốc dân tổ chức tọa đàm “Công tác xuất bản sách, giáo trình đại học trong bối cảnh chuyển đổi số và AI”"
     },
     "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-tong-ket-cong-tac-truyen-thong-nam-2026-va-trien-khai-nhiem-vu-nam-2027": {
       "first_seen": "2026-12-24T01:08:38.381633+07:00",
@@ -2648,6 +2662,13 @@
       "source_type": "neu_rss",
       "status": "prefilter_skipped",
       "title": "Quyết định về việc ban hành Danh mục ngành đào tạo trình độ đại học của Đại học Kinh tế Quốc dân theo Thông tư số 74/2026/TT-BGDĐT ngày 28/8/2026"
+    },
+    "https://neu.edu.vn/quyet-dinh-ve-viec-ban-hanh-quy-che-dao-tao-trinh-do-dai-hoc-cua-dai-hoc-kinh-te-quoc-dan-3": {
+      "first_seen": "2026-12-24T11:22:38.692346+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Quyết định về việc ban hành Quy chế đào tạo trình độ đại học của Đại học Kinh tế Quốc dân"
     },
     "https://neu.edu.vn/ron-rang-khong-khi-trong-ngay-nhap-hoc-dau-tien-cho-sinh-vien-k61-1": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
@@ -3427,6 +3448,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-24T07:47:28.170890+07:00",
+  "updated_at": "2026-12-24T11:22:38.692346+07:00",
   "version": 1
 }
