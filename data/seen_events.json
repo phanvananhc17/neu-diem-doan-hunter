@@ -871,6 +871,13 @@
       "status": "prefilter_skipped",
       "title": "Đội ngũ giảng viên Giảng viên giàu kinh nghiệm, được đào tạo bài bản tại các trường danh tiếng trên thế giới."
     },
+    "https://fit.neu.edu.vn/major": {
+      "first_seen": "2026-12-25T01:06:55.883567+07:00",
+      "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Chương trình đào tạo Được cập nhật thường xuyên, theo chuẩn quốc tế, định hướng ứng dụng trong kinh tế, quản lý."
+    },
     "https://fit.neu.edu.vn/major/cong-nghe-thong-tin-7480201": {
       "first_seen": "2026-12-12T11:57:47.308069+07:00",
       "source_name": "Khoa Công nghệ thông tin (FIT NEU)",
@@ -3462,6 +3469,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-24T21:45:09.884443+07:00",
+  "updated_at": "2026-12-25T01:06:55.883567+07:00",
   "version": 1
 }
