@@ -2257,6 +2257,13 @@
       "status": "prefilter_skipped",
       "title": "Conference Annoucement: The Rise of AI Agents – Redefining Enterprise Autonomy in 2026"
     },
+    "https://mfe.neu.edu.vn/danh-muc-khoa-luan-tot-nghiep-k65": {
+      "first_seen": "2026-12-24T18:17:49.169420+07:00",
+      "source_name": "Khoa Toán kinh tế (MFE NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Danh mục Khóa luận Tốt nghiệp K65"
+    },
     "https://mfe.neu.edu.vn/gap-mat-truyen-thong-ngay-nha-giao-viet-nam-20-11-2026": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Toán kinh tế (MFE NEU)",
@@ -2438,6 +2445,13 @@
       "source_type": "neu_rss",
       "status": "prefilter_skipped",
       "title": "GS.TS Tô Trung Thành: Kinh tế số phải tạo ra động lực tăng trưởng mới"
+    },
+    "https://neu.edu.vn/hoi-thao-khoa-hoc-quoc-te-giao-duc-dai-hoc-trong-ky-nguyen-toan-cau-hoa-tri-tue-nhan-tao-va-tu-dong-hoa": {
+      "first_seen": "2026-12-24T18:17:49.169420+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Hội thảo khoa học quốc tế: Giáo dục đại học trong kỷ nguyên toàn cầu hóa, trí tuệ nhân tạo và tự động hóa"
     },
     "https://neu.edu.vn/hoi-thao-khoa-hoc-quoc-te-riarf-2026-ke-toan-quan-tri-va-phat-trien-ben-vung-tai-cac-nen-kinh-te-moi-noi": {
       "first_seen": "2026-12-21T21:47:44.598293+07:00",
@@ -3448,6 +3462,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-24T14:59:57.336751+07:00",
+  "updated_at": "2026-12-24T18:17:49.169420+07:00",
   "version": 1
 }
