@@ -2418,6 +2418,13 @@
       "status": "ai_rejected",
       "title": "Đại học Kinh tế Quốc dân tổ chức Hội thảo quốc tế về chuyển đổi số và ngôn ngữ đối với lĩnh vực kinh doanh, kinh tế trong bối cảnh mới"
     },
+    "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-to-chuc-tiet-hoc-chuyen-de-va-sinh-hoat-duoi-co-huong-ung-ky-niem-80-nam-ngay-toan-quoc-khang-chien": {
+      "first_seen": "2026-12-25T11:25:22.789450+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Đại học Kinh tế Quốc dân tổ chức tiết học chuyên đề và sinh hoạt dưới cờ hưởng ứng kỷ niệm 80 năm Ngày Toàn quốc kháng chiến"
+    },
     "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-to-chuc-toa-dam-cong-tac-xuat-ban-sach-giao-trinh-dai-hoc-trong-boi-canh-chuyen-doi-so-va-ai": {
       "first_seen": "2026-12-24T11:22:38.692346+07:00",
       "source_name": "Cổng thông tin NEU - Tin tức chung",
@@ -2733,6 +2740,13 @@
       "status": "prefilter_skipped",
       "title": "Thông báo về kết quả thẩm định hồ sơ ứng viên tuyển dụng lao động năm 2026 và tổ chức gặp gỡ ứng viên đạt yêu cầu dự tuyển"
     },
+    "https://neu.edu.vn/thong-bao-ve-viec-tang-lich-nam-moi-2027-cho-can-bo-vien-chuc-nguoi-lao-dong-va-sinh-vien-dai-hoc-he-chinh-quy": {
+      "first_seen": "2026-12-25T11:25:22.789450+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Thông báo về việc tặng lịch năm mới 2027 cho cán bộ, viên chức, người lao động và sinh viên đại học hệ chính quy"
+    },
     "https://neu.edu.vn/thong-bao-y-kien-chi-dao-cua-giam-doc-dai-hoc-v-v-tang-cuong-thuc-hien-quy-dinh-trong-cong-tac-coi-thi-het-hoc-phan-hoc-ky-i-nam-hoc-2026-2027": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Cổng thông tin NEU - Tin tức chung",
@@ -2991,6 +3005,13 @@
       "source_type": "neu_rss",
       "status": "ai_rejected",
       "title": "Sinh viên Viện Ngân hàng – Tài chính xuất sắc giành ngôi vị Quán quân Economic Research Champion 2026"
+    },
+    "https://nhtc.neu.edu.vn/vien-ngan-hang-tai-chinh-phoi-hop-cung-keb-hana-bank-trao-25-suat-hoc-bong-hana-nanum-foundation-nam-2026": {
+      "first_seen": "2026-12-25T11:25:22.789450+07:00",
+      "source_name": "Viện Ngân hàng - Tài chính (NHTC NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "VIỆN NGÂN HÀNG – TÀI CHÍNH PHỐI HỢP CÙNG KEB HANA BANK TRAO 25 SUẤT HỌC BỔNG HANA NANUM FOUNDATION NĂM 2026"
     },
     "https://phongctctqlsv.neu.edu.vn/vi/thong-bao-0835/cong-bo-ket-qua-cuoc-thi-sang-tao-san-pham-truyen-thong-ve-van-hoa-ung-xu-hoc-duong-2026": {
       "first_seen": "2026-12-09T08:11:50.632539+07:00",
@@ -3469,6 +3490,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-25T07:47:43.007957+07:00",
+  "updated_at": "2026-12-25T11:25:22.789450+07:00",
   "version": 1
 }
