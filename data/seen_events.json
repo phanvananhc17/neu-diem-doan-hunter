@@ -360,12 +360,33 @@
       "status": "too_old",
       "title": "TỪ GIẢNG ĐƯỜNG ĐẾN NHÀ MÁY NUTRICARE:SINH VIÊN BSNEU TRẢI NGHIỆM THỰC TIỄN QUẢN TRỊ DOANH NGHIỆP"
     },
+    "https://dulichkhachsan.neu.edu.vn/11tap-huan-web-cap-2-ngay-5-11": {
+      "first_seen": "2026-12-25T18:09:28.261266+07:00",
+      "source_name": "Khoa Du lịch & Khách sạn NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "11Tập huấn web cấp 2 ngày 5-11"
+    },
+    "https://dulichkhachsan.neu.edu.vn/__trashed": {
+      "first_seen": "2026-12-25T18:09:28.261266+07:00",
+      "source_name": "Khoa Du lịch & Khách sạn NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Tập huấn"
+    },
     "https://dulichkhachsan.neu.edu.vn/che-do-chinh-sach": {
       "first_seen": "2026-12-14T12:21:17.780717+07:00",
       "source_name": "Khoa Du lịch & Khách sạn NEU",
       "source_type": "neu_rss",
       "status": "too_old",
       "title": "che do chinh sach"
+    },
+    "https://dulichkhachsan.neu.edu.vn/chuong-trinh-hoc-bong-sinh-vien-tai-nang-eurowindow-holding-nam-2025-ton-vinh-nhung-guong-mat-sinh-vien-xuat-sac-cua-dai-hoc-kinh-te-quoc-dan": {
+      "first_seen": "2026-12-25T18:09:28.261266+07:00",
+      "source_name": "Khoa Du lịch & Khách sạn NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Chương trình học bổng “Sinh viên tài năng Eurowindow Holding” năm 2025 – Tôn vinh những gương mặt sinh viên xuất sắc của Đại học Kinh tế Quốc dân"
     },
     "https://dulichkhachsan.neu.edu.vn/cong-van-so-2529-dhktqd-qldt-ve-viec-phoi-hop-trong-cong-tac-xay-dung-thoi-khoa-bieu-va-quan-ly-su-dung-giang-duong": {
       "first_seen": "2026-12-14T12:21:17.780717+07:00",
@@ -374,12 +395,26 @@
       "status": "too_old",
       "title": "Công văn số 2529/ĐHKTQD-QLDT về việc phối hợp trong công tác xây dựng thời khóa biểu và quản lý sử dụng giảng đường"
     },
+    "https://dulichkhachsan.neu.edu.vn/hoi-nghi-cong-tac-giang-day-theo-phuong-phap-lecture-seminar": {
+      "first_seen": "2026-12-25T18:09:28.261266+07:00",
+      "source_name": "Khoa Du lịch & Khách sạn NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Hội nghị công tác giảng dạy theo phương pháp Lecture-Seminar"
+    },
     "https://dulichkhachsan.neu.edu.vn/khai-mac-chuong-trinh-overseas-immersion-program-lan-thu-9-hop-tac-giua-dai-hoc-kinh-te-quoc-dan-va-ngee-ann-polytechnic-singapore-dau-moc-hop-tac-ben-vung-va-phat-trien": {
       "first_seen": "2026-12-14T12:21:17.780717+07:00",
       "source_name": "Khoa Du lịch & Khách sạn NEU",
       "source_type": "neu_rss",
       "status": "too_old",
       "title": "Khai mạc chương trình Overseas Immersion Program lần thứ 9 hợp tác giữa Đại học Kinh tế Quốc dân và Ngee Ann Polytechnic, Singapore: Dấu mốc hợp tác bền vững và"
+    },
+    "https://dulichkhachsan.neu.edu.vn/phd-nguyen-thi-my-hanh": {
+      "first_seen": "2026-12-25T18:09:28.261266+07:00",
+      "source_name": "Khoa Du lịch & Khách sạn NEU",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "PhD Nguyen Thi My Hanh"
     },
     "https://dulichkhachsan.neu.edu.vn/tap-huan": {
       "first_seen": "2026-12-14T12:21:17.780717+07:00",
@@ -388,12 +423,26 @@
       "status": "too_old",
       "title": "Tập huấn"
     },
+    "https://dulichkhachsan.neu.edu.vn/tap-huan-ngay-5-11": {
+      "first_seen": "2026-12-25T18:09:28.261266+07:00",
+      "source_name": "Khoa Du lịch & Khách sạn NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Tập huấn ngày 5/11"
+    },
     "https://dulichkhachsan.neu.edu.vn/tap-huan-web-cap-2-demo-ndt": {
       "first_seen": "2026-12-14T12:21:17.780717+07:00",
       "source_name": "Khoa Du lịch & Khách sạn NEU",
       "source_type": "neu_rss",
       "status": "too_old",
       "title": "Tập huấn web cấp 2 – demo – ndt"
+    },
+    "https://dulichkhachsan.neu.edu.vn/tap-huan-web-cap-2-ngay-5-11-2": {
+      "first_seen": "2026-12-25T18:09:28.261266+07:00",
+      "source_name": "Khoa Du lịch & Khách sạn NEU",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Tập huấn Web cấp 2 ngày 5-11"
     },
     "https://dulichkhachsan.neu.edu.vn/tap-huan-web-cap-2-ngay-5-11-2025": {
       "first_seen": "2026-12-14T12:21:17.780717+07:00",
@@ -2439,6 +2488,13 @@
       "status": "ai_rejected",
       "title": "Đại học Kinh tế Quốc dân tổ chức tọa đàm “Công tác xuất bản sách, giáo trình đại học trong bối cảnh chuyển đổi số và AI”"
     },
+    "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-to-chuc-toa-dam-khoa-hoc-phuong-phap-xac-dinh-ty-trong-kinh-te-so-trong-gdp": {
+      "first_seen": "2026-12-25T18:09:28.261266+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Đại học Kinh tế Quốc dân tổ chức Tọa đàm khoa học “Phương pháp xác định tỷ trọng kinh tế số trong GDP”"
+    },
     "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-tong-ket-cong-tac-truyen-thong-nam-2026-va-trien-khai-nhiem-vu-nam-2027": {
       "first_seen": "2026-12-24T01:08:38.381633+07:00",
       "source_name": "Cổng thông tin NEU - Tin tức chung",
@@ -2718,6 +2774,13 @@
       "source_type": "neu_rss",
       "status": "too_old",
       "title": "Sôi động chung kết Cuộc thi Khởi nghiệp Sinh viên Kinh tế Quốc dân – NEUrON 2018"
+    },
+    "https://neu.edu.vn/thong-bao-nghi-tet-duong-lich-nam-2027": {
+      "first_seen": "2026-12-25T18:09:28.261266+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Thông báo nghỉ Tết Dương lịch năm 2027"
     },
     "https://neu.edu.vn/thong-bao-v-v-canh-bao-tinh-trang-gia-mao-thong-tin-dai-hoc-kinh-te-quoc-dan-trong-cong-tac-tuyen-dung-vien-chuc-va-nguoi-lao-dong-nam-2026": {
       "first_seen": "2026-12-10T12:17:30.378070+07:00",
@@ -3504,6 +3567,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-25T15:00:43.089536+07:00",
+  "updated_at": "2026-12-25T18:09:28.261266+07:00",
   "version": 1
 }
