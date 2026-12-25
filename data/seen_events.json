@@ -423,6 +423,13 @@
       "status": "too_old",
       "title": "TRI ÂN BAN CHẤP HÀNH LIÊN CHI ĐOÀN KHOA KHOA HỌC QUẢN LÝ NHIỆM KỲ 2023 – 2025"
     },
+    "https://dulichkhachsan.neu.edu.vn/ts-pham-thi-thanh-huyen": {
+      "first_seen": "2026-12-25T15:00:43.089536+07:00",
+      "source_name": "Khoa Du lịch & Khách sạn NEU",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "PhD. Phạm Thị Thanh Huyền"
+    },
     "https://dulichkhachsan.neu.edu.vn/ung-pho-bien-doi-khi-hau-can-hanh-dong-som-va-co-he-thong": {
       "first_seen": "2026-12-14T12:21:17.780717+07:00",
       "source_name": "Khoa Du lịch & Khách sạn NEU",
@@ -2726,6 +2733,13 @@
       "status": "prefilter_skipped",
       "title": "Thông báo v/v Góp ý Dự thảo quy chế tuyển sinh và đào tạo trình độ tiến sĩ của Đại học Kinh tế Quốc dân"
     },
+    "https://neu.edu.vn/thong-bao-v-v-phan-luong-giao-thong-phuc-vu-thi-cong-pha-do-tai-khu-vuc-cong-207-giai-phong-dai-hoc-kinh-te-quoc-dan": {
+      "first_seen": "2026-12-25T15:00:43.089536+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Thông báo v/v phân luồng giao thông phục vụ thi công phá dỡ tại khu vực cổng 207 Giải Phóng – Đại học Kinh tế Quốc dân"
+    },
     "https://neu.edu.vn/thong-bao-v-v-to-chuc-thuc-tap-phuong-an-phong-chay-chua-chay-va-cuu-nan-cuu-ho-nam-2026": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Cổng thông tin NEU - Tin tức chung",
@@ -3490,6 +3504,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-25T11:25:22.789450+07:00",
+  "updated_at": "2026-12-25T15:00:43.089536+07:00",
   "version": 1
 }
