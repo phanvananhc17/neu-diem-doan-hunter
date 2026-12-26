@@ -563,6 +563,13 @@
       "status": "ai_rejected",
       "title": "AI không tạo ra tăng trưởng đồng đều: Ngành nào sẽ dẫn dắt kinh tế Việt Nam?"
     },
+    "https://economics.neu.edu.vn/chuong-trinh-essex": {
+      "first_seen": "2026-12-26T14:49:11.408754+07:00",
+      "source_name": "Khoa Kinh tế học NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "LIÊN KẾT QUỐC TẾ"
+    },
     "https://economics.neu.edu.vn/dai-hoc-kinh-te-quoc-dan-tiep-va-lam-viec-voi-dai-hoc-east-anglia-vuong-quoc-anh-thuc-day-hop-tac-dao-tao-va-nghien-cuu-khoa-hoc": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Kinh tế học NEU",
@@ -605,6 +612,13 @@
       "status": "prefilter_skipped",
       "title": "Phát triển nền kinh tế xanh, động lực tăng trưởng mới giai đoạn 2026-2045"
     },
+    "https://economics.neu.edu.vn/recap-workshop-how-can-businesses-make-best-use-of-social-media": {
+      "first_seen": "2026-12-26T14:49:11.408754+07:00",
+      "source_name": "Khoa Kinh tế học NEU",
+      "source_type": "neu_web",
+      "status": "too_old",
+      "title": "WORKSHOP “HOW CAN BUSINESSES MAKE BEST USE OF SOCIAL MEDIA?”"
+    },
     "https://economics.neu.edu.vn/sinh-vien-dai-hoc-kinh-te-quoc-dan-chien-thang-tai-cuoc-tuyen-chon-nghien-cuu-toan-cau-viahr-2026-trinh-bay-nghien-cuu-tai-tru-so-lien-hop-quoc": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Kinh tế học NEU",
@@ -639,6 +653,34 @@
       "source_type": "neu_rss",
       "status": "too_old",
       "title": "Thông báo về việc tuyển dụng người lao động năm 2026."
+    },
+    "https://economics.neu.edu.vn/thuc-day-nghien-cuu-mo-hinh-dich-vu-nang-luong-trong-tien-trinh-huong-toi-net-zero-2050": {
+      "first_seen": "2026-12-26T14:49:11.408754+07:00",
+      "source_name": "Khoa Kinh tế học NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "THÚC ĐẨY NGHIÊN CỨU MÔ HÌNH “DỊCH VỤ NĂNG LƯỢNG” TRONG TIẾN TRÌNH TIẾN TỚI NET ZERO 2050"
+    },
+    "https://economics.neu.edu.vn/toa-dam-khoa-hoc-mo-hinh-quan-tri-nha-nuoc-va-phan-cap-quan-ly-o-viet-nam": {
+      "first_seen": "2026-12-26T14:49:11.408754+07:00",
+      "source_name": "Khoa Kinh tế học NEU",
+      "source_type": "neu_web",
+      "status": "too_old",
+      "title": "TỌA ĐÀM KHOA HỌC: MÔ HÌNH QUẢN TRỊ NHÀ NƯỚC VÀ PHÂN CẤP QUẢN LÝ Ở VIỆT NAM"
+    },
+    "https://economics.neu.edu.vn/toa-dam-nen-kinh-te-vi-con-nguoi-cac-xu-huong-moi-tren-toan-cau-va-ham-y-doi-voi-cac-quoc-gia-thu-nhap-trung-binh": {
+      "first_seen": "2026-12-26T14:49:11.408754+07:00",
+      "source_name": "Khoa Kinh tế học NEU",
+      "source_type": "neu_web",
+      "status": "too_old",
+      "title": "TỌA ĐÀM: “NỀN KINH TẾ VÌ CON NGƯỜI: CÁC XU HƯỚNG MỚI TRÊN TOÀN CẦU VÀ HÀM Ý ĐỐI VỚI CÁC QUỐC GIA THU NHẬP TRUNG BÌNH”"
+    },
+    "https://economics.neu.edu.vn/trao-doi-ve-bao-cao-khao-sat-tinh-hinh-trien-khai-hoat-dong-kinh-doanh-o-nuoc-ngoai-cua-doanh-nghiep-nhat-ban": {
+      "first_seen": "2026-12-26T14:49:11.408754+07:00",
+      "source_name": "Khoa Kinh tế học NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "TRAO ĐỔI VỀ BÁO CÁO KHẢO SÁT TÌNH HÌNH TRIỂN KHAI HOẠT ĐỘNG KINH DOANH Ở NƯỚC NGOÀI CỦA DOANH NGHIỆP NHẬT BẢN"
     },
     "https://economics.neu.edu.vn/vinh-danh-sinh-vien-khoa-kinh-te-hoc-dat-giai-nhat-cuoc-thi-phan-tich-dau-tu-tai-chinh-2026": {
       "first_seen": "2026-12-06T09:40:16.779470+07:00",
@@ -3567,6 +3609,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-26T11:15:45.222113+07:00",
+  "updated_at": "2026-12-26T14:49:11.408754+07:00",
   "version": 1
 }
