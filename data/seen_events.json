@@ -2537,6 +2537,13 @@
       "status": "ai_rejected",
       "title": "Đại học Kinh tế Quốc dân tổ chức Tọa đàm khoa học “Phương pháp xác định tỷ trọng kinh tế số trong GDP”"
     },
+    "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-tong-ket-cong-tac-luu-hoc-sinh-nam-2026": {
+      "first_seen": "2026-12-28T11:34:56.918333+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Đại học Kinh tế Quốc dân tổng kết công tác lưu học sinh năm 2026"
+    },
     "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-tong-ket-cong-tac-truyen-thong-nam-2026-va-trien-khai-nhiem-vu-nam-2027": {
       "first_seen": "2026-12-24T01:08:38.381633+07:00",
       "source_name": "Cổng thông tin NEU - Tin tức chung",
@@ -3609,6 +3616,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-28T07:48:33.282403+07:00",
+  "updated_at": "2026-12-28T11:34:56.918333+07:00",
   "version": 1
 }
