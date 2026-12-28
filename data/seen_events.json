@@ -2432,6 +2432,13 @@
       "status": "prefilter_skipped",
       "title": "Lịch tuần khoa từ 23/11-29/11/2026"
     },
+    "https://mfe.neu.edu.vn/lich-tuan-khoa-tu-28-12-2026-3-1-2027": {
+      "first_seen": "2026-12-28T15:25:59.569978+07:00",
+      "source_name": "Khoa Toán kinh tế (MFE NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Lịch tuần khoa từ 28/12/2026-3/1/2027"
+    },
     "https://mfe.neu.edu.vn/lich-tuan-khoa-tu-30-11-6-12-2026": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Toán kinh tế (MFE NEU)",
@@ -3616,6 +3623,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-28T11:34:56.918333+07:00",
+  "updated_at": "2026-12-28T15:25:59.569978+07:00",
   "version": 1
 }
