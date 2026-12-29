@@ -696,6 +696,20 @@
       "status": "duplicate_event",
       "title": "VINH DANH SINH VIÊN KHOA KINH TẾ HỌC ĐẠT NGÔI VỊ QUÁN QUÂN CUỘC THI GO FINANCE 2026"
     },
+    "https://fbm.neu.edu.vn/beyond-the-classroom-hanh-trinh-tap-huan-noi-bo-neu-dsu": {
+      "first_seen": "2026-12-29T18:17:34.715184+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Beyond the classroom – Hành trình tập huấn nội bộ NEU – DSU"
+    },
+    "https://fbm.neu.edu.vn/chuong-trinh-kinh-doanh-gay-quy-dong-am-vung-cao-2027": {
+      "first_seen": "2026-12-29T18:17:34.715184+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Chương trình kinh doanh gây quỹ Đông ấm vùng cao 2027"
+    },
     "https://fbm.neu.edu.vn/co-hoi-thuc-tap-tai-lien-hop-quoc-danh-cho-sinh-vien-va-cuu-sinh-vien-neu-dsu": {
       "first_seen": "2026-12-06T09:40:16.779470+07:00",
       "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
@@ -731,6 +745,27 @@
       "status": "prefilter_skipped",
       "title": "Học từ thực tiễn doanh nghiệp: Sinh viên Khoa Quản trị Kinh doanh (NEU) trải nghiệm chuỗi cung ứng tinh dầu xuất khẩu tại TECHVINA"
     },
+    "https://fbm.neu.edu.vn/hoi-nghi-kien-toan-bch-lien-chi-doan-lien-chi-hoi-khoa-quan-tri-kinh-doanh-nhiem-ky-2025-2027": {
+      "first_seen": "2026-12-29T18:17:34.715184+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Hội nghị kiện toàn BCH Liên chi đoàn – Liên chi hội Khoa Quản trị Kinh doanh nhiệm kỳ 2025 – 2027"
+    },
+    "https://fbm.neu.edu.vn/merry-christmas-a-season-of-joy-and-love": {
+      "first_seen": "2026-12-29T18:17:34.715184+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Merry Christmas – A season of joy and love"
+    },
+    "https://fbm.neu.edu.vn/mot-chut-han-quoc-giua-long-ha-noi-trai-nghiem-cung-sinh-vien-neu-dsu": {
+      "first_seen": "2026-12-29T18:17:34.715184+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Một chút Hàn Quốc giữa lòng Hà Nội – Trải nghiệm cùng sinh viên NEU – DSU"
+    },
     "https://fbm.neu.edu.vn/mot-ngay-dac-biet-danh-cho-nhung-chang-trai-esom": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
@@ -751,6 +786,13 @@
       "source_type": "neu_rss",
       "status": "prefilter_skipped",
       "title": "Sinh viên ESOM tham quan thực tế tại Tổng Công ty Đức Giang (DUGARCO)"
+    },
+    "https://fbm.neu.edu.vn/sinh-vien-neu-dsu-trai-nghiem-thuc-tien-tai-thai-nguyen-ket-noi-van-hoa-va-kham-pha-hoat-dong-doanh-nghiep": {
+      "first_seen": "2026-12-29T18:17:34.715184+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "too_old",
+      "title": "Sinh viên NEU-DSU trải nghiệm thực tiễn tại Thái Nguyên: Kết nối văn hóa và khám phá hoạt động doanh nghiệp"
     },
     "https://fbm.neu.edu.vn/thay-va-tro-khoa-quan-tri-kinh-doanh-neu-giai-ma-suc-hut-va-co-hoi-viec-lam-nganh-quan-tri-tren-song-truyen-hinh-quoc-gia": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
@@ -2579,6 +2621,20 @@
       "status": "prefilter_skipped",
       "title": "GS.TS Tô Trung Thành: Kinh tế số phải tạo ra động lực tăng trưởng mới"
     },
+    "https://neu.edu.vn/hoi-nghi-so-ket-ky-thu-nam-2026-va-trien-khai-ke-hoach-dao-tao-ky-xuan-nam-2027": {
+      "first_seen": "2026-12-29T18:17:34.715184+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Hội nghị Sơ kết kỳ Thu năm 2026 và triển khai Kế hoạch đào tạo kỳ Xuân năm 2027"
+    },
+    "https://neu.edu.vn/hoi-thao-khoa-hoc-quoc-gia-tai-thiet-he-thong-thong-tin-trong-ky-nguyen-ai-nen-tang-cho-phat-trien-ben-vung": {
+      "first_seen": "2026-12-29T18:17:34.715184+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Hội thảo khoa học quốc gia: Tái thiết hệ thống thông tin trong kỷ nguyên AI – Nền tảng cho phát triển bền vững"
+    },
     "https://neu.edu.vn/hoi-thao-khoa-hoc-quoc-te-giao-duc-dai-hoc-trong-ky-nguyen-toan-cau-hoa-tri-tue-nhan-tao-va-tu-dong-hoa": {
       "first_seen": "2026-12-24T18:17:49.169420+07:00",
       "source_name": "Cổng thông tin NEU - Tin tức chung",
@@ -2795,6 +2851,13 @@
       "source_type": "neu_rss",
       "status": "prefilter_skipped",
       "title": "Quyết định v/v ban hành bộ mã dữ liệu quản lý đào tạo của Đại học Kinh tế Quốc dân"
+    },
+    "https://neu.edu.vn/quyet-dinh-v-v-sua-doi-bo-sung-mot-so-dieu-cua-quy-che-tuyen-sinh-dai-hoc-cua-dai-hoc-kinh-te-quoc-dan": {
+      "first_seen": "2026-12-29T18:17:34.715184+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Quyết định v/v sửa đổi, bổ sung một số điều của Quy chế tuyển sinh đại học của Đại học Kinh tế Quốc dân"
     },
     "https://neu.edu.vn/quyet-dinh-ve-viec-ban-hanh-bo-tai-lieu-giang-day-nang-cao-kien-thuc-ky-nang-so-danh-cho-sinh-vien-dai-hoc-cua-dai-hoc-kinh-te-quoc-dan": {
       "first_seen": "2026-12-23T11:22:02.918959+07:00",
@@ -3623,6 +3686,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-29T15:08:12.004437+07:00",
+  "updated_at": "2026-12-29T18:17:34.715184+07:00",
   "version": 1
 }
