@@ -7,6 +7,17 @@
       "registration_url": null,
       "source_url": "https://neu.edu.vn/tuyen-sinh-2027-dai-hoc-kinh-te-quoc-dan-du-kien-giam-chi-tieu-tuyen-sinh-bo-xet-diem-thi-danh-gia-tu-duy/"
     },
+    "reg_065eda64f9bdc971": {
+      "auto_reg_status": "blocked_not_confirmed_points",
+      "diem_doan_status": "likely",
+      "event_time": null,
+      "event_title": "Công bố diễn giả André Lacroix – Tổng Giám đốc Tập đoàn Intertek",
+      "location": null,
+      "notified_at": "2026-12-29T21:44:17.314606+07:00",
+      "registration_url": "https://forms.gle/WkikcozqHKY35DDv9?fbclid=IwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFIYXoxc1U4YTFuUmRCMnc4c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHyKafUxuZR0Ef3YsuMh6XDyQ88efgwW8Opau_Y8uf3hicv8JLrjFdUN9q0Ul_aem_PJn6RWQ805WiVS7KzRmn2w",
+      "source_url": "https://fbm.neu.edu.vn/cong-bo-dien-gia-andre-lacroix-tong-giam-doc-tap-doan-intertek/",
+      "summary": "Link đăng ký:\nhttps://forms.gle/WkikcozqHKY35DDv9\nThời hạn đăng ký: 25/12/2026 – 10/01/2027\nVới mong muốn mang đến cho sinh viên cơ hội tiếp cận những góc nhìn thực tiễn về tư duy lãnh đạo và quản trị doanh nghiệp trong bối cảnh kỷ nguyên AI, Ban Tổ chức tr..."
+    },
     "reg_0938a2e6da3e74c4": {
       "diem_doan_status": "likely",
       "event_title": "SỰ KIỆN NHÀ Y |𝐄𝐑𝐂 𝟐𝟎𝟐𝟓| RECAP ĐÊM CHUNG KẾT CUỘC THI ECONOMIC RESEARCH CHAMPION 2025 YES Club Tháng 04, 2026",
@@ -77,6 +88,17 @@
       "notified_at": "2026-12-06T09:40:16.779470+07:00",
       "registration_url": "https://forms.gle/dWXEkdxL1oTNRacm6?fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFFSXpqZU8wRjl0NENPUDZ0c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHzmFLwKrQrKd2e1G3gSjMBhOavEyG8thM-JwpblX-SAkpdwPgQlPsY28vPkx_aem_A_RlN1W9oG2u7ONiibciNA",
       "source_url": "https://bsneu.neu.edu.vn/mo-don-dang-ky-tham-du-dai-nhac-hoi-bsneu-music-festival-2026-nevelude/?utm_source=rss&utm_medium=rss&utm_campaign=mo-don-dang-ky-tham-du-dai-nhac-hoi-bsneu-music-festival-2026-nevelude"
+    },
+    "reg_c8e921972005adec": {
+      "auto_reg_status": "needs_manual",
+      "diem_doan_status": "likely",
+      "event_time": null,
+      "event_title": "Ghé bàn truyền thông, góp nắng gom yêu thương",
+      "location": null,
+      "notified_at": "2026-12-29T21:44:17.314606+07:00",
+      "registration_url": "https://forms.gle/Uau46VNWM38bKG2w5",
+      "source_url": "https://fbm.neu.edu.vn/ghe-ban-truyen-thong-gop-nang-gom-yeu-thuong/",
+      "summary": "“Góp một chút nắng, trao ngàn hơi ấm,\nGom những chân tình, thắp sáng mùa đông.”\nGiữa những ngày đông se lạnh, bàn truyền thông “Kết nắng gom tình 2027” tại Nhà F đang trở thành điểm hẹn của những trái tim yêu thương. Ở đó, mỗi món quà được trao đi, mỗi lượt..."
     },
     "reg_fffb6fc0b99fd42a": {
       "diem_doan_status": "likely",
@@ -703,6 +725,20 @@
       "status": "too_old",
       "title": "Beyond the classroom – Hành trình tập huấn nội bộ NEU – DSU"
     },
+    "https://fbm.neu.edu.vn/chinh-thuc-mo-ban-menu-gay-quy": {
+      "first_seen": "2026-12-29T21:44:17.314606+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Chính thức mở bán menu gây quỹ"
+    },
+    "https://fbm.neu.edu.vn/chinh-thuc-mo-don-dang-ky-talk-show-eq-supremacy-in-the-age-of-ai": {
+      "first_seen": "2026-12-29T21:44:17.314606+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Chính thức mở đơn đăng ký Talk Show “EQ SUPREMACY IN THE AGE OF AI”"
+    },
     "https://fbm.neu.edu.vn/chuong-trinh-kinh-doanh-gay-quy-dong-am-vung-cao-2027": {
       "first_seen": "2026-12-29T18:17:34.715184+07:00",
       "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
@@ -716,6 +752,13 @@
       "source_type": "neu_rss",
       "status": "ai_rejected",
       "title": "Cơ hội thực tập tại Liên Hợp Quốc dành cho sinh viên và cựu sinh viên NEU-DSU"
+    },
+    "https://fbm.neu.edu.vn/cong-bo-dien-gia-andre-lacroix-tong-giam-doc-tap-doan-intertek": {
+      "first_seen": "2026-12-29T21:44:17.314606+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "notified",
+      "title": "Công bố diễn giả André Lacroix – Tổng Giám đốc Tập đoàn Intertek"
     },
     "https://fbm.neu.edu.vn/emqi-er-ghi-dau-an-cung-google-student-ambassador-2026": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
@@ -738,6 +781,13 @@
       "status": "ai_rejected",
       "title": "F5: Somnia – Vùng kí ức đáng nhớ của K68 STQ"
     },
+    "https://fbm.neu.edu.vn/ghe-ban-truyen-thong-gop-nang-gom-yeu-thuong": {
+      "first_seen": "2026-12-29T21:44:17.314606+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "notified",
+      "title": "Ghé bàn truyền thông, góp nắng gom yêu thương"
+    },
     "https://fbm.neu.edu.vn/hoc-tu-thuc-tien-doanh-nghiep-sinh-vien-khoa-quan-tri-kinh-doanh-neu-trai-nghiem-chuoi-cung-ung-tinh-dau-xuat-khau-tai-techvina": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
@@ -751,6 +801,13 @@
       "source_type": "neu_rss",
       "status": "too_old",
       "title": "Hội nghị kiện toàn BCH Liên chi đoàn – Liên chi hội Khoa Quản trị Kinh doanh nhiệm kỳ 2025 – 2027"
+    },
+    "https://fbm.neu.edu.vn/lien-chi-hoi-sinh-vien-khoa-quan-tri-kinh-doanh-thong-bao-ket-qua-du-kien-xet-duyet-ho-so-sinh-vien-5-tot-cap-dai-hoc-nam-hoc-2025-2026": {
+      "first_seen": "2026-12-29T21:44:17.314606+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Liên chi hội sinh viên Khoa Quản trị Kinh doanh thông báo kết quả dự kiến xét duyệt hồ sơ ‘‘Sinh viên 5 tốt’’ cấp Đại học năm học 2025 – 2026"
     },
     "https://fbm.neu.edu.vn/merry-christmas-a-season-of-joy-and-love": {
       "first_seen": "2026-12-29T18:17:34.715184+07:00",
@@ -780,6 +837,13 @@
       "status": "prefilter_skipped",
       "title": "Recap EMQI Field Trip 2026 Phần 1: Khám phá làng gốm Bát Tràng"
     },
+    "https://fbm.neu.edu.vn/shutter-truoc-gio-g-induction-day-2026": {
+      "first_seen": "2026-12-29T21:44:17.314606+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Shutter – Trước giờ G Induction Day 2026"
+    },
     "https://fbm.neu.edu.vn/sinh-vien-esom-tham-quan-thuc-te-tai-tong-cong-ty-may-duc-giang-dugarco": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
@@ -800,6 +864,13 @@
       "source_type": "neu_rss",
       "status": "prefilter_skipped",
       "title": "Thầy và trò Khoa Quản trị Kinh doanh (NEU) giải mã sức hút và cơ hội việc làm ngành Quản trị trên sóng truyền hình quốc gia"
+    },
+    "https://fbm.neu.edu.vn/thu-ngo-chien-dich-tinh-nguyen-thuc-te-mua-dong-2027": {
+      "first_seen": "2026-12-29T21:44:17.314606+07:00",
+      "source_name": "Khoa Quản trị kinh doanh (FBM NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Thư ngỏ – Chiến dịch tình nguyện thực tế mùa đông 2027"
     },
     "https://fbm.neu.edu.vn/tuyen-sinh-dai-hoc-2027-cac-moc-thoi-gian-thi-sinh-can-luu-y": {
       "first_seen": "2026-12-06T09:40:16.779470+07:00",
@@ -3686,6 +3757,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-29T18:17:34.715184+07:00",
+  "updated_at": "2026-12-29T21:44:17.314606+07:00",
   "version": 1
 }
