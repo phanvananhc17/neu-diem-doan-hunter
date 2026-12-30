@@ -1131,6 +1131,13 @@
       "status": "too_old",
       "title": "Chuỗi hoạt động Guest Speaker tại Viện Đào tạo Quốc tế – NEU: Kết nối kiến thức học thuật với thực tiễn doanh nghiệp"
     },
+    "https://isme.neu.edu.vn/dung-doi-den-khi-hoan-hao-hanh-trinh-tu-b-bae-den-hoc-bong-toan-phan-nuoc-y-cua-le-thu-thuy": {
+      "first_seen": "2026-12-30T11:26:04.363541+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Đừng đợi đến khi hoàn hảo: Hành trình từ B-BAE đến học bổng toàn phần nước Ý của Lê Thu Thủy"
+    },
     "https://isme.neu.edu.vn/giai-bong-da-isme-cup-2026": {
       "first_seen": "2026-12-06T09:40:16.779470+07:00",
       "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
@@ -2671,6 +2678,13 @@
       "status": "prefilter_skipped",
       "title": "Đại học Kinh tế Quốc dân tổng kết công tác truyền thông năm 2026, định hướng nhiệm vụ năm 2027"
     },
+    "https://neu.edu.vn/dang-bo-dai-hoc-kinh-te-quoc-dan-va-pgs-ts-bui-duc-tho-vinh-du-nhan-bang-khen-cua-thanh-uy-ha-noi-ve-cong-tac-xay-dung-dang-nam-2026": {
+      "first_seen": "2026-12-30T11:26:04.363541+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Đảng bộ Đại học Kinh tế Quốc dân và PGS.TS Bùi Đức Thọ vinh dự nhận Bằng khen của Thành ủy Hà Nội về công tác xây dựng Đảng năm 2026"
+    },
     "https://neu.edu.vn/doan-cong-tac-cua-nha-truong-tham-hoi-dong-vien-va-kiem-tra-tinh-hinh-hoc-tap-cua-sinh-vien-chuong-trinh-tien-tien-chat-luong-cao-va-pohe-tai-trung-tam-giao-duc-quoc-phong-2-tai-xuan-hoa": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Cổng thông tin NEU - Đoàn Hội",
@@ -3757,6 +3771,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-30T07:46:09.370628+07:00",
+  "updated_at": "2026-12-30T11:26:04.363541+07:00",
   "version": 1
 }
