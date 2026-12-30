@@ -3021,6 +3021,20 @@
       "status": "prefilter_skipped",
       "title": "Thông báo về kết quả thẩm định hồ sơ ứng viên tuyển dụng lao động năm 2026 và tổ chức gặp gỡ ứng viên đạt yêu cầu dự tuyển"
     },
+    "https://neu.edu.vn/thong-bao-ve-viec-kiem-tra-danh-gia-nang-luc-chuyen-mon-ung-vien-tuyen-dung-nguoi-lao-dong-nam-2026": {
+      "first_seen": "2026-12-30T15:00:21.774973+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Thông báo về việc kiểm tra, đánh giá năng lực chuyên môn ứng viên tuyển dụng người lao động năm 2026"
+    },
+    "https://neu.edu.vn/thong-bao-ve-viec-nop-le-phi-du-thi-tuyen-dung-nguoi-lao-dong-nam-2026": {
+      "first_seen": "2026-12-30T15:00:21.774973+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Thông báo về việc nộp lệ phí dự thi tuyển dụng người lao động năm 2026"
+    },
     "https://neu.edu.vn/thong-bao-ve-viec-tang-lich-nam-moi-2027-cho-can-bo-vien-chuc-nguoi-lao-dong-va-sinh-vien-dai-hoc-he-chinh-quy": {
       "first_seen": "2026-12-25T11:25:22.789450+07:00",
       "source_name": "Cổng thông tin NEU - Tin tức chung",
@@ -3771,6 +3785,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-30T11:26:04.363541+07:00",
+  "updated_at": "2026-12-30T15:00:21.774973+07:00",
   "version": 1
 }
