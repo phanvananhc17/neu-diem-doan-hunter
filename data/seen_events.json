@@ -333,6 +333,13 @@
       "status": "too_old",
       "title": "Sinh viên E-BBA & E-BDB trải nghiệm thực tế tại Nhà máy Nutricare: Khi lý thuyết Quản trị gặp gỡ thực tiễn ngành dinh dưỡng y học"
     },
+    "https://bsneu.neu.edu.vn/sinh-vien-vien-quan-tri-kinh-doanh-dai-hoc-kinh-te-quoc-dan-voi-buoi-phong-van-tren-kenh-amazing-shenzhen-dai-shenzhen-daily": {
+      "first_seen": "2027-01-01T01:06:43.744043+07:00",
+      "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "SINH VIÊN VIỆN QUẢN TRỊ KINH DOANH- ĐẠI HỌC KINH TẾ QUỐC DÂN VỚI BUỔI PHỎNG VẤN TRÊN KÊNH AMAZING SHENZHEN, ĐÀI SHENZHEN DAILY"
+    },
     "https://bsneu.neu.edu.vn/tac-dong-cua-chat-luong-dich-vu-den-y-dinh-quay-lai-cua-khach-hang-doi-voi-doanh-nghiep-fnb-tai-ha-noi-ham-y-quan-tri-cho-la-passion-group": {
       "first_seen": "2026-12-14T22:51:24.902508+07:00",
       "source_name": "Viện Quản trị Kinh doanh (BSNEU)",
@@ -3869,6 +3876,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-31T21:47:28.852000+07:00",
+  "updated_at": "2027-01-01T01:06:43.744043+07:00",
   "version": 1
 }
