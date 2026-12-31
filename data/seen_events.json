@@ -1138,6 +1138,13 @@
       "status": "ai_rejected",
       "title": "Bootcamp 12/2026: Một tuần rèn luyện, trưởng thành và lưu giữ những dấu ấn tuổi trẻ"
     },
+    "https://isme.neu.edu.vn/bootcamp-2026-nhung-dau-an-truong-thanh-qua-loi-ke-cua-nguoi-dong-hanh": {
+      "first_seen": "2026-12-31T18:12:18.854434+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Bootcamp 2026: Những dấu ấn trưởng thành qua lời kể của người đồng hành."
+    },
     "https://isme.neu.edu.vn/chuoi-hoat-dong-guest-speaker-tai-vien-dao-tao-quoc-te-neu-ket-noi-kien-thuc-hoc-thuat-voi-thuc-tien-doanh-nghiep": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
@@ -1173,6 +1180,13 @@
       "status": "too_old",
       "title": "Học viên Thạc sĩ Quốc tế IMD@NEU tham quan thực tế tại Công viên Logistics Viettel Lạng Sơn"
     },
+    "https://isme.neu.edu.vn/imd-global-alumni-business-connect-2026-tu-ket-noi-cong-dong-den-kien-tao-nhung-gia-tri-di-san": {
+      "first_seen": "2026-12-31T18:12:18.854434+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "IMD Global Alumni & Business Connect 2026: Từ kết nối cộng đồng đến kiến tạo những giá trị di sản"
+    },
     "https://isme.neu.edu.vn/imp-mua-thu-2026-kham-pha-cong-nghe-tim-hieu-tu-duy-doi-moi-tai-panasonic-vietnam": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
@@ -1193,6 +1207,13 @@
       "source_type": "neu_rss",
       "status": "ai_rejected",
       "title": "ISME Basketball Open Cup Season 3: Chính thức khai màn – sẵn sàng cho những cuộc đối đầu đầy kịch tính"
+    },
+    "https://isme.neu.edu.vn/isme-cup-2026-nhung-man-tranh-tai-kich-tinh-va-cuoc-dua-day-bat-ngo-tren-hanh-trinh-tim-kiem-nha-vo-dich": {
+      "first_seen": "2026-12-31T18:12:18.854434+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "ISME CUP 2026: Những màn tranh tài kịch tính và cuộc đua đầy bất ngờ trên hành trình tìm kiếm nhà vô địch"
     },
     "https://isme.neu.edu.vn/ket-noi-van-hoa-chia-se-tri-thuc-giua-sinh-vien-isme-va-hoc-vien-executive-mba-dh-boise-state": {
       "first_seen": "2026-12-14T19:15:26.886602+07:00",
@@ -1228,6 +1249,13 @@
       "source_type": "neu_rss",
       "status": "ai_rejected",
       "title": "Lễ Tốt nghiệp iPhD@NEU khóa 1 và IMD@NEU khóa 5: Từ giảng đường đến những hành trình vươn xa"
+    },
+    "https://isme.neu.edu.vn/merry-christmas-and-happy-new-year-2027-isme-gui-loi-tri-an-va-chuc-mung-nam-moi": {
+      "first_seen": "2026-12-31T18:12:18.854434+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Merry Christmas and Happy New Year 2027: ISME gửi lời tri ân và chúc mừng năm mới"
     },
     "https://isme.neu.edu.vn/mid-term-review-imp-thu-2026-hanh-trinh-dong-hanh-cham-soc-than-tam-tri-de-phat-trien-ben-vung": {
       "first_seen": "2026-12-06T09:40:16.779470+07:00",
@@ -1298,6 +1326,13 @@
       "source_type": "neu_rss",
       "status": "prefilter_skipped",
       "title": "Tổng kết hành trình 5 dự án quốc tế tại Việt Nam giữa sinh viên ISME và học viên Executive MBA, ĐH Boise State"
+    },
+    "https://isme.neu.edu.vn/tong-ket-hoat-dong-tu-van-tuyen-sinh-ibdneu-thang-12-2026-mo-rong-ket-noi-dong-hanh-cung-hoc-sinh-tren-hanh-trinh-dinh-huong-tuong-lai": {
+      "first_seen": "2026-12-31T18:12:18.854434+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Chuỗi hoạt động tư vấn tuyển sinh IBD@NEU tháng 12/2026: Mở rộng kết nối, đồng hành cùng học sinh"
     },
     "https://jobs.neu.edu.vn/posts/mot-so-kinh-nghiem-danh-cho-nguoi-moi-di-lam-202511211031": {
       "first_seen": "2026-12-06T09:40:16.779470+07:00",
@@ -2629,6 +2664,13 @@
       "status": "ai_rejected",
       "title": "70 năm Viện Ngân hàng – Tài chính: Bản lĩnh tiên phong, khát vọng đổi mới và dẫn dắt"
     },
+    "https://neu.edu.vn/chuc-mung-nam-moi-2027": {
+      "first_seen": "2026-12-31T18:12:18.854434+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Chúc mừng năm mới 2027"
+    },
     "https://neu.edu.vn/dai-hoc-kinh-te-quoc-dan-day-manh-hop-tac-voi-dai-hoc-khoa-hoc-ung-dung-koblenz-duc": {
       "first_seen": "2026-12-21T11:26:31.136732+07:00",
       "source_name": "Cổng thông tin NEU - Tin tức chung",
@@ -2999,6 +3041,13 @@
       "source_type": "neu_rss",
       "status": "prefilter_skipped",
       "title": "Quyết định về việc ban hành Quy chế đào tạo trình độ đại học của Đại học Kinh tế Quốc dân"
+    },
+    "https://neu.edu.vn/quyet-dinh-ve-viec-ban-hanh-thong-tin-tuyen-sinh-dai-hoc-nam-2027-cua-dai-hoc-kinh-te-quoc-dan": {
+      "first_seen": "2026-12-31T18:12:18.854434+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "prefilter_skipped",
+      "title": "Quyết định về việc ban hành Thông tin tuyển sinh đại học năm 2027 của Đại học Kinh tế Quốc dân"
     },
     "https://neu.edu.vn/ron-rang-khong-khi-trong-ngay-nhap-hoc-dau-tien-cho-sinh-vien-k61-1": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
@@ -3820,6 +3869,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-31T15:05:14.171998+07:00",
+  "updated_at": "2026-12-31T18:12:18.854434+07:00",
   "version": 1
 }
