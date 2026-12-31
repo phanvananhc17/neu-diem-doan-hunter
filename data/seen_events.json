@@ -1124,6 +1124,13 @@
       "status": "prefilter_skipped",
       "title": "BootCamp 12/2026 – Danh sách chia Đơn vị, Phòng, Xe và Lịch trình"
     },
+    "https://isme.neu.edu.vn/bootcamp-12-2026-mot-tuan-ren-luyen-truong-thanh-va-luu-giu-nhung-dau-an-tuoi-tre": {
+      "first_seen": "2026-12-31T11:26:12.976908+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Bootcamp 12/2026: Một tuần rèn luyện, trưởng thành và lưu giữ những dấu ấn tuổi trẻ"
+    },
     "https://isme.neu.edu.vn/chuoi-hoat-dong-guest-speaker-tai-vien-dao-tao-quoc-te-neu-ket-noi-kien-thuc-hoc-thuat-voi-thuc-tien-doanh-nghiep": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
@@ -1165,6 +1172,13 @@
       "source_type": "neu_rss",
       "status": "too_old",
       "title": "IMP mùa Thu 2026 – Khám phá công nghệ, tìm hiểu tư duy đổi mới tại Panasonic Vietnam"
+    },
+    "https://isme.neu.edu.vn/iochristmas-2026-wintopia-gan-ket-mua-le-hoi-luu-giu-dau-an-thanh-xuan-isme": {
+      "first_seen": "2026-12-31T11:26:12.976908+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "IOChristmas 2026: Wintopia – Gắn kết mùa lễ hội, lưu giữ dấu ấn thanh xuân ISME"
     },
     "https://isme.neu.edu.vn/ket-noi-van-hoa-chia-se-tri-thuc-giua-sinh-vien-isme-va-hoc-vien-executive-mba-dh-boise-state": {
       "first_seen": "2026-12-14T19:15:26.886602+07:00",
@@ -2706,6 +2720,13 @@
       "status": "prefilter_skipped",
       "title": "GS.TS Tô Trung Thành: Kinh tế số phải tạo ra động lực tăng trưởng mới"
     },
+    "https://neu.edu.vn/hoi-nghi-doi-thoai-giua-lanh-dao-dai-hoc-kinh-te-quoc-dan-voi-sinh-vien-nam-2026": {
+      "first_seen": "2026-12-31T11:26:12.976908+07:00",
+      "source_name": "Cổng thông tin NEU - Tin tức chung",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Hội nghị đối thoại giữa lãnh đạo Đại học Kinh tế Quốc dân với sinh viên năm 2026"
+    },
     "https://neu.edu.vn/hoi-nghi-so-ket-ky-thu-nam-2026-va-trien-khai-ke-hoach-dao-tao-ky-xuan-nam-2027": {
       "first_seen": "2026-12-29T18:17:34.715184+07:00",
       "source_name": "Cổng thông tin NEU - Tin tức chung",
@@ -3785,6 +3806,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-31T07:43:43.055638+07:00",
+  "updated_at": "2026-12-31T11:26:12.976908+07:00",
   "version": 1
 }
