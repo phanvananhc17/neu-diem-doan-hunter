@@ -879,6 +879,13 @@
       "status": "ai_rejected",
       "title": "Tuyển sinh đại học 2027: Các mốc thời gian thí sinh cần lưu ý"
     },
+    "https://fda.neu.edu.vn/dai-hoc-quoc-lap-thanh-cong-ncku-dai-loan-tham-va-lam-viec-tai-truong-cong-nghe-neu": {
+      "first_seen": "2026-12-31T15:05:14.171998+07:00",
+      "source_name": "Khoa Khoa học dữ liệu & AI (FDA NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "Đại học Quốc lập Thành Công (NCKU, Đài Loan) thăm và làm việc tại Trường Công nghệ – NEU"
+    },
     "https://fda.neu.edu.vn/doi-tuyen-neu-xep-thu-5-tai-icpc-asia-jakarta-regional-2026-ca-3-thanh-vien-deu-la-sinh-vien-fda": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
       "source_name": "Khoa Khoa học dữ liệu & AI (FDA NEU)",
@@ -1179,6 +1186,13 @@
       "source_type": "neu_rss",
       "status": "ai_rejected",
       "title": "IOChristmas 2026: Wintopia – Gắn kết mùa lễ hội, lưu giữ dấu ấn thanh xuân ISME"
+    },
+    "https://isme.neu.edu.vn/isme-basketball-open-cup-season-3-chinh-thuc-khai-man-san-sang-cho-nhung-cuoc-doi-dau-day-kich-tinh": {
+      "first_seen": "2026-12-31T15:05:14.171998+07:00",
+      "source_name": "Viện Đào tạo Quốc tế (ISME NEU)",
+      "source_type": "neu_rss",
+      "status": "ai_rejected",
+      "title": "ISME Basketball Open Cup Season 3: Chính thức khai màn – sẵn sàng cho những cuộc đối đầu đầy kịch tính"
     },
     "https://isme.neu.edu.vn/ket-noi-van-hoa-chia-se-tri-thuc-giua-sinh-vien-isme-va-hoc-vien-executive-mba-dh-boise-state": {
       "first_seen": "2026-12-14T19:15:26.886602+07:00",
@@ -3806,6 +3820,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2026-12-31T11:26:12.976908+07:00",
+  "updated_at": "2026-12-31T15:05:14.171998+07:00",
   "version": 1
 }
