@@ -984,6 +984,13 @@
       "status": "too_old",
       "title": "VNPT AI đồng hành cùng chương trình chào tân sinh viên K68 của Khoa Khoa học Dữ liệu và Trí tuệ Nhân tạo"
     },
+    "https://ffl.neu.edu.vn/vi/thong-bao/%EF%B8%8F-recap-nhung-khoanh-khac-ruc-ro-cua-ffl-tai-hoi-trai-tuoi-tre-neu": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Ngoại ngữ kinh tế NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "🏕️ RECAP NHỮNG KHOẢNH KHẮC RỰC RỠ CỦA FFL TẠI HỘI TRẠI TUỔI TRẺ NEU!"
+    },
     "https://ffl.neu.edu.vn/vi/thong-bao/buoi-gap-mat-vong-teamwork-tuyen-cong-tac-vien-bch-lien-chi-doan-khoa-ngoai-ngu-kinh-te": {
       "first_seen": "2026-12-09T08:11:50.632539+07:00",
       "source_name": "Khoa Ngoại ngữ kinh tế NEU",
@@ -1018,6 +1025,27 @@
       "source_type": "neu_web",
       "status": "prefilter_skipped",
       "title": "MỘT NGÀY GẶP GỠ – LAN TỎA NIỀM VUI, CHÀO MỪNG NGÀY 20/11"
+    },
+    "https://ffl.neu.edu.vn/vi/thong-bao/ngay-hoi-nghe-nghiep-cepm-future-makers-2-0-inside-the-world-of-work": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Ngoại ngữ kinh tế NEU",
+      "source_type": "neu_web",
+      "status": "ai_rejected",
+      "title": "💼 NGÀY HỘI NGHỀ NGHIỆP CEPM FUTURE MAKERS 2.0 – INSIDE THE WORLD OF WORK"
+    },
+    "https://ffl.neu.edu.vn/vi/thong-bao/nhin-lai-buoi-gap-mat-cac-tan-cong-tac-vien-bch-lien-chi-doan-khoa-ngoai-ngu-kinh-te-nhiem-ky-2026-2027": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Ngoại ngữ kinh tế NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "NHÌN LẠI BUỔI GẶP MẶT CÁC TÂN CỘNG TÁC VIÊN BCH LIÊN CHI ĐOÀN KHOA NGOẠI NGỮ KINH TẾ NHIỆM KỲ 2026–2027"
+    },
+    "https://ffl.neu.edu.vn/vi/thong-bao/recap-tap-huan-can-bo-doan-nam-2026-forever-young-vuot-gio-vuon-xa": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Ngoại ngữ kinh tế NEU",
+      "source_type": "neu_web",
+      "status": "ai_rejected",
+      "title": "RECAP TẬP HUẤN CÁN BỘ ĐOÀN NĂM 2026: FOREVER YOUNG – VƯỢT GIÓ, VƯƠN XA"
     },
     "https://fit.neu.edu.vn/calendar": {
       "first_seen": "2026-12-05T11:32:56.995032+07:00",
@@ -1460,6 +1488,20 @@
       "status": "prefilter_skipped",
       "title": "Hoạt động sinh viên"
     },
+    "https://khoabatdongsan.neu.edu.vn/vi/thong-bao-4410/quyet-dinh-ve-viec-sua-doi-bo-sung-mot-so-dieu-cua-quy-che-tuyen-sinh-dai-hoc-cua-dai-hoc-kinh-te-quoc-dan": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Bất động sản & KTTN NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Quyết định về việc sửa đổi, bổ sung một số điều của Quy chế tuyển sinh đại học của Đại học Kinh tế Quốc dân"
+    },
+    "https://khoabatdongsan.neu.edu.vn/vi/thong-bao-4410/thong-bao-nghi-tet-duong-lich-nam-2027-2237": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Bất động sản & KTTN NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Thông báo nghỉ Tết Dương lịch năm 2027"
+    },
     "https://khoabatdongsan.neu.edu.vn/vi/thong-bao-4410/thong-bao-so-2920-dkhtqd-qldt-ve-viec-to-chuc-cho-sinh-vien-dai-hoc-chinh-quy-hoc-giao-duc-quoc-phong-va-an-ninh-ky-xuan-nam-2027-3311": {
       "first_seen": "2026-12-09T08:11:50.632539+07:00",
       "source_name": "Khoa Bất động sản & KTTN NEU",
@@ -1481,6 +1523,20 @@
       "status": "prefilter_skipped",
       "title": "Thông báo Số: 2975/TB-ĐHKTQD V/v Điều chỉnh lịch công tác để tổ chức hoạt động kỷ niệm 44 năm ngày Nhà giáo Việt Nam 20-11"
     },
+    "https://khoabatdongsan.neu.edu.vn/vi/thong-bao-4410/thong-bao-v-v-phan-luong-giao-thong-phuc-vu-thi-cong-pha-do-tai-khu-vuc-cong-207-giai-phong-dai-hoc-kinh-te-quoc-dan-2539": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Bất động sản & KTTN NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Thông báo v/v phân luồng giao thông phục vụ thi công phá dỡ tại khu vực cổng 207 Giải Phóng - Đại học Kinh tế Quốc dân"
+    },
+    "https://khoabatdongsan.neu.edu.vn/vi/thong-bao-4410/thong-bao-ve-ket-qua-tham-dinh-ho-so-ung-vien-tuyen-dung-lao-dong-nam-2026-va-to-chuc-gap-go-ung-vien-dat-yeu-cau-du-tuyen-2434": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Bất động sản & KTTN NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Thông báo về kết quả thẩm định hồ sơ ứng viên tuyển dụng lao động năm 2026 và tổ chức gặp gỡ ứng viên đạt yêu cầu dự tuyển"
+    },
     "https://khoabatdongsan.neu.edu.vn/vi/thong-bao-4410/thong-bao-ve-viec-dang-ky-hoc-cung-luc-hai-chuong-trinh-dot-1-nam-2027-danh-cho-sinh-vien-dai-hoc-chinh-quy-0619": {
       "first_seen": "2026-12-09T08:11:50.632539+07:00",
       "source_name": "Khoa Bất động sản & KTTN NEU",
@@ -1494,6 +1550,20 @@
       "source_type": "neu_web",
       "status": "prefilter_skipped",
       "title": "Anh hùng lao động Lê Văn Tam cựu sinh viên ngành Kinh tế nông nghiệp khóa 9 về thăm Khoa"
+    },
+    "https://khoabatdongsan.neu.edu.vn/vi/tin-tuc-737/bai-phat-bieu-khai-mac-hoi-thao-khoa-hoc-cua-lanh-dao-so-khoa-hoc-va-cong-nghe-tinh-thanh-hoa": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Bất động sản & KTTN NEU",
+      "source_type": "neu_web",
+      "status": "ai_rejected",
+      "title": "Bài phát biểu khai mạc Hội thảo khoa học của Lãnh đạo Sở Khoa học và Công nghệ tỉnh Thanh Hóa"
+    },
+    "https://khoabatdongsan.neu.edu.vn/vi/tin-tuc-737/bao-ve-khoa-luan-tot-nghiep-cac-nganh-kinh-te-nong-nghiep-kinh-doanh-nong-nghiep-va-kinh-te-tai-nguyen-hoc-ky-thu-nam-2026": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Bất động sản & KTTN NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Bảo vệ khóa luận tốt nghiệp các ngành Kinh tế nông nghiệp, Kinh doanh nông nghiệp và Kinh tế tài nguyên, học kỳ Thu năm 2026"
     },
     "https://khoabatdongsan.neu.edu.vn/vi/tin-tuc-737/buoi-sinh-hoat-khoa-hoc-gop-y-de-an-tot-nghiep-cho-hoc-vien-cao-hoc": {
       "first_seen": "2026-12-09T08:11:50.632539+07:00",
@@ -1509,6 +1579,13 @@
       "status": "ai_rejected",
       "title": "Chung kết Cuộc thi \"Tìm kiếm ý tưởng khởi nghiệp và đổi mới sáng tạo trong Kinh doanh nông nghiệp AGRIUP 2026 – THE SMARTESIS”"
     },
+    "https://khoabatdongsan.neu.edu.vn/vi/tin-tuc-737/dai-hoi-lan-thu-ix-nhiem-ky-2026-2031-lien-hiep-hoi-khoa-hoc-ky-thuat-ha-noi": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Bất động sản & KTTN NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "ĐẠI HỘI LẦN THỨ IX (NHIỆM KỲ 2026 – 2031) LIÊN HIỆP HỘI KHOA HỌC KỸ THUẬT HÀ NỘI"
+    },
     "https://khoabatdongsan.neu.edu.vn/vi/tin-tuc-737/hoi-nghi-doi-thoai-giua-lanh-dao-khoa-voi-sinh-vien-nam-2026": {
       "first_seen": "2026-12-09T08:11:50.632539+07:00",
       "source_name": "Khoa Bất động sản & KTTN NEU",
@@ -1516,12 +1593,26 @@
       "status": "prefilter_skipped",
       "title": "Hội nghị đối thoại giữa Lãnh đạo Khoa với sinh viên, năm 2026"
     },
+    "https://khoabatdongsan.neu.edu.vn/vi/tin-tuc-737/hoi-thao-khoa-hoc-mo-hinh-phat-trien-cum-lien-ket-nganh-theo-chuoi-gia-tri-san-pham-dua-tinh-thanh-hoa-den-nam-2030-dinh-huong-den-nam-2040": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Bất động sản & KTTN NEU",
+      "source_type": "neu_web",
+      "status": "ai_rejected",
+      "title": "Hội thảo khoa học “Mô hình phát triển cụm liên kết ngành theo chuỗi giá trị sản phẩm dứa tỉnh Thanh Hóa đến năm 2030, định hướng đến năm 2040”"
+    },
     "https://khoabatdongsan.neu.edu.vn/vi/tin-tuc-737/le-ket-nap-dang-vien-moi-nam-2026": {
       "first_seen": "2026-12-09T08:11:50.632539+07:00",
       "source_name": "Khoa Bất động sản & KTTN NEU",
       "source_type": "neu_web",
       "status": "prefilter_skipped",
       "title": "Lễ kết nạp đảng viên mới năm 2026"
+    },
+    "https://khoabatdongsan.neu.edu.vn/vi/tin-tuc-737/phien-hop-hoi-dong-tu-danh-gia-cap-co-so-nhiem-vu-khoa-hoc-va-cong-nghe-cap-tinh": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Bất động sản & KTTN NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Phiên họp Hội đồng tự đánh giá cấp cơ sở nhiệm vụ khoa học và công nghệ cấp tỉnh"
     },
     "https://khoadautu.neu.edu.vn/vi/thong-tin-tuyen-sinh-2462/dai-hoc-kinh-te-quoc-dan-nhieu-nganh-hoc-thuoc-nhom-cong-nghe-chien-luoc-duoc-huong-chinh-sach-hoc-bong-theo-nghi-dinh-179-cua-chinh-phu-3424": {
       "first_seen": "2026-12-09T08:11:50.632539+07:00",
@@ -1642,12 +1733,26 @@
       "status": "prefilter_skipped",
       "title": "Đại học Kinh tế Quốc dân tổ chức Hội nghị Công giới năm 2026: Kết nối doanh nghiệp, tổ chức – Đồng kiến tạo tri thức"
     },
+    "https://khoahoc.neu.edu.vn/vi/ban-tin-khcn/dai-hoc-kinh-te-quoc-dan-to-chuc-hoi-thao-quoc-te-ve-chuyen-doi-so-va-ngon-ngu-doi-voi-linh-vuc-kinh-doanh-kinh-te-trong-boi-canh-moi": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Phòng Quản lý Khoa học NEU",
+      "source_type": "neu_web",
+      "status": "ai_rejected",
+      "title": "Đại học Kinh tế Quốc dân tổ chức Hội thảo quốc tế về chuyển đổi số và ngôn ngữ đối với lĩnh vực kinh doanh, kinh tế trong bối cảnh mới"
+    },
     "https://khoahoc.neu.edu.vn/vi/ban-tin-khcn/hoi-nghi-cong-tac-co-van-hoc-tap-nam-2026-doi-moi-phuong-thuc-tu-van-nang-cao-chat-luong-ho-tro-nguoi-hoc-4333": {
       "first_seen": "2026-12-09T08:11:50.632539+07:00",
       "source_name": "Phòng Quản lý Khoa học NEU",
       "source_type": "neu_web",
       "status": "prefilter_skipped",
       "title": "Hội nghị công tác cố vấn học tập năm 2026: Đổi mới phương thức tư vấn, nâng cao chất lượng hỗ trợ người học"
+    },
+    "https://khoahoc.neu.edu.vn/vi/ban-tin-khcn/hoi-thao-khoa-hoc-quoc-te-riarf-2026-ke-toan-quan-tri-va-phat-trien-ben-vung-tai-cac-nen-kinh-te-moi-noi": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Phòng Quản lý Khoa học NEU",
+      "source_type": "neu_web",
+      "status": "ai_rejected",
+      "title": "Hội thảo khoa học quốc tế RIARF 2026: Kế toán, quản trị và phát triển bền vững tại các nền kinh tế mới nổi"
     },
     "https://khoahoc.neu.edu.vn/vi/ban-tin-khcn/hoi-thao-khoa-hoc-xu-the-phat-trien-nhan-luc-cac-nganh-ve-thuong-mai-va-kinh-te-quoc-te": {
       "first_seen": "2026-12-20T17:58:37.325077+07:00",
@@ -1684,6 +1789,13 @@
       "status": "ai_rejected",
       "title": "Tọa đàm kết nối mạng lưới chuyên gia nhân sự và nâng cao khả năng có việc làm của sinh viên"
     },
+    "https://khoahoc.neu.edu.vn/vi/neu-tren-truyen-thong/baodautu-vn-dua-khoa-hoc-cong-nghe-vao-dong-chay-tang-truong-tham-gia-pv-pgs-ts-nguyen-thuong-lang": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Phòng Quản lý Khoa học NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Baodautu.vn: Đưa khoa học, công nghệ vào dòng chảy tăng trưởng. Tham gia PV: PGS.TS Nguyễn Thường Lạng"
+    },
     "https://khoahoc.neu.edu.vn/vi/neu-tren-truyen-thong/baodautu-vn-kinh-te-so-phai-tao-ra-dong-luc-tang-truong-moi-gs-ts-to-trung-thanh": {
       "first_seen": "2026-12-17T04:33:18.496201+07:00",
       "source_name": "Phòng Quản lý Khoa học NEU",
@@ -1719,6 +1831,13 @@
       "status": "prefilter_skipped",
       "title": "Dantri.com.vn: Việt Nam - Hoa Kỳ kết thúc đàm phán thuế đối ứng: Thêm nhiều cơ hội hợp tác. Tham gia PV: PGS.TS Nguyễn Thường Lạng"
     },
+    "https://khoahoc.neu.edu.vn/vi/neu-tren-truyen-thong/kinhte-congthuong-vn-khoi-thong-nguon-luc-kinh-te-tu-nhan-tao-suc-bat-tu-nam-apec-2027-pgs-ts-nguyen-thuong-lang": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Phòng Quản lý Khoa học NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Kinhte.congthuong.vn: Khơi thông nguồn lực kinh tế tư nhân, tạo sức bật từ năm APEC 2027. PGS.TS Nguyễn Thường Lạng"
+    },
     "https://khoahoc.neu.edu.vn/vi/neu-tren-truyen-thong/laodong-vn-chuan-hoa-vi-tri-viec-lam-tinh-gon-bien-che-de-nang-cao-hieu-qua-phuc-vu-nguoi-dan-tham-gia-pv-pgs-ts-nguyen-thuong-lang": {
       "first_seen": "2026-12-20T17:58:37.325077+07:00",
       "source_name": "Phòng Quản lý Khoa học NEU",
@@ -1747,12 +1866,26 @@
       "status": "prefilter_skipped",
       "title": "Petrovietnam.petrotimes.vn: GS.TS Trần Thọ Đạt: PETROVIETNAM góp phần bảo vệ thành quả tăng trưởng của nền kinh tế"
     },
+    "https://khoahoc.neu.edu.vn/vi/neu-tren-truyen-thong/tapchikinhtetaichinh-vn-chuyen-suc-bat-dia-phuong-thanh-dong-luc-phat-trien-ben-vung-tham-gia-pv-pgs-ts-nguyen-thuong-lang": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Phòng Quản lý Khoa học NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Tapchikinhtetaichinh.vn: Chuyển sức bật địa phương thành động lực phát triển bền vững. Tham gia PV: PGS.TS Nguyễn Thường Lạng"
+    },
     "https://khoahoc.neu.edu.vn/vi/neu-tren-truyen-thong/tapchikinhtetaichinh-vn-tao-hieu-ung-cong-huong-cho-tang-truong-kinh-te-nho-hiep-dinh-art-tham-gia-pv-pgs-ts-nguyen-thuong-lang": {
       "first_seen": "2026-12-20T17:58:37.325077+07:00",
       "source_name": "Phòng Quản lý Khoa học NEU",
       "source_type": "neu_web",
       "status": "prefilter_skipped",
       "title": "Tapchikinhtetaichinh.vn: Tạo hiệu ứng cộng hưởng cho tăng trưởng kinh tế nhờ Hiệp định ART. Tham gia PV: PGS.TS Nguyễn Thường Lạng"
+    },
+    "https://khoahoc.neu.edu.vn/vi/neu-tren-truyen-thong/thanhnien-vn-tinh-toan-ky-truoc-khi-khoi-phuc-thue-xang-dau-tham-gia-pv-pgs-ts-nguyen-thuong-lang": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Phòng Quản lý Khoa học NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Thanhnien.vn: Tính toán kỹ trước khi khôi phục thuế xăng dầu. Tham gia PV: PGS.TS Nguyễn Thường Lạng"
     },
     "https://khoahoc.neu.edu.vn/vi/neu-tren-truyen-thong/thoibaotaichinhvietnam-vn-nghi-quyet-57-nq-tw-khoi-mo-dong-luc-tang-truong-moi-tu-khoa-hoc-cong-nghe-pgs-ts-nguyen-thuong-lang": {
       "first_seen": "2026-12-09T08:11:50.632539+07:00",
@@ -1774,6 +1907,13 @@
       "source_type": "neu_web",
       "status": "prefilter_skipped",
       "title": "Vietnamfinance.vn: Fed thắt chặt tiền tệ, Việt Nam chịu thêm sức ép điều hành tỷ giá và lãi suất. Trả lời PV: PGS.TS Nguyễn Thường Lạng"
+    },
+    "https://khoahoc.neu.edu.vn/vi/neu-tren-truyen-thong/vietnamnet-vn-quan-ly-cong-chuc-theo-vi-tri-viec-lam-bo-tu-duy-binh-quan-tra-luong-theo-ket-qua-tham-gia-pv-pgs-ts-nguyen-thuong-lang": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Phòng Quản lý Khoa học NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Vietnamnet.vn: Quản lý công chức theo vị trí việc làm, bỏ tư duy bình quân, trả lương theo kết quả. Tham gia PV: PGS.TS Nguyễn Thường Lạng"
     },
     "https://khoahoc.neu.edu.vn/vi/neu-tren-truyen-thong/vtcnews-vn-apec-2027-cu-hich-hut-dong-von-fdi-the-he-moi-pgs-ts-nguyen-thuong-lang": {
       "first_seen": "2026-12-09T08:11:50.632539+07:00",
@@ -1838,6 +1978,20 @@
       "status": "prefilter_skipped",
       "title": "70 NĂM TRỌN VẸN MỘT LÒNG TRI ÂN 💐"
     },
+    "https://khoakhpt.neu.edu.vn/vi/tin-tuc-1591/buoi-doi-thoai-giua-lanh-dao-va-sinh-vien-khoa-ke-hoach-va-phat-trien-nam-hoc-2026-2027": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Kế hoạch & Phát triển NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "📢 BUỔI ĐỐI THOẠI GIỮA LÃNH ĐẠO VÀ SINH VIÊN KHOA KẾ HOẠCH VÀ PHÁT TRIỂN NĂM HỌC 2026 - 2027"
+    },
+    "https://khoakhpt.neu.edu.vn/vi/tin-tuc-1591/cepm-future-makers-2-0-inside-the-world-of-work": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Kế hoạch & Phát triển NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "CEPM FUTURE MAKERS 2.0 – INSIDE THE WORLD OF WORK"
+    },
     "https://khoakhpt.neu.edu.vn/vi/tin-tuc-1591/hanh-trinh-70-nam-tu-hao-khoa-ke-hoach-va-phat-trien-1956-2026": {
       "first_seen": "2026-12-09T08:11:50.632539+07:00",
       "source_name": "Khoa Kế hoạch & Phát triển NEU",
@@ -1893,6 +2047,20 @@
       "source_type": "neu_web",
       "status": "prefilter_skipped",
       "title": "LỊCH CÔNG TÁC TUẦN 51 NĂM 2026 (Từ ngày 14/12/2026 đến ngày 20/12 /2026)"
+    },
+    "https://khoaluat.neu.edu.vn/vi/lich-tuan-905/lich-cong-tac-tuan-52-nam-2026-tu-ngay-21-12-2026-den-ngay-27-12-2026-4639": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Luật NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Lịch công tác tuần 52 năm 2026 (Từ ngày 21/12/2026 đến ngày 27/12/2026)"
+    },
+    "https://khoaluat.neu.edu.vn/vi/lich-tuan-905/lich-cong-tac-tuan-53-nam-2026-tu-ngay-28-12-2026-den-ngay-03-01-2027": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Luật NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "LỊCH CÔNG TÁC TUẦN 53 NĂM 2026 (Từ ngày 28/12/2026 đến ngày 03/01/2027)"
     },
     "https://khoaluat.neu.edu.vn/vi/thong-bao-0120/hoi-nghi-doi-thoai-giua-lanh-dao-va-sinh-vien-khoa-luat": {
       "first_seen": "2026-12-17T04:33:18.496201+07:00",
@@ -2076,6 +2244,13 @@
       "status": "prefilter_skipped",
       "title": "Đội tuyển Đại học Kinh tế Quốc dân xuất sắc xếp thứ 5 tại kỳ thi ICPC Asia Jakarta Regional 2026"
     },
+    "https://khoamarketing.neu.edu.vn/vi/tin-tuc-su-kien-2258/hoi-nghi-doi-thoai-giua-lanh-dao-dai-hoc-kinh-te-quoc-dan-voi-sinh-vien-nam-2026-5434": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Marketing NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "Hội nghị đối thoại giữa lãnh đạo Đại học Kinh tế Quốc dân với sinh viên năm 2026"
+    },
     "https://khoamarketing.neu.edu.vn/vi/tin-tuc-su-kien-2258/ke-hoach-thuc-tap-tot-nghiep-sinh-vien-nganh-marketing-va-nganh-quan-he-cong-chung-2157": {
       "first_seen": "2026-12-20T17:58:37.325077+07:00",
       "source_name": "Khoa Marketing NEU",
@@ -2096,6 +2271,13 @@
       "source_type": "neu_web",
       "status": "prefilter_skipped",
       "title": "Khoa Marketing NEU tăng cường kết nối học thuật với NOVA SBE và ISEG, Lisbon, Bồ Đào Nha"
+    },
+    "https://khoamarketing.neu.edu.vn/vi/tin-tuc-su-kien-2258/seminar-nghien-cuu-thuc-nghiem-tai-dong-nam-a-voi-dien-gia-pgs-ts-markus-taussig-tu-rutgers-business-school-hoa-ky": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Marketing NEU",
+      "source_type": "neu_web",
+      "status": "ai_rejected",
+      "title": "Seminar nghiên cứu thực nghiệm tại Đông Nam Á với diễn giả PGS.TS. Markus Taussig từ Rutgers Business School, Hoa Kỳ"
     },
     "https://khoamarketing.neu.edu.vn/vi/tin-tuc-su-kien-2258/trai-nghiem-thuc-te-doanh-nghiep-cua-sinh-vien-nganh-marketing-khoa-66-tai-cong-ty-honda-viet-nam": {
       "first_seen": "2026-12-17T04:33:18.496201+07:00",
@@ -2306,6 +2488,20 @@
       "source_type": "neu_web",
       "status": "prefilter_skipped",
       "title": "LỊCH CÔNG TÁC TUẦN 51 NĂM 2026 (Từ ngày 14/12/2026 đến ngày 20/12 /2026)"
+    },
+    "https://khoaquanlynguonnhanluc.neu.edu.vn/vi/lich-tuan/lich-cong-tac-tuan-52-nam-2026-tu-ngay-21-12-2026-den-ngay-27-12-2026-2442": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Kinh tế & QLNNL NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "LỊCH CÔNG TÁC TUẦN 52 NĂM 2026 (Từ ngày 21/12/2026 đến ngày 27/12 /2026)"
+    },
+    "https://khoaquanlynguonnhanluc.neu.edu.vn/vi/lich-tuan/lich-cong-tac-tuan-53-nam-2026-tu-ngay-28-12-2026-den-ngay-03-01-2027-4329": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Khoa Kinh tế & QLNNL NEU",
+      "source_type": "neu_web",
+      "status": "prefilter_skipped",
+      "title": "LỊCH CÔNG TÁC TUẦN 53 NĂM 2026 (Từ ngày 28/12/2026 đến ngày 03/01/2027)"
     },
     "https://khoaquanlynguonnhanluc.neu.edu.vn/vi/tin-tuc-khoa-2/chuong-trinh-gap-mat-nhan-dip-65-nam-thanh-lap-khoa-kinh-te-va-quan-ly-nguon-nhan-luc": {
       "first_seen": "2026-12-09T08:11:50.632539+07:00",
@@ -3469,6 +3665,20 @@
       "status": "ai_rejected",
       "title": "ĐẠI HỌC KINH TẾ QUỐC DÂN PHỐI HỢP VỚI CÔNG AN THÀNH PHỐ HÀ NỘI TỔ CHỨC CHƯƠNG TRÌNH BỒI DƯỠNG KỸ NĂNG LÁI XE MÔ TÔ, GẮN MÁY AN TOÀN"
     },
+    "https://phongctctqlsv.neu.edu.vn/vi/tin-tuc-2445/dai-hoc-kinh-te-quoc-dan-to-chuc-tiet-hoc-chuyen-de-va-sinh-hoat-duoi-co-huong-ung-ky-niem-80-nam-ngay-toan-quoc-khang-chien": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Phòng CTCT & QLSV NEU",
+      "source_type": "neu_web",
+      "status": "ai_rejected",
+      "title": "ĐẠI HỌC KINH TẾ QUỐC DÂN TỔ CHỨC TIẾT HỌC CHUYÊN ĐỀ VÀ SINH HOẠT DƯỚI CỜ HƯỞNG ỨNG KỶ NIỆM 80 NĂM NGÀY TOÀN QUỐC KHÁNG CHIẾN"
+    },
+    "https://phongctctqlsv.neu.edu.vn/vi/tin-tuc-2445/dai-hoc-kinh-te-quoc-dan-tong-ket-cong-tac-luu-hoc-sinh-nam-2026": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Phòng CTCT & QLSV NEU",
+      "source_type": "neu_web",
+      "status": "ai_rejected",
+      "title": "Đại học Kinh tế Quốc dân tổng kết công tác lưu học sinh năm 2026"
+    },
     "https://phongctctqlsv.neu.edu.vn/vi/tin-tuc-2445/doi-tuyen-dai-hoc-kinh-te-quoc-dan-xuat-sac-xep-thu-5-tai-ky-thi-icpc-asia-jakarta-regional-2026-3340": {
       "first_seen": "2026-12-09T08:11:50.632539+07:00",
       "source_name": "Phòng CTCT & QLSV NEU",
@@ -3482,6 +3692,20 @@
       "source_type": "neu_web",
       "status": "duplicate_event",
       "title": "GLOW UP – “TỎA SÁNG TỪ GỐC”: HÀNH TRÌNH HOÀN THIỆN BẢN THÂN CỦA SINH VIÊN NEU"
+    },
+    "https://phongctctqlsv.neu.edu.vn/vi/tin-tuc-2445/hoi-nghi-doi-thoai-giua-lanh-dao-dai-hoc-kinh-te-quoc-dan-voi-sinh-vien-nam-2026": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Phòng CTCT & QLSV NEU",
+      "source_type": "neu_web",
+      "status": "ai_rejected",
+      "title": "Hội nghị đối thoại giữa lãnh đạo Đại học Kinh tế Quốc dân với sinh viên năm 2026"
+    },
+    "https://phongctctqlsv.neu.edu.vn/vi/tin-tuc-2445/hoi-nghi-so-ket-ky-thu-nam-2026-va-trien-khai-ke-hoach-dao-tao-ky-xuan-nam-2027": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Phòng CTCT & QLSV NEU",
+      "source_type": "neu_web",
+      "status": "ai_rejected",
+      "title": "Hội nghị Sơ kết kỳ Thu năm 2026 và triển khai Kế hoạch đào tạo kỳ Xuân năm 2027"
     },
     "https://phongctctqlsv.neu.edu.vn/vi/tin-tuc-2445/hoi-nghi-trien-khai-ke-hoach-tang-cuong-phong-chong-gian-lan-thi-cu-kiem-tra-danh-gia-trong-giao-duc-va-dao-tao-3902": {
       "first_seen": "2026-12-17T04:33:18.496201+07:00",
@@ -3503,6 +3727,20 @@
       "source_type": "neu_web",
       "status": "too_old",
       "title": "KỶ NIỆM 44 NĂM NGÀY NHÀ GIÁO VIỆT NAM (20/11/1982 - 20/11/2026)"
+    },
+    "https://phongctctqlsv.neu.edu.vn/vi/tin-tuc-2445/ky-niem-82-nam-ngay-thanh-lap-quan-doi-nhan-dan-viet-nam-22-12-1944-22-12-2026-va-37-nam-ngay-hoi-quoc-phong-toan-dan-22-12-1989-22-12-2026": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Phòng CTCT & QLSV NEU",
+      "source_type": "neu_web",
+      "status": "too_old",
+      "title": "KỶ NIỆM 82 NĂM NGÀY THÀNH LẬP QUÂN ĐỘI NHÂN DÂN VIỆT NAM (22/12/1944 - 22/12/2026) VÀ 37 NĂM NGÀY HỘI QUỐC PHÒNG TOÀN DÂN (22/12/1989 - 22/12/2026)"
+    },
+    "https://phongctctqlsv.neu.edu.vn/vi/tin-tuc-2445/phong-cong-tac-chinh-tri-va-quan-ly-sinh-vien-vinh-du-la-1-trong-7-don-vi-duoc-tang-giay-khen-cua-giam-doc-dai-hoc-nam-2026": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Phòng CTCT & QLSV NEU",
+      "source_type": "neu_web",
+      "status": "ai_rejected",
+      "title": "PHÒNG CÔNG TÁC CHÍNH TRỊ VÀ QUẢN LÝ SINH VIÊN VINH DỰ LÀ 1 TRONG 7 ĐƠN VỊ ĐƯỢC TẶNG GIẤY KHEN CỦA GIÁM ĐỐC ĐẠI HỌC NĂM 2026"
     },
     "https://phongctctqlsv.neu.edu.vn/vi/tin-tuc-2445/sinh-vien-dai-hoc-kinh-te-quoc-dan-chien-thang-tai-cuoc-tuyen-chon-nghien-cuu-toan-cau-viahr-2026-trinh-bay-nghien-cuu-tai-tru-so-lien-hop-quoc-4436": {
       "first_seen": "2026-12-17T04:33:18.496201+07:00",
@@ -3749,6 +3987,20 @@
       "status": "duplicate_event",
       "title": "Đảng viên trẻ NEU tốt nghiệp thủ khoa với GPA 3.99/4.0 còn là một cán bộ Đoàn - Hội xuất sắc"
     },
+    "https://youth.neu.edu.vn/vi/doan-vien-tieu-bieu/dang-vien-tre-neu-tot-nghiep-thu-khoa-voi-gpa-3-99-4-0-con-la-mot-can-bo-doan-hoi-xuat-sac-2": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Đoàn Thanh niên NEU (Trang chủ)",
+      "source_type": "neu_web",
+      "status": "ai_rejected",
+      "title": "Đảng viên trẻ NEU tốt nghiệp thủ khoa với GPA 3.99/4.0 còn là một cán bộ Đoàn - Hội xuất sắc"
+    },
+    "https://youth.neu.edu.vn/vi/doan-vien-tieu-bieu/doan-hoi-la-moi-truong-de-nu-sinh-neu-tu-tin-boc-lo-ca-tinh-va-the-hien-chat-dam-2": {
+      "first_seen": "2027-01-01T15:08:11.405084+07:00",
+      "source_name": "Đoàn Thanh niên NEU (Trang chủ)",
+      "source_type": "neu_web",
+      "status": "ai_rejected",
+      "title": "Đoàn - Hội là môi trường để nữ sinh NEU tự tin bộc lộ cá tính và thể hiện chất 'dám'"
+    },
     "https://youth.neu.edu.vn/vi/doan-vien-tieu-bieu/doan-hoi-mang-den-trai-nghiem-su-tu-tin": {
       "first_seen": "2026-12-09T08:11:50.632539+07:00",
       "source_name": "Đoàn Thanh niên NEU (Trang chủ)",
@@ -3876,6 +4128,6 @@
       "title": "Quy chế cấp điểm hoạt động Đoàn"
     }
   },
-  "updated_at": "2027-01-01T11:27:03.540353+07:00",
+  "updated_at": "2027-01-01T15:08:11.405084+07:00",
   "version": 1
 }
